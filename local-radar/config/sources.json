@@ -1,1 +1,34 @@
 {"feeds":[],"note":"Add authorized RSS or Atom URLs that contain explicit Schema.org Event JSON-LD. Ordinary article publication timestamps are not event dates."}
+{
+  "feeds": [
+    {
+      "name": "Pacific Raceways",
+      "url": "https://pacificraceways.com/car-shows-and-events/",
+      "type": "html",
+      "city": "Kent",
+      "category": "Car shows & automotive",
+      "follow_links": true
+    },
+    {
+      "name": "Western Washington Firebirds",
+      "url": "https://wwfirebirds.com/events/",
+      "type": "html",
+      "category": "Car shows & automotive",
+      "follow_links": true
+    },
+    {
+      "name": "Washington State Fair",
+      "url": "https://www.thefair.com/events-tickets/",
+      "type": "html",
+      "city": "Puyallup",
+      "follow_links": true
+    },
+    {
+      "name": "Washington State Fair Calendar",
+      "url": "https://www.thefair.com/events-calendar/",
+      "type": "html",
+      "city": "Puyallup",
+      "follow_links": true
+    }
+  ]
+}
