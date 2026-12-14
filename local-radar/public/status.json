@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T17:47:15.913259+00:00",
-  "source_count": 10,
-  "events_count": 283,
+  "updated_at": "2026-12-14T17:52:34.018644+00:00",
+  "source_count": 13,
+  "events_count": 614,
   "errors": [
-    "Seattle Special Events: Automated access unavailable or disallowed"
+    "City of Bellevue calendar: HTTPSConnectionPool(host='bellevuewa.gov', port=443): Read timed out. (read timeout=15)"
   ],
   "sources": [
     {
@@ -48,6 +48,21 @@
     },
     {
       "name": "Northwest Prime Time",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "City of Redmond calendar",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "BaseLocal Eastside",
+      "events": 576,
+      "warnings": []
+    },
+    {
+      "name": "Eastside Family Calendar",
       "events": 0,
       "warnings": []
     }
