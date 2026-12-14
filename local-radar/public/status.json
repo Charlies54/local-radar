@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-14T17:41:44.628480+00:00",
-  "source_count": 5,
-  "events_count": 1,
-  "errors": [],
+  "updated_at": "2026-12-14T17:45:08.273997+00:00",
+  "source_count": 10,
+  "events_count": 283,
+  "errors": [
+    "Seattle Special Events: Automated access unavailable or disallowed"
+  ],
   "sources": [
     {
       "name": "Pacific Raceways",
@@ -27,6 +29,26 @@
     {
       "name": "Western Washington Firebirds calendar export",
       "events": 1,
+      "warnings": []
+    },
+    {
+      "name": "South Sound Events public calendar",
+      "events": 293,
+      "warnings": []
+    },
+    {
+      "name": "Seattle Public Library",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Seattle Urban Native Nonprofits",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Northwest Prime Time",
+      "events": 0,
       "warnings": []
     }
   ]
