@@ -1,5 +1,6 @@
 [
   {
+    "major": false,
     "id": "e98f64fbb77aacd61ac8",
     "title": "Holiday Magic❄️",
     "start": "2026-12-14T00:00:00-08:00",
@@ -12,6 +13,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e7ae7c46beb61fb94ac2",
     "title": "Seattle Mariners Ballpark Tour",
     "start": "2026-12-14T00:00:00-08:00",
@@ -24,6 +26,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "709d859bd2a2ce26a947",
     "title": "Reindeer Festival",
     "start": "2026-12-14T00:00:00-08:00",
@@ -36,6 +39,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a5f4923c279a9bd0bccd",
     "title": "Let’s Roam Scavenger Hunt: Beautiful Views of Bellevue",
     "start": "2026-12-14T00:00:00-08:00",
@@ -48,6 +52,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2f7b4cb92a6b36d8dce8",
     "title": "Buoy Ugly Sweater",
     "start": "2026-12-14T00:00:00-08:00",
@@ -60,6 +65,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "01320db8ed7b852dcb5c",
     "title": "Arctic Animal Scavenger Hunt",
     "start": "2026-12-14T10:00:00-08:00",
@@ -72,6 +78,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "75bb62129ef92b67c9d0",
     "title": "Santa Photos at Tacoma Mall",
     "start": "2026-12-14T10:00:00-08:00",
@@ -84,6 +91,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "307251748d247c48eb5c",
     "title": "Santa's Wonderland",
     "start": "2026-12-14T10:00:00-08:00",
@@ -96,6 +104,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5c3c6cfb74e9ce4fedaa",
     "title": "Crossroads Library 25th Anniversary",
     "start": "2026-12-14T10:00:00-08:00",
@@ -108,6 +117,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1d15ba026433d9ccc6c5",
     "title": "UltraSculpt Ongoing Treatments | Heyday Kirkland | WA",
     "start": "2026-12-14T10:00:00-08:00",
@@ -120,6 +130,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0af5420588d1ddd0238e",
     "title": "Pines on Pike Christmas Tree Lot",
     "start": "2026-12-14T10:00:00-08:00",
@@ -132,6 +143,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b448bd78dafa52f52192",
     "title": "Holiday Carousel",
     "start": "2026-12-14T10:00:00-08:00",
@@ -144,6 +156,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "35321ef05f25c6dfdd22",
     "title": "Monday Morning Coulon Walk",
     "start": "2026-12-14T10:00:00-08:00",
@@ -156,6 +169,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8d7d0f645ffacd1c885c",
     "title": "Baby Story Time",
     "start": "2026-12-14T10:00:00-08:00",
@@ -168,6 +182,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a39b33221f5056e8362b",
     "title": "Tiny Timbre Music - Monday",
     "start": "2026-12-14T10:30:00-08:00",
@@ -180,6 +195,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "03457c6d5da610c3e56b",
     "title": "ISSAQUAH COMMONS WELCOMES SANTA FOR HOLIDAY PHOTOS",
     "start": "2026-12-14T11:00:00-08:00",
@@ -192,6 +208,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e9e547b40ba4013a2982",
     "title": "Play Time",
     "start": "2026-12-14T11:00:00-08:00",
@@ -204,6 +221,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5d2a7cb2acf8da6a6d71",
     "title": "Watson's Greenhouse & Nursery: Santa's Reindeer Arrive at Watson's!",
     "start": "2026-12-14T11:00:00-08:00",
@@ -216,6 +234,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1beb6e2b157dfe51b14b",
     "title": "Photos with Santa",
     "start": "2026-12-14T11:00:00-08:00",
@@ -228,6 +247,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ee17ade10cdd68693089",
     "title": "Toddler Time",
     "start": "2026-12-14T11:00:00-08:00",
@@ -240,6 +260,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ce74885b292d9d804e97",
     "title": "Seattle Christmas Market",
     "start": "2026-12-14T11:30:00-08:00",
@@ -252,6 +273,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f1408179817dbfaa0ff9",
     "title": "CROSSROADS BELLEVUE WELCOMES SANTA FOR HOLIDAY PHOTOS",
     "start": "2026-12-14T12:00:00-08:00",
@@ -264,6 +286,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7b84c230e08a3964d14e",
     "title": "Santa Holiday Photos",
     "start": "2026-12-14T12:00:00-08:00",
@@ -276,18 +299,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "03e206bf1f442f6109ca",
     "title": "Monster Mini Golf Bellevue Seattle Tickets",
     "start": "2026-12-14T12:00:00-08:00",
     "city": "Bellevue",
     "venue": "Monster Mini Golf Bellevue, 4080 Factoria Square Mall Southeast, Bellevue, 98006, Seattle",
-    "category": "Community events",
-    "score": 10,
+    "category": "Gaming & technology",
+    "score": 45,
     "description": "Explore Monster Mini Golf Bellevue for family fun and parties, with glow-in-the-dark mini golf, arcade games, virtual reality, bowling, and a laser maze.",
     "url": "https://baselocal.com/wa/renton/events/#monster-mini-golf-bellevue-seattle-tickets",
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "57116991ccf8b033d10b",
     "title": "WJF 23",
     "start": "2026-12-14T12:00:00-08:00",
@@ -300,6 +325,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "58d0c3d6518c9c40c2a4",
     "title": "Daytime American Mahjong Free Play",
     "start": "2026-12-14T13:00:00-08:00",
@@ -312,6 +338,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8e6d91b941184c528a46",
     "title": "MultiCare WIC Clinic",
     "start": "2026-12-14T13:15:00-08:00",
@@ -324,6 +351,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "474763fa1f69937fc528",
     "title": "Talk Time: English Conversation Practice",
     "start": "2026-12-14T13:30:00-08:00",
@@ -336,6 +364,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2f74d4c399083cd908fa",
     "title": "Monster Truck Monday",
     "start": "2026-12-14T14:00:00-08:00",
@@ -348,6 +377,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "562bd2990a1570adb745",
     "title": "Photos with Santa at the Outlet Collection",
     "start": "2026-12-14T14:00:00-08:00",
@@ -360,6 +390,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "220b1fcb8e4807eed154",
     "title": "Tenants' Rights Free Legal Clinic",
     "start": "2026-12-14T14:00:00-08:00",
@@ -372,6 +403,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "cab249f11fc5bb854f14",
     "title": "Kent Station Santa House",
     "start": "2026-12-14T15:00:00-08:00",
@@ -384,6 +416,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1a68686ae7aaf3455771",
     "title": "Simply Be....",
     "start": "2026-12-14T15:00:00-08:00",
@@ -396,6 +429,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f8ef7072af6511ab5966",
     "title": "Bellevue Downtown Ice Rink Presented by Symetra",
     "start": "2026-12-14T15:30:00-08:00",
@@ -408,6 +442,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "77be898a684d47710bbf",
     "title": "Art Explorers",
     "start": "2026-12-14T16:00:00-08:00",
@@ -420,6 +455,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6dc74a29c17c5be760c5",
     "title": "Garden d'Lights",
     "start": "2026-12-14T16:30:00-08:00",
@@ -432,6 +468,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e6e5ef233c00b4ef9384",
     "title": "ASL Social Hour",
     "start": "2026-12-14T17:30:00-08:00",
@@ -444,6 +481,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "bc2c44a5b4d1f5024881",
     "title": "Melanated Mondays @ Brain & Body Recess",
     "start": "2026-12-14T17:30:00-08:00",
@@ -456,6 +494,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "44c3a40449f474762ef5",
+    "title": "Multiball Mondays",
+    "start": "2026-12-14T17:30:00-08:00",
+    "city": "Woodinville",
+    "venue": "Black Raven Brewery",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) […]</p>\\n",
+    "url": "https://skill-shot.com/event/multiball-mondays-2/2026-12-14/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "89033a44faaaa97e002d",
     "title": "Karate Zoo",
     "start": "2026-12-14T17:45:00-08:00",
@@ -468,6 +520,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9a08c0138c153fad847f",
     "title": "Evening Mahjong Free Play",
     "start": "2026-12-14T18:00:00-08:00",
@@ -480,6 +533,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3e1bf75ec4f894f103c5",
     "title": "Evergreen Christmas Lights",
     "start": "2026-12-14T18:00:00-08:00",
@@ -492,6 +546,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "76dba6decfd7edb3d80d",
     "title": "Mother On Mic",
     "start": "2026-12-14T18:00:00-08:00",
@@ -504,6 +559,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4d9aefa2a46521bbc5f1",
     "title": "French Bites & Wine",
     "start": "2026-12-14T18:00:00-08:00",
@@ -516,6 +572,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "330e83c8881ba494ff36",
     "title": "Potted Plant Stained Glass Class",
     "start": "2026-12-14T18:00:00-08:00",
@@ -528,6 +585,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "113944dbbb1ee573478b",
     "title": "Photos with Santa & Mrs. Claus",
     "start": "2026-12-14T18:00:00-08:00",
@@ -540,6 +598,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0d46912559691ebb8851",
     "title": "Jujitsu Self Defense - Adult & Teen",
     "start": "2026-12-14T18:00:00-08:00",
@@ -552,6 +611,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "880c632bd9d2cae2f61c",
     "title": "Taekwon-Do (ages 10 to adult)",
     "start": "2026-12-14T18:00:00-08:00",
@@ -564,6 +624,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c55022a05f53fbfa0a60",
     "title": "Watercolor for Relaxation",
     "start": "2026-12-14T18:00:00-08:00",
@@ -576,6 +637,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "63b04fa7f75ee6bfc60d",
     "title": "Holiday Sourdough Cinnamon Rolls Class",
     "start": "2026-12-14T18:30:00-08:00",
@@ -588,6 +650,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "15f43a3bc2b52532920a",
     "title": "Snow Much Joy Paint Party",
     "start": "2026-12-14T18:30:00-08:00",
@@ -600,6 +663,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "462ee7b8659043ec72bc",
     "title": "Pilates Yoga Fusion",
     "start": "2026-12-14T18:30:00-08:00",
@@ -612,6 +676,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "dbb2bd725f593614f64f",
     "title": "S Factor Foundations Series",
     "start": "2026-12-14T18:45:00-08:00",
@@ -624,6 +689,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fe1fbe4cf4b38caed2c7",
     "title": "HEXED",
     "start": "2026-12-14T19:00:00-08:00",
@@ -636,6 +702,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "09c0d8dcedda6ce44faf",
     "title": "Geoffrey Castle’s Celtic Christmas",
     "start": "2026-12-14T19:00:00-08:00",
@@ -648,6 +715,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "cac8bb720ee939543a30",
     "title": "Restaurant of the Week: Bellevue | DUOS EDITION",
     "start": "2026-12-14T19:00:00-08:00",
@@ -660,6 +728,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ecb5f26134483154d094",
     "title": "Monday Game Night",
     "start": "2026-12-14T19:00:00-08:00",
@@ -672,6 +741,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f715e3ce59af75efc325",
     "title": "Tinsel & Sweets Cookie Decorating Workshop",
     "start": "2026-12-14T19:00:00-08:00",
@@ -684,6 +754,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "95f5679bae6f90affd95",
     "title": "Tai Chi Recital and Holiday Party",
     "start": "2026-12-14T19:00:00-08:00",
@@ -696,6 +767,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1b9c90a8121dbe0295ea",
     "title": "Buffy the Vampire Slayer Trivia",
     "start": "2026-12-14T19:00:00-08:00",
@@ -708,6 +780,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a4ebf509e28a0b5b254e",
     "title": "Comic Resistance Agency Pizzeria mic",
     "start": "2026-12-14T19:00:00-08:00",
@@ -720,6 +793,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a24ceaf8d3e73d6523e2",
     "title": "Seattle’s Best Country Dance Night",
     "start": "2026-12-14T19:00:00-08:00",
@@ -732,6 +806,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7febcde7cf538b05be18",
     "title": "Foodies + New Friends: Edmonds | DUOS EDITION",
     "start": "2026-12-14T19:00:00-08:00",
@@ -744,6 +819,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "cbd070780d8b37789d75",
     "title": "King Lincoln & Crab",
     "start": "2026-12-14T19:00:00-08:00",
@@ -756,6 +832,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7be14f0d45080b71f31b",
     "title": "The CD Woodbury Trio at El Sid, Everett",
     "start": "2026-12-14T19:00:00-08:00",
@@ -768,6 +845,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "7c87106b2e0ead12e6b5",
     "title": "Atomic Wild",
     "start": "2026-12-14T19:30:00-08:00",
@@ -780,6 +858,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f08564241579b37ae1b9",
     "title": "An Improvised Christmas Carol",
     "start": "2026-12-14T19:30:00-08:00",
@@ -792,6 +871,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "24d135ca2ee0e91aeb9f",
     "title": "Scrooge The Musical",
     "start": "2026-12-14T19:30:00-08:00",
@@ -804,6 +884,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b8a9fecb40907eb6d3b2",
     "title": "Quizfix at The Skylark Every Monday",
     "start": "2026-12-14T19:30:00-08:00",
@@ -816,6 +897,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "58881e79855215d8ec8c",
     "title": "Holiday Pops",
     "start": "2026-12-14T19:30:00-08:00",
@@ -828,6 +910,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4076e1a1c509de075fee",
     "title": "Victoria Monét Frequency Of Love Tour",
     "start": "2026-12-14T20:00:00-08:00",
@@ -840,6 +923,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "06e80902286d89b12551",
     "title": "Karaoke Every Monday!!!",
     "start": "2026-12-14T20:00:00-08:00",
@@ -852,6 +936,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "afa6dc1d531a236c9964",
     "title": "Victoria Monét",
     "start": "2026-12-14T20:00:00-08:00",
@@ -864,6 +949,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "673f340b352991932fae",
     "title": "Lynnwood Bowl & Skate: Adult Night",
     "start": "2026-12-14T20:30:00-08:00",
@@ -876,6 +962,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "dd52fe456b24e650280a",
     "title": "Holiday Magic❄️",
     "start": "2026-12-15T00:00:00-08:00",
@@ -888,6 +975,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5cf5eb9037dc02391aab",
     "title": "Somatic Strength Flow | Shielded Roots Yoga (Tuesdays @ 9 AM)",
     "start": "2026-12-15T09:00:00-08:00",
@@ -900,6 +988,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "dcbdf94ecd14abdf27d3",
     "title": "Play to Learn",
     "start": "2026-12-15T10:00:00-08:00",
@@ -912,6 +1001,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "af0ce8047ddf09574e5b",
     "title": "Play to Learn at Puyallup Public Library",
     "start": "2026-12-15T10:00:00-08:00",
@@ -924,6 +1014,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d1bcef70817c52c0529e",
     "title": "4th Ave Mid-day Open Play!",
     "start": "2026-12-15T10:00:00-08:00",
@@ -936,6 +1027,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fac02f48ae25dfe3c7b5",
     "title": "North City Business District Walk",
     "start": "2026-12-15T10:00:00-08:00",
@@ -948,6 +1040,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "93ff34a1321268ac8d4d",
     "title": "Story Time for Toddlers",
     "start": "2026-12-15T10:15:00-08:00",
@@ -960,6 +1053,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "9bdb161b2af5a89e492b",
     "title": "ISSAQUAH COMMONS WELCOMES SANTA FOR HOLIDAY PHOTOS",
     "start": "2026-12-15T11:00:00-08:00",
@@ -972,6 +1066,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "699d5f02532c5f63bc8f",
     "title": "Toddler and Preschool Penguin Ball",
     "start": "2026-12-15T11:00:00-08:00",
@@ -984,6 +1079,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d1088110d17ac1bb5622",
     "title": "Washington State History Museum: Billy Frank Jr. Statue Unveiling Celebration",
     "start": "2026-12-15T11:00:00-08:00",
@@ -996,6 +1092,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "186a0ed63f35af097766",
     "title": "Elf Storytime at Barnes & Noble",
     "start": "2026-12-15T11:00:00-08:00",
@@ -1008,6 +1105,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b873f023fca7cc30a76d",
     "title": "Renton Healthcare Job Fair - Renton Career Fair",
     "start": "2026-12-15T11:00:00-08:00",
@@ -1020,6 +1118,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ab41beb36595250589fd",
     "title": "Story Time for Preschoolers",
     "start": "2026-12-15T11:15:00-08:00",
@@ -1032,6 +1131,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e3f5d2ccdff105c4416b",
     "title": "Dance Party!",
     "start": "2026-12-15T11:30:00-08:00",
@@ -1044,6 +1144,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "327eee5505fce140ff1d",
     "title": "Seattle Christmas Market",
     "start": "2026-12-15T11:30:00-08:00",
@@ -1056,6 +1157,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "86ca77990a0bd06a8ede",
     "title": "Joyeux Noel: Lunch and a Movie",
     "start": "2026-12-15T11:30:00-08:00",
@@ -1068,6 +1170,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a45e58b2ee65160a80c9",
     "title": "Come See SGS in Action",
     "start": "2026-12-15T11:45:00-08:00",
@@ -1080,6 +1183,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b551725384bdd90bc978",
     "title": "CROSSROADS BELLEVUE WELCOMES SANTA FOR HOLIDAY PHOTOS",
     "start": "2026-12-15T12:00:00-08:00",
@@ -1092,6 +1196,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3b51387de311b7a1fcc0",
     "title": "Gentle Level 1 Iyengar Yoga",
     "start": "2026-12-15T12:30:00-08:00",
@@ -1104,6 +1209,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a51ba004f9e735cc103b",
     "title": "Baby Storytime",
     "start": "2026-12-15T13:00:00-08:00",
@@ -1116,6 +1222,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3ea5a86c4008112d322e",
     "title": "Play to Learn | Puyallup Public Library",
     "start": "2026-12-15T13:00:00-08:00",
@@ -1128,6 +1235,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "9f50716a02a4e0085778",
     "title": "Somatic Release & Yin Yoga | Shielded Roots Yoga (Tuesdays @ 1 PM)",
     "start": "2026-12-15T13:00:00-08:00",
@@ -1140,6 +1248,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9a02e0ee4b124c561978",
     "title": "Five Little Known Secrets to Making Dementia Caregiving Easier",
     "start": "2026-12-15T13:00:00-08:00",
@@ -1152,6 +1261,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1e2c3b41435ba86739f8",
     "title": "Drop-in Play",
     "start": "2026-12-15T14:00:00-08:00",
@@ -1164,6 +1274,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c714b66077b5fd6d6c55",
     "title": "Renton Highlands Writing Group",
     "start": "2026-12-15T14:00:00-08:00",
@@ -1176,6 +1287,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e4d4fface374821d7f0b",
     "title": "Community Pack Walk",
     "start": "2026-12-15T14:30:00-08:00",
@@ -1188,6 +1300,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "aa0ffeeee02be0b28b04",
     "title": "Beginning Sand Casting Rings - Level 1",
     "start": "2026-12-15T15:00:00-08:00",
@@ -1200,6 +1313,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a9e6696c88aa7d5acdbf",
     "title": "Knit (or Crochet) Together",
     "start": "2026-12-15T15:30:00-08:00",
@@ -1212,6 +1326,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "56b73eaeb80e38bd1d1e",
     "title": "Santa Paws - Pet Photos with Santa",
     "start": "2026-12-15T15:30:00-08:00",
@@ -1224,6 +1339,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4f1b7f2739398bbaf71d",
     "title": "Pet Photos with Santa",
     "start": "2026-12-15T16:00:00-08:00",
@@ -1236,6 +1352,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "bc1922c85cdcac9333b8",
     "title": "CPR/AED & First Aid Training",
     "start": "2026-12-15T16:00:00-08:00",
@@ -1248,6 +1365,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "72ab2d1d23ee454c0fe6",
     "title": "Reading Buddies",
     "start": "2026-12-15T16:00:00-08:00",
@@ -1260,6 +1378,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9ba89fad4461c8fcea03",
     "title": "Dinosaurs!",
     "start": "2026-12-15T16:30:00-08:00",
@@ -1272,6 +1391,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "05de4ca0a13758034aff",
     "title": "Science Explorers",
     "start": "2026-12-15T16:30:00-08:00",
@@ -1284,6 +1404,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "0f43a348f0c790dd3eb1",
     "title": "Elementary Theatre Workshop",
     "start": "2026-12-15T16:30:00-08:00",
@@ -1296,6 +1417,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "55d4c1c4759cfbceb562",
     "title": "Hill Talk at Union",
     "start": "2026-12-15T16:30:00-08:00",
@@ -1308,6 +1430,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9f1a7d98c678ae17f649",
     "title": "Winter Craft Wonderland",
     "start": "2026-12-15T16:30:00-08:00",
@@ -1320,6 +1443,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "32c166984e667398cb3e",
     "title": "Cookies with Mrs. Claus",
     "start": "2026-12-15T17:00:00-08:00",
@@ -1332,6 +1456,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d7287027f840c5284470",
     "title": "Tuesday Christmas Tales",
     "start": "2026-12-15T17:00:00-08:00",
@@ -1344,6 +1469,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "63d3826550f1d9cff1f3",
     "title": "Green Lake Pickleball, Beginner Welcome Courts (Tuesdays)",
     "start": "2026-12-15T17:00:00-08:00",
@@ -1356,6 +1482,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "6c4c19356de94bd435ff",
     "title": "Expanding the ADUniverse",
     "start": "2026-12-15T17:00:00-08:00",
@@ -1368,6 +1495,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a21a39ef99f4edc63d71",
     "title": "Santa at the Station – Lakewood",
     "start": "2026-12-15T17:30:00-08:00",
@@ -1380,6 +1508,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6ada8e643faa741d3af4",
     "title": "Tacoma Main Library: Tacoma Light Trail - Lantern Making",
     "start": "2026-12-15T17:30:00-08:00",
@@ -1392,6 +1521,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4d3879fe06656603c5ef",
     "title": "West Pierce Fire & Rescue Station 21: Santa at the Station",
     "start": "2026-12-15T17:30:00-08:00",
@@ -1404,6 +1534,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "48c24e16ab51174ceea8",
     "title": "Grinch Paint and Sip Party",
     "start": "2026-12-15T17:30:00-08:00",
@@ -1416,6 +1547,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d69484912e1330742168",
     "title": "Adventures in Art - Drawing Class (Kids)",
     "start": "2026-12-15T17:30:00-08:00",
@@ -1428,6 +1560,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "16bab3ac1123d69956af",
     "title": "Family Storytime",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1440,6 +1573,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "29c5097eff4248024e4d",
     "title": "Winter Bash",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1452,6 +1586,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fd48d82c6f6c7f529447",
     "title": "Community Pole Jam",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1464,6 +1599,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b32d3bc7f25d1af54967",
     "title": "Make Your Own Bonsai: Dwarf Jade Night at Chainline Brewing",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1476,6 +1612,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c8df4e6e1feadfdf10c9",
     "title": "Dream Show Cabaret December",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1488,6 +1625,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "872ebbf355f8daf11cd6",
     "title": "Community Vocal Toning",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1500,6 +1638,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "08195dff4e67a6094435",
     "title": "Winter Paint & Sip",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1512,6 +1651,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d7ca965b8c8944048b2d",
     "title": "Holiday House Building",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1524,6 +1664,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f189af3d0faf318720ed",
     "title": "Season of Light",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1536,6 +1677,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "403b156bddadeb37742b",
     "title": "Food Forest Volunteer Meeting",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1548,6 +1690,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3cff91e268628eefe141",
     "title": "Creative Community Night (Lynnwood)",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1560,6 +1703,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1acf2271d5e47c4bca2d",
     "title": "Purrlates - Pilates with Cats!",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1572,6 +1716,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "cc8f2324307138d21673",
     "title": "Plush Taxidermy Class",
     "start": "2026-12-15T18:00:00-08:00",
@@ -1584,6 +1729,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "eec5563db58f5075bec5",
+    "title": "NWPC Tech Tuesday",
+    "start": "2026-12-15T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Tech Tuesday at the Northwest Pinball Collective Twice monthly, every 1st and 3rd Tuesday, 6pm-9pm Curious about how pinball machines work? Want to learn to fix them? Care to share your knowledge with others? This is for you! Tech Tuesday is an informal get-together for techs, members, guests and visitors to collaborate on game maintenance […]</",
+    "url": "https://skill-shot.com/event/nwpc-tech-tuesday-2/2026-12-15/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "c6be3558804ba2bab442",
     "title": "Real Art Tacoma Presents: Craft & Horror Movie Night!",
     "start": "2026-12-15T18:30:00-08:00",
@@ -1596,6 +1755,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8af7429bfd4d14004cef",
     "title": "Author Book Club",
     "start": "2026-12-15T18:30:00-08:00",
@@ -1608,6 +1768,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "297bfccb152113c75c60",
     "title": "Beeswax Candle Dipping and Beeswax Wraps",
     "start": "2026-12-15T18:30:00-08:00",
@@ -1620,6 +1781,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "06751be2b090a07012af",
     "title": "Game Night",
     "start": "2026-12-15T18:30:00-08:00",
@@ -1632,6 +1794,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9eb6f6076fc88a4e0659",
     "title": "Tuesday Beginner League Night",
     "start": "2026-12-15T18:30:00-08:00",
@@ -1644,6 +1807,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e85de5ffcd696e7f2ae0",
     "title": "Gentle Yoga with Jessica",
     "start": "2026-12-15T18:30:00-08:00",
@@ -1656,6 +1820,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3e033282f5f10782492b",
     "title": "History Pub - The Legacy: Tacoma's Trial Over Yamamoto's Inheritance, 1929",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1668,6 +1833,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "be757ed2b59a6c5b5693",
     "title": "Pajama Storytime",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1680,6 +1846,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e2a9e795519d768c6a87",
     "title": "Spanish Ballroom: The Legacy: Tacoma's Trial Over Yamamoto's Inheritance, 1929 Presented by Michael Sullivan",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1692,6 +1859,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1d6349581c8860915611",
     "title": "'Twas the Night Before Christmas",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1704,6 +1872,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1c812a5e31d9b98c85ba",
     "title": "NOISE BOX: Sound as Sculpture Class",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1716,6 +1885,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4dcd977852f0feaf2bde",
     "title": "Men's Basketball vs. Austin Peay",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1728,6 +1898,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ba24452e47bf37827fdb",
     "title": "Graham Hunt & 9Million",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1740,6 +1911,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "359d941a26d33a06473c",
     "title": "Pride Tuesdays",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1752,6 +1924,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "79aeddfec9ce3bc201f9",
     "title": "Puget Sound Revels: The Midwinter Revels",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1764,6 +1937,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "452a7eb2e627e3a19387",
     "title": "The Royal Room: A 15th Anniversary Celebration",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1776,6 +1950,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "20bea4016311c8907f58",
     "title": "Lonnie Williams and more",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1788,6 +1963,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4f03593f7212edad6f4d",
     "title": "Fall DANCE Party!",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1800,6 +1976,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "62baea88da1a7b450ba4",
     "title": "GOOD GRIEF & Hollow Bodies",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1812,6 +1989,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b4554f263e1f7bfc24fa",
     "title": "Digital Music Creation Teen/Adult",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1824,6 +2002,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e136abe8ae5290f00696",
     "title": "Feldenkrais Method® - Awareness through Movement® Lessons",
     "start": "2026-12-15T19:00:00-08:00",
@@ -1836,6 +2015,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "36be5d225b53c6b6149d",
+    "title": "8-Bit Tuesday Night Weekly",
+    "start": "2026-12-15T19:00:00-08:00",
+    "city": "Renton",
+    "venue": "8 Bit Arcade bar",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Tuesday night at the 8-Bit. 3 Strike format unless the tournament director is feeling \"spicy\" Sign ups at 7 Start time at 7:30 Look for updates on Facebook: https://www.facebook.com/8bitarcaderenton</p>\\n",
+    "url": "https://skill-shot.com/event/8-bit-tuesday-night-weekly-4/2026-12-15/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "8cecc294490fc0994d1d",
     "title": "Holiday Friends & Family Concert",
     "start": "2026-12-15T19:30:00-08:00",
@@ -1848,6 +2041,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e2ad1a652d80d9dd5be8",
     "title": "Spanish Harlem Orchestra Salsa Navidad",
     "start": "2026-12-15T19:30:00-08:00",
@@ -1860,6 +2054,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "540f9a6d9ddcddd9518e",
     "title": "Findings Night with Jocelyn R.C.: Here Then: Together at Town Hall",
     "start": "2026-12-15T19:30:00-08:00",
@@ -1872,6 +2067,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "320806895aa7c24d3590",
     "title": "Head in the Clouds Trivia",
     "start": "2026-12-15T19:30:00-08:00",
@@ -1884,6 +2080,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8d598a94eb3731298bc1",
     "title": "Trivia Night",
     "start": "2026-12-15T19:30:00-08:00",
@@ -1896,6 +2093,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "49d8ebd69417d0eb617a",
     "title": "Trivia Night | Dave & Buster's - Lynnwood WA - TUE 730p @LeaderboardGames",
     "start": "2026-12-15T19:30:00-08:00",
@@ -1908,18 +2106,33 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "f4f93d65b6bea677d193",
+    "title": "Shift Change Tourney",
+    "start": "2026-12-15T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Gary&#8217;s Place",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Tuesday at Gary’s Place (West Seattle Arcade) Sign ups at 7:30 Matches start at 8:15 $5 buy in Pot splash 3 strike knockout</p>\\n",
+    "url": "https://skill-shot.com/event/shift-change-tourney-2/2026-12-15/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "ef8e08f40cd9d9021001",
     "title": "Drag Queen Bingo",
     "start": "2026-12-15T20:00:00-08:00",
     "city": "Seattle",
     "venue": "Unicorn",
-    "category": "Community events",
-    "score": 10,
+    "category": "Gaming & technology",
+    "score": 45,
     "description": "Enjoy free drag queen bingo hosted by Miss Texas 1988, alongside Izzy Access and Fraya Love. The event features vintage arcade games, audience participation, prizes, drinks, and drag performances in a circus-inspired setting.",
     "url": "https://baselocal.com/wa/bothell/events/#drag-queen-bingo",
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "870ea29a7c964fc102d0",
     "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
     "start": "2026-12-15T20:00:00-08:00",
@@ -1932,6 +2145,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "7a1ee1cb63c6a1dff42c",
+    "title": "Jupi-Tourney!",
+    "start": "2026-12-15T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Jupiter",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Three Strikes format Sign ups starting at 8:30pm with a 8:45pm start! $5 IFPA points! Hosted by Dwayne!</p>\\n",
+    "url": "https://skill-shot.com/event/jupi-tourney-11/2026-12-15/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "1979497823985305fb29",
     "title": "\"Here Then\" portrait experience",
     "start": "2026-12-15T21:00:00-08:00",
@@ -1944,6 +2171,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0abe153a1b20a156fe18",
     "title": "Karaoke Press Start with KJ Rex",
     "start": "2026-12-15T22:00:00-08:00",
@@ -1956,6 +2184,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b683b916fdf5e7da8b75",
     "title": "Specialized Move and Groove Holiday Showcase",
     "start": "2026-12-16T00:00:00-08:00",
@@ -1968,6 +2197,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "01239891b672ef97904e",
     "title": "Village Theatre Presents: Come From Away",
     "start": "2026-12-16T00:00:00-08:00",
@@ -1980,6 +2210,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2d501f8abf89f256f954",
     "title": "Eastside Coffee Outside",
     "start": "2026-12-16T07:00:00-08:00",
@@ -1992,6 +2223,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0b22a5a90054d5131998",
     "title": "Volunteering at EFN: Repack Project",
     "start": "2026-12-16T09:00:00-08:00",
@@ -2004,6 +2236,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e48c28cf8a527cd7bc56",
     "title": "Tiny Timbre - Art, Music & Stories for Tots",
     "start": "2026-12-16T09:15:00-08:00",
@@ -2016,6 +2249,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e0c3f14bf86acf60000b",
     "title": "Wednesday CheapSk8",
     "start": "2026-12-16T09:30:00-08:00",
@@ -2028,6 +2262,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6ce9bf8388131998f1c4",
     "title": "Inclusive Play to Learn | A Step Ahead Pierce County (registration required)",
     "start": "2026-12-16T10:00:00-08:00",
@@ -2040,6 +2275,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "09cce19c7b642e4d2bd6",
     "title": "Music Class + Open Sand Play with Ms. Jenny",
     "start": "2026-12-16T10:00:00-08:00",
@@ -2052,6 +2288,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1c78334bff4a22997b98",
     "title": "Light the World: Giving Machine",
     "start": "2026-12-16T10:00:00-08:00",
@@ -2064,6 +2301,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "264ee92b29a8a671db02",
     "title": "Dance Party!",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2076,6 +2314,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "27ec3b929b4d1769cb0f",
     "title": "Drop-In Fun",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2088,6 +2327,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "bf4670bafabd4d62c9c4",
     "title": "Play to Learn with Greentrike",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2100,6 +2340,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "370f752b2b6d4eed09d5",
     "title": "Play to Learn | Lakewood Library",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2112,6 +2353,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "ad918c306fe163e43c9e",
     "title": "Story Time for Toddlers",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2124,6 +2366,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5d193f204b82b21698bc",
     "title": "Free Watercolors Classes for Adults",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2136,6 +2379,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "16703b1cc8c6cc9881f6",
     "title": "Tiny Timbre Music",
     "start": "2026-12-16T10:30:00-08:00",
@@ -2148,6 +2392,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "068e2f3a03131281e5e4",
     "title": "Marine Life Center: Open",
     "start": "2026-12-16T11:00:00-08:00",
@@ -2160,6 +2405,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "2b1777f2671ea26528d8",
     "title": "In-Person Beading with NWBS at Crossroads Mall",
     "start": "2026-12-16T11:00:00-08:00",
@@ -2172,6 +2418,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "63cdde779542368522a4",
     "title": "Class: Holiday Cards & Wreaths in Watercolor, with Alyssa Grundmeyer",
     "start": "2026-12-16T11:00:00-08:00",
@@ -2184,6 +2431,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2416a0b46c69ee154412",
     "title": "El Cuento",
     "start": "2026-12-16T11:00:00-08:00",
@@ -2196,6 +2444,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9ba1e8b5647e1a49a372",
     "title": "Kent Healthcare Job Fair - Kent Career Fair",
     "start": "2026-12-16T11:00:00-08:00",
@@ -2208,6 +2457,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1e951451c4803115572e",
     "title": "Memory Café",
     "start": "2026-12-16T12:00:00-08:00",
@@ -2220,6 +2470,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b74cdb7c08419987978b",
     "title": "Baby Storytime",
     "start": "2026-12-16T13:00:00-08:00",
@@ -2232,6 +2483,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b54e44cfa306a8681ca7",
     "title": "Create + Connect: Jewish Art Series",
     "start": "2026-12-16T13:00:00-08:00",
@@ -2244,6 +2496,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "6bc9066f8cd9594bae33",
     "title": "WHS Music Boosters Fundraiser at Swanky Scoop",
     "start": "2026-12-16T13:00:00-08:00",
@@ -2256,6 +2509,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d9231aa129011442a401",
     "title": "Parkland Lutheran Church, Tacoma: Christmas at Parkland Lutheran",
     "start": "2026-12-16T13:30:00-08:00",
@@ -2268,6 +2522,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5f950abfb32e910ff2d1",
     "title": "Tiny Timbre",
     "start": "2026-12-16T13:45:00-08:00",
@@ -2280,6 +2535,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ef6bdfa11fde7f8fed63",
     "title": "Low Sensory @ Children's Museum",
     "start": "2026-12-16T14:00:00-08:00",
@@ -2292,6 +2548,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1d588575c397110580ad",
     "title": "Digital Commons",
     "start": "2026-12-16T14:00:00-08:00",
@@ -2304,6 +2561,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d8e151801f80361a1c45",
     "title": "Bee-Bots Programmatic Art",
     "start": "2026-12-16T15:30:00-08:00",
@@ -2316,6 +2574,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f69792021710ddab7838",
     "title": "Glass-Beaded Snowflakes",
     "start": "2026-12-16T15:30:00-08:00",
@@ -2328,6 +2587,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3d5107b5835428a443f5",
     "title": "Family STEAM Night with Greentrike: Astronomy",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2340,6 +2600,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "cea22e2580da5bb3f38e",
     "title": "Feeding Frenzy!",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2352,6 +2613,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "735fffa264cc5c3679ce",
     "title": "Puyallup History Room Drop In Hours",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2364,6 +2626,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3e3d78cad1621322fc26",
     "title": "Random Fandom",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2376,6 +2639,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e38250d9ad996a6ef629",
     "title": "Winter Spa Day",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2388,6 +2652,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "ffec59b5fc09a3fda5ea",
     "title": "Whiskey Wednesdays & Industry Night at Northwest Spirits Woodinville",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2400,6 +2665,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a2eb79506cb5b91b9ec3",
     "title": "CPR/AED & First Aid Training | December 16th | Bellevue, WA",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2412,6 +2678,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4b79e811240570e89289",
     "title": "CPR/AED & First Aid Training",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2424,6 +2691,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3baa671caa982b3fd830",
     "title": "Renton Art Lounge",
     "start": "2026-12-16T16:00:00-08:00",
@@ -2436,6 +2704,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f5329b6ada2b6e7c00a3",
     "title": "Amazing Spikers Volleyball",
     "start": "2026-12-16T16:30:00-08:00",
@@ -2448,6 +2717,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1cc26c92867d9c70342e",
     "title": "Birds and Brews at Narrows Brewing in Proctor",
     "start": "2026-12-16T17:00:00-08:00",
@@ -2460,6 +2730,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b58302a473bab8cbed3d",
     "title": "Pier into the Night",
     "start": "2026-12-16T17:00:00-08:00",
@@ -2472,6 +2743,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5c65feddae8958fd40af",
     "title": "Tacoma Community Ukulele Program Classes",
     "start": "2026-12-16T17:00:00-08:00",
@@ -2484,6 +2756,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a7c320a687c707a3d07d",
     "title": "Members' Dinner: Holiday Celebration",
     "start": "2026-12-16T17:00:00-08:00",
@@ -2496,6 +2769,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "18af52bc8cf2c967287c",
     "title": "Wednesdays",
     "start": "2026-12-16T17:00:00-08:00",
@@ -2508,6 +2782,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fa298b3dcdc85e4a76ac",
     "title": "Wednesday Community Meal",
     "start": "2026-12-16T17:00:00-08:00",
@@ -2520,6 +2795,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7968a735fbf641051921",
     "title": "Ignite Open Mic",
     "start": "2026-12-16T17:30:00-08:00",
@@ -2532,6 +2808,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "fe00a6cab3a098baf27d",
     "title": "Tacoma Armory: Cheap Skate",
     "start": "2026-12-16T17:30:00-08:00",
@@ -2544,6 +2821,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "cfa14b6d70a9a69aa120",
     "title": "Artificial Intelligence and the Future of Creativity",
     "start": "2026-12-16T17:30:00-08:00",
@@ -2556,6 +2834,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "602ff775578a487460f1",
     "title": "Winter Bazaar",
     "start": "2026-12-16T17:30:00-08:00",
@@ -2568,6 +2847,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7931ed8637b55047b77c",
     "title": "Jamtown Hand Drum Beginner Class",
     "start": "2026-12-16T17:45:00-08:00",
@@ -2580,6 +2860,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "998d5817663983550cc2",
     "title": "Little Vet Medical School",
     "start": "2026-12-16T17:45:00-08:00",
@@ -2592,6 +2873,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "566fb218f0ecc1ca4a18",
     "title": "Family Storytime",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2604,6 +2886,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "687d8d88c8dfa5a105c9",
     "title": "Java & Clay Gig Harbor: Cookies for Santa Pottery Class",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2616,6 +2899,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4ae7e7010116c6ba4c3d",
     "title": "Free Intro to Life Activation",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2628,6 +2912,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3150c6db7d00d0af60a5",
     "title": "By the Apple Tree",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2640,6 +2925,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f4b15e45d5b5b5e78657",
     "title": "Annie Eastwood & Billy Stapleton Duo at Sparrow",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2652,6 +2938,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7ea65cf663bbef5312f8",
     "title": "Bellevue Trivia Night",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2664,6 +2951,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b2acd138f39c11b0d5b7",
     "title": "AI Tech & Startup Night — Seattle",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2676,6 +2964,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a5c23f15f643c4ca0bd2",
     "title": "Holiday Hosting Workshop",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2688,6 +2977,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "184430dae60f43005ed6",
     "title": "Laser Winter Wonderland",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2700,6 +2990,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d9253eac3a7b98a0b42d",
     "title": "Game Night",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2712,6 +3003,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8608e22dd8b51ff365fd",
     "title": "Craft a HOLIDAY Rat!!",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2724,6 +3016,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1bde36b2992205e99112",
     "title": "Iyengar Yoga - Continuing Students",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2736,6 +3029,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4965ea22b942bf0256a3",
     "title": "Annie Eastwood &#038; Billy Stapleton Duo at Sparrow, Kirkland",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2748,6 +3042,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "49146097dece7e7635e5",
     "title": "Billy Stapleton &#038; Annie Eastwood at the Sparrow, Kirkland",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2760,6 +3055,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "a3ba76a4d4ed28db82c2",
     "title": "Velocity at The Spar",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2772,6 +3068,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "8f086301f89bbb460ed0",
     "title": "Trivia",
     "start": "2026-12-16T18:30:00-08:00",
@@ -2784,6 +3081,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "386cf1afd4418f4881d4",
     "title": "Can Can's Wonderland",
     "start": "2026-12-16T18:30:00-08:00",
@@ -2796,6 +3094,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b00e1d2b3dbad050526f",
     "title": "WEEKLIES: Pokemon CHAMPIONS",
     "start": "2026-12-16T18:30:00-08:00",
@@ -2808,6 +3107,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a5c17776c5c4ebd26649",
     "title": "Musingo",
     "start": "2026-12-16T18:30:00-08:00",
@@ -2820,6 +3120,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "03caa58db496109b03d6",
     "title": "Yin Yoga - Wed.",
     "start": "2026-12-16T18:30:00-08:00",
@@ -2832,6 +3133,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "e8da684712064d1026ca",
+    "title": "Another Castle&#8217;s Amazing Race Tournament",
+    "start": "2026-12-16T18:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Sign ups at 6:30 starts at 7:00, $5 entry. The first player knocked out gets free entry for next week\\'s tournament. Every player signed up and ACAE adds $1 to […]</p>\\n",
+    "url": "https://skill-shot.com/event/another-castles-amazing-race-tournament/2026-12-16/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "9ad791b170f54cd73b2b",
     "title": "MW4V SoundVetJam - Lakewold Gardens",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2844,6 +3159,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b9611acf67b41bda9864",
     "title": "Vicci Martinez & Emily Tarver",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2856,6 +3172,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "889b8b76a44e8eea7aec",
     "title": "Winter Concert Night One",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2868,6 +3185,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7fd59c177ff36a6ae7a5",
     "title": "The Power of Presence Sound Bath",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2880,6 +3198,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "02f26d282e4df11eea52",
     "title": "Sandbox Socials - Totem Lake - Kirkland - Tickets",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2892,6 +3211,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b455cec487e71e6b0421",
     "title": "\"Peach Bellini Sunset\" In Person Paint And Sip Event Wednesday 7:00 p.m. at Tapster Bellevue",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2904,6 +3224,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c2ecef62d8dd9b14aca3",
     "title": "Wine and Bingo @ 425 Cellars",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2916,6 +3237,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7894cb961290e35c4624",
     "title": "Foodies + New Friends: Kirkland | Giving Back Edition",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2928,6 +3250,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3d25e4af0eaf1924467b",
     "title": "Swervedriver",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2940,6 +3263,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ed2bf21787c814f16ce9",
     "title": "Hunny",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2952,6 +3276,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "16f51c6674bceaea1b90",
     "title": "Tracey Nelson",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2964,6 +3289,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4f5a4f5caccd6d1c4cb3",
     "title": "Hopvine Open Mic",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2976,6 +3302,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c5e229bd1e53746770b5",
     "title": "Co-Create Night: Watercolor & Lettering",
     "start": "2026-12-16T19:00:00-08:00",
@@ -2988,6 +3315,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c4a29a81345279af4cf5",
     "title": "Guided Breathwork Meditation X Soundbath",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3000,6 +3328,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c931a01d0f8c7c88a9c8",
     "title": "Fish Fry Friday (1)",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3012,6 +3341,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "65d947fbc07dc5342db7",
     "title": "Craft Traditional Tacos - Cooking Class in Seattle | Classpop!™",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3024,6 +3354,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9086bbc3580f81f14705",
     "title": "Open Mic at Peace of Mind Brewing",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3036,6 +3367,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "116513eb17122f3c188d",
     "title": "Jamtown Hand Drum Intermediate Class",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3048,6 +3380,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4702955716e2fccb910c",
     "title": "Velocity Christmas Show at the Spar, Tacoma",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3060,6 +3393,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "b0cbd63cccf0208347e9",
     "title": "Wednesdays Jam at the Valley, Tacoma",
     "start": "2026-12-16T19:00:00-08:00",
@@ -3072,6 +3406,33 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "f2db0619e6ffe716ca36",
+    "title": "Triple Knock Weekly",
+    "start": "2026-12-16T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Triple Knock",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food […]</p>\\n",
+    "url": "https://skill-shot.com/event/triple-knock-weekly-6/2026-12-16/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "0c176e134bdffbef8da1",
+    "title": "Shorty’s Clown Town Throw Down Championship Series",
+    "start": "2026-12-16T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>New: Shorty’s Clown Town Throw Down Championship Series 2026! No more IFPA points. Instead, the $1 player fee from every tournament will fund an end-of-year prize pot! Series ranking throughout […]</p>\\n",
+    "url": "https://skill-shot.com/event/shortys-clown-town-throw-down-championship-series/2026-12-16/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "200d035443f9465a9b2d",
     "title": "Cascadia Big Band Christmas Show",
     "start": "2026-12-16T19:30:00-08:00",
@@ -3084,6 +3445,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "6663d1d521a804c5c497",
     "title": "Year in Review 2026",
     "start": "2026-12-16T19:30:00-08:00",
@@ -3096,6 +3458,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "13abfae9d9f35b05cc0a",
     "title": "Keith Baggerly and more",
     "start": "2026-12-16T19:30:00-08:00",
@@ -3108,6 +3471,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "258230fe071560d69c74",
     "title": "Bellydance Classes in Bellevue - All levels",
     "start": "2026-12-16T19:40:00-08:00",
@@ -3120,6 +3484,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "91d1024f51d115439410",
     "title": "Brazilian Zouk on Hump-Day",
     "start": "2026-12-16T20:00:00-08:00",
@@ -3132,6 +3497,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "346cfa4d53233ca03da7",
     "title": "Loose Wing & The Hugs",
     "start": "2026-12-16T20:00:00-08:00",
@@ -3144,6 +3510,33 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "8418041fb8cd92ca7d19",
+    "title": "Add-a-Ball Weekly Flip Off",
+    "start": "2026-12-16T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Add-a-Ball Amusements",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Wednesday at Add-a-Ball Amusements! 8-ish sign up 8:30pm start 3 strikes format $5 entry IFPA Points</p>\\n",
+    "url": "https://skill-shot.com/event/add-a-ball-weekly-flip-off-5/2026-12-16/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "46aa52b1d3b8ea6b1174",
+    "title": "Hounds Tooth Weekly",
+    "start": "2026-12-16T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hounds Tooth Public House",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
+    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-16/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "782ff5d56775f192ac99",
     "title": "Leche: A Holiday Latinx Drag Show",
     "start": "2026-12-16T21:00:00-08:00",
@@ -3156,6 +3549,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "988229252edbd4fb0f7f",
     "title": "Mouth Wide Open Karaoke",
     "start": "2026-12-16T21:00:00-08:00",
@@ -3168,6 +3562,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c8aef669c3cd1039000b",
     "title": "Karaoke Night!",
     "start": "2026-12-16T21:00:00-08:00",
@@ -3180,6 +3575,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fc6a63b3095389fdbd48",
     "title": "Karaoke at O'Houlies Pub in Mountlake Terrace",
     "start": "2026-12-16T21:00:00-08:00",
@@ -3192,6 +3588,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "69da394f818af44f0d29",
+    "title": "Revenge of the Clowns",
+    "start": "2026-12-16T22:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up time; just be there before the start time and ask for Gus. Starts at 10:30 2-strike Top 2 payout $5 entry</p>\\n",
+    "url": "https://skill-shot.com/event/revenge-of-the-clowns/2026-12-16/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "32f19037faf7ae8eaad5",
     "title": "Tripe, Foxtail Buttplug Infestation, 6mmJade, ORTHODOXXER & Grimpeuse et Gaulouise (Baby Jesus Demon Party!) at The New Frontier Lounge",
     "start": "2026-12-17T00:00:00-08:00",
@@ -3204,6 +3614,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "6567d05892b961ac810b",
     "title": "Monthly Wildlife Photo Walk with Kenmore Camera and Eastside Audubon",
     "start": "2026-12-17T07:30:00-08:00",
@@ -3216,6 +3627,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "075937217e0144c9ddd5",
     "title": "December's Monthly Bird Walk",
     "start": "2026-12-17T08:00:00-08:00",
@@ -3228,6 +3640,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "153def636c2d336040e8",
     "title": "Silly Goose Scavenger Hunt",
     "start": "2026-12-17T09:00:00-08:00",
@@ -3240,6 +3653,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1c25a2a8c39df106f831",
     "title": "WAnder Tiny Movers & Grown-Ups",
     "start": "2026-12-17T09:30:00-08:00",
@@ -3252,6 +3666,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9f82063f7ed0dec0d5db",
     "title": "Discover Burien Winter Market",
     "start": "2026-12-17T10:00:00-08:00",
@@ -3264,6 +3679,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c02dabdbe9a68c2bf34d",
     "title": "Cuentos Bilingües / Bilingual Story Time",
     "start": "2026-12-17T10:30:00-08:00",
@@ -3276,6 +3692,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1af74530707c1fb9a412",
     "title": "Family Storytime",
     "start": "2026-12-17T10:30:00-08:00",
@@ -3288,6 +3705,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d768e39869927e52270b",
     "title": "WAnder Littles",
     "start": "2026-12-17T10:45:00-08:00",
@@ -3300,6 +3718,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "5785376e6717883a9b94",
     "title": "Green Lake Pickleball, Beginner Welcome Courts (Thursdays)",
     "start": "2026-12-17T11:00:00-08:00",
@@ -3312,6 +3731,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2fbcf2970121c3b9ad08",
     "title": "Bloodworks NW December Blood Drive",
     "start": "2026-12-17T11:30:00-08:00",
@@ -3324,6 +3744,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "54aa87de191895f8a1eb",
     "title": "Tambark Park Community Pack Walk",
     "start": "2026-12-17T11:30:00-08:00",
@@ -3336,6 +3757,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0f9bcfaa1e436eec9b13",
     "title": "Hot Open Studio",
     "start": "2026-12-17T11:30:00-08:00",
@@ -3348,6 +3770,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "344455e12a7bfc5b6bf9",
     "title": "Friends of the Library Pop-Up Sale",
     "start": "2026-12-17T12:00:00-08:00",
@@ -3360,6 +3783,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c52db555176c0d6c16c0",
     "title": "Play to Learn",
     "start": "2026-12-17T13:00:00-08:00",
@@ -3372,6 +3796,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7f61461d0a645f65e2b0",
     "title": "Explore the Estuary: Public Workshop Series",
     "start": "2026-12-17T13:00:00-08:00",
@@ -3384,6 +3809,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "089cb31cade5b3df105f",
     "title": "Hatha for EveryBODY | Shielded Roots Yoga (Thursdays @ 1 PM)",
     "start": "2026-12-17T13:00:00-08:00",
@@ -3396,6 +3822,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f4f88ba3419dd8fb94a9",
     "title": "Baby Storytime",
     "start": "2026-12-17T13:30:00-08:00",
@@ -3408,6 +3835,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7c867defc626476af74f",
     "title": "Foss Waterway Seaport: Holiday Workshop - Toy Boats",
     "start": "2026-12-17T15:00:00-08:00",
@@ -3420,6 +3848,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8457d4fc40dbe0ed1f5f",
     "title": "Third Thursdays",
     "start": "2026-12-17T15:00:00-08:00",
@@ -3432,6 +3861,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8ba1b89820f65a06411b",
     "title": "Talk Time: English Conversation Class",
     "start": "2026-12-17T15:00:00-08:00",
@@ -3444,6 +3874,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a3b78a947a8f330f2a07",
     "title": "Read to a Dog",
     "start": "2026-12-17T16:00:00-08:00",
@@ -3456,6 +3887,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "54486a2895bcea5d3159",
     "title": "Spa-la-la Event!",
     "start": "2026-12-17T16:00:00-08:00",
@@ -3468,6 +3900,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d7a04cab92dedbeeb53c",
     "title": "Mello-Aires Holiday Concert",
     "start": "2026-12-17T16:00:00-08:00",
@@ -3480,6 +3913,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "eb49ce6a55105f4e847c",
     "title": "Line Dancing",
     "start": "2026-12-17T16:00:00-08:00",
@@ -3492,6 +3926,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c6e9725e9e3772199fc4",
     "title": "Turbo Turkey Improv & Acting for Kids - Ages 4-6",
     "start": "2026-12-17T16:30:00-08:00",
@@ -3504,6 +3939,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0701d4d84032ccd60473",
     "title": "TGA Pickleball",
     "start": "2026-12-17T16:30:00-08:00",
@@ -3516,6 +3952,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ea682eb6555a5364be1a",
     "title": "Free Thursday Neighborhood Nights",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3528,6 +3965,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "46b7677825106e72f4d9",
     "title": "Neighborhood Nights",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3540,6 +3978,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "9dce6236e5ea49470008",
     "title": "Neighborhood Nights at Tacoma Art Museum",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3552,6 +3991,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "094902ec855eeb31322d",
     "title": "Unlimited STREET FOOD (Chaat & Snacks) BUFFET",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3564,6 +4004,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2c786a65527fb67207bb",
     "title": "KDA Sips and Sweaters Wine Walk",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3576,6 +4017,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9626ca38606f0df58480",
     "title": "Wine Tasting with Dineen Vintners",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3588,6 +4030,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "5aa2d36b210d8c2af20e",
     "title": "Drop-in Studio | Weaving Connections",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3600,6 +4043,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7969df2a4a106165ff1d",
     "title": "French Kiss: Memoirs of an American Chantuse in Paris",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3612,6 +4056,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a10e48983fe53d407865",
     "title": "December Art Walk",
     "start": "2026-12-17T17:00:00-08:00",
@@ -3624,6 +4069,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "aaf822813445e31a4d91",
     "title": "Cookies with Mrs. Claus",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3636,6 +4082,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f7396014c60d55404386",
     "title": "West Pierce Fire & Rescue Station 31: Santa at the Station",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3648,6 +4095,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "62938c6596fd24245f54",
     "title": "YB&B Book Club",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3660,6 +4108,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b63272bf3b27e143305b",
     "title": "Holiday Winter Market",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3672,6 +4121,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7017d86e12d767b46bd9",
     "title": "Herban Feast Group Tasting",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3684,6 +4134,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b3fe424a6d858ddd4450",
     "title": "Learn All About Funeral & Cremation Pre-Planning",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3696,6 +4147,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8adef3e218d760ea669e",
     "title": "Memories, Mugs & Me Time Workshop",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3708,6 +4160,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "5e07e52d822293b46c8c",
     "title": "Artists of Color Mixer",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3720,6 +4173,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "53435bf5609e3537c3a7",
     "title": "Sensory Friendly Winter Celebration! All are welcome!",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3732,6 +4186,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "be43a3497bf8b1550e1c",
     "title": "Turbo Turkey Improv & Acting for Kids - Ages 7-12",
     "start": "2026-12-17T17:30:00-08:00",
@@ -3744,6 +4199,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9fe26648d1a5be270404",
     "title": "Build Exchange: Tacoma's AI Builders Gathering",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3756,6 +4212,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "58b065f9a3d37d1448d6",
     "title": "Dimsum Dialogue presents WHAT's THE TEA?",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3768,6 +4225,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b1ccbb3b50d636293ed2",
     "title": "The Royal Oui & Adrienne Pierce & Ari Shine",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3780,6 +4238,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "51c5d3d4df40d5c52247",
     "title": "Otoconia :: Rotating Local Djs :: 3rd Thursday House Music Social",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3792,6 +4251,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e557e8a5105c90c8e97d",
     "title": "Community Board Game Night",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3804,6 +4264,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "29d68dea9654d68ea0fe",
     "title": "THURSDAY NIGHT TRIVIA AT THE 19TH HOLE!",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3816,6 +4277,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8021bc27023fdd4d49f9",
     "title": "Trivia Thursdays",
     "start": "2026-12-17T18:00:00-08:00",
@@ -3828,6 +4290,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "32541d64cf75457fac82",
+    "title": "Harborcade Monthly Pinball Tournament",
+    "start": "2026-12-17T18:00:00-08:00",
+    "city": "Gig Harbor",
+    "venue": "Locust Cider Gig Harbor",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Monthly pinball tournament in Gig Harbor $5 entry 3 strike format Sign ups start at 6pm 6:30pm flippers up Prizes and giveaways IFPA event All-Ages</p>\\n",
+    "url": "https://skill-shot.com/event/harborcade-monthly-pinball-tournament-2/2026-12-17/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "c8d861a3500fb3c8b33f",
     "title": "SOZO Church: Jingle Jam! Christmas Bash for Kids",
     "start": "2026-12-17T18:30:00-08:00",
@@ -3840,6 +4316,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d690ac0cffdf054384bb",
     "title": "Home for the Holidays",
     "start": "2026-12-17T18:30:00-08:00",
@@ -3852,6 +4329,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "dd13960156ac0e5f8c16",
     "title": "Gentle Yoga for Caregivers",
     "start": "2026-12-17T18:30:00-08:00",
@@ -3864,6 +4342,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "31f72217d109e77418e8",
     "title": "The Nutcracker: Symphony of Lights",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3876,6 +4355,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "bc5735a2162cf3ce89c3",
     "title": "Winter Concert Night Two",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3888,6 +4368,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3e565dbf260a9b682248",
     "title": "\"Holiday Snowman\" In Person Paint And Sip Event Thursday 7:00 p.m. at Tapster Bellevue",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3900,6 +4381,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "cecbbc8be2566bad0965",
     "title": "Trivia Thursdays at Northwest Spirits Woodinville",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3912,6 +4394,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "87e407cfc966cd826592",
     "title": "Winter Soul-stice Sound Bath",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3924,6 +4407,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4a339539399fb9694280",
     "title": "Crafty Thursday",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3936,6 +4420,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7c8f8f2fd74fbce42089",
     "title": "Takuya Nakamura",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3948,6 +4433,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "bccec7c6e43c0729a44f",
     "title": "Kellie Rose",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3960,6 +4446,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "5d329cca27fefe2dbce0",
     "title": "Washington Women's Basketball vs Santa Clara",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3972,6 +4459,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "190fd9f2b4fcffe52abc",
     "title": "Community Sound Bath",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3984,6 +4472,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e224d382268abe286955",
     "title": "EVENT: Magic TCG - Marvel Super Heroes Prerelease",
     "start": "2026-12-17T19:00:00-08:00",
@@ -3996,6 +4485,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4a042758e9f8162f9700",
     "title": "EseBree",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4008,6 +4498,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "91150fce092e3213a808",
     "title": "Yin Yoga with Soundbath - Thursday Evenings at Inner Alchemy",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4020,6 +4511,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "588462612c98f74c07b1",
     "title": "The Trio Bistrio",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4032,6 +4524,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "dbb22ace19bee54f0c2b",
     "title": "Trivia Thursday!",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4044,6 +4537,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3b1e9e11f07bbfef0393",
     "title": "Karaoke at the Lodge",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4056,6 +4550,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "831cf9755f64509ae0a0",
     "title": "Turbo Turkey Improv Beginners Class for Adults",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4068,6 +4563,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4c5239b830df98e56ce7",
     "title": "Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4080,6 +4576,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "fce6f9c12da5eb7f041b",
     "title": "Acoustic Open Jam Thursdays at North End on Pearl, Tacoma",
     "start": "2026-12-17T19:00:00-08:00",
@@ -4092,6 +4589,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "cdf727c14b9aedc0b6a5",
     "title": "David Benoit Christmas Tribute to Charlie Brown with Special Guest Courtney Fortune",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4104,6 +4602,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "831cd8e406b8d4e5f968",
     "title": "Craig Conant",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4116,6 +4615,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f3717a80afca082b849d",
     "title": "The New Vocabulary of Theatre",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4128,6 +4628,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4f6364cf4ea64a8306f4",
     "title": "Seattle Symphony: Handel Messiah",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4140,6 +4641,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c062ed0c741e12f27f40",
     "title": "Trivia - Geeks Who Drink",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4152,6 +4654,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "9234946c0b3abcffe457",
     "title": "Home for the Holidays: Critical Mass Big Band w/Danny Quintero & Sugartime Trio",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4164,6 +4667,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "63cee0d538b53ee7fc6e",
     "title": "How Now Brown Cow",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4176,6 +4680,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "76afd27f2147e6033786",
     "title": "'kristin Key's Chosen Family Christmas",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4188,6 +4693,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "dfc5f6b055a5854461be",
     "title": "TYLA - MOVED TO PARAMOUNT THEATRE",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4200,6 +4706,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "135e3ed446598bbc12b4",
     "title": "Kristin Key: The Chosen Family Christmas - Featuring The Carlile Family Band",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4212,6 +4719,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a79432307d9619b61dc9",
     "title": "Bharatnatyam Semi Classical Dance Workshop with Megha (Seattle, WA)",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4224,6 +4732,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "edab65276d8336283d73",
     "title": "Ugly Christmas Sweater Comedy Show",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4236,6 +4745,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "594e4bfba55926f59d53",
     "title": "BollyFusion Workshop with Megha (Seattle, WA)",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4248,6 +4758,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "642d1442672cfbd4ff10",
     "title": "Ruby Mimosa Presents: BurlesKaraoke",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4260,6 +4771,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "10e8c66038873758fa7d",
     "title": "Holiday Ball",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4272,6 +4784,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b566c42b58826a3d9da9",
     "title": "Susie Philipsen",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4284,6 +4797,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b35f66496d0e12480361",
     "title": "Basic",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4296,6 +4810,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "deb6036e8d1b0617f9e8",
     "title": "Lonnie Williams Band at the Salmon Bay Eagles",
     "start": "2026-12-17T20:00:00-08:00",
@@ -4308,6 +4823,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "3a7dc5545793f0ccf585",
+    "title": "Zootopia Tournament",
+    "start": "2026-12-17T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Eastlake Zoo Tavern",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every third Thursday at the East Lake Zoo $3 3 Strike Starts at 8</p>\\n",
+    "url": "https://skill-shot.com/event/zootopia-tournament/2026-12-17/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "3ddc551dfd0af3953d71",
     "title": "Salsa – Bachata – Merengue – Cumbia",
     "start": "2026-12-17T20:30:00-08:00",
@@ -4320,6 +4849,20 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
+    "id": "d910df2e88ef1d6b83b7",
+    "title": "Thursday $2 Come Up",
+    "start": "2026-12-17T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Jupiter",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Two dollars! Two strikes! Too much fun!two Sign ups at 8:30 Starting at 8:45 $2 IFPA points Hosted by Dwayme</p>\\n",
+    "url": "https://skill-shot.com/event/thursday-2-come-up-2/2026-12-17/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "dd24708088dfa49893a6",
     "title": "The Cypher",
     "start": "2026-12-17T21:00:00-08:00",
@@ -4332,6 +4875,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "ed6893079436190c66f0",
     "title": "Getaway Tavern Karaoke - Thursday & Friday",
     "start": "2026-12-17T21:00:00-08:00",
@@ -4344,6 +4888,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e8c7a604fa5672e1ccc1",
     "title": "Y2K THURSDAYS AT TRINITY- SEATTLE’S #1 THURSDAY NIGHT PARTY",
     "start": "2026-12-17T22:00:00-08:00",
@@ -4356,6 +4901,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "397197ec119bc870df0b",
     "title": "The Great Puzzle-Off: Ugly Sweater Edition",
     "start": "2026-12-18T00:00:00-08:00",
@@ -4368,6 +4914,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1d12f94be1f306bd4de5",
     "title": "KIDSTAGE PRESENTS: Footloose, The Musical",
     "start": "2026-12-18T00:00:00-08:00",
@@ -4380,6 +4927,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "73a56d7ba7d6a89459df",
     "title": "2026 ETC Holiday Smash",
     "start": "2026-12-18T08:45:00-08:00",
@@ -4392,6 +4940,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "28a040bed593a4421c20",
     "title": "Kirkland Community Weekend",
     "start": "2026-12-18T09:00:00-08:00",
@@ -4404,6 +4953,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "88426cff4af54a8f1506",
     "title": "My First Holiday Party",
     "start": "2026-12-18T09:00:00-08:00",
@@ -4416,6 +4966,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1426daccddcb7a436635",
     "title": "Iyengar Yoga - Beginning Students",
     "start": "2026-12-18T09:30:00-08:00",
@@ -4428,6 +4979,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "13b1e813d89052b8894e",
     "title": "Creative Aging: Adorned: Wearable Art for the Aging Body",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4440,6 +4992,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "427c36370cc06fb40c72",
     "title": "Play to Learn",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4452,6 +5005,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e8a869d789a766fa4faa",
     "title": "Tacoma Children's Museum",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4464,6 +5018,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a2771feb228cf900cb8e",
     "title": "Wee Ones Weekly | Fall 2026",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4476,6 +5031,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f0e5b531bca2edda00d8",
     "title": "the Old Cannery Furniture: Sensory Sensitive Photos with Santa",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4488,6 +5044,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "0ba199fafa1d62849473",
     "title": "Winter Solstice Soul Spa",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4500,6 +5057,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b85c740b4a926f7c555b",
     "title": "Family Story Time",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4512,6 +5070,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "54e3d79e1bb9fdbfc05e",
     "title": "December Sew Thoughtful Charity Sewing Event",
     "start": "2026-12-18T10:00:00-08:00",
@@ -4524,6 +5083,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2c414a498f0a8c4651de",
     "title": "Story Time for Babies",
     "start": "2026-12-18T10:15:00-08:00",
@@ -4536,6 +5096,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f59d8da0aa5382613a66",
     "title": "Musical Instrument Exploration",
     "start": "2026-12-18T10:30:00-08:00",
@@ -4548,6 +5109,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "ac5c39012622e3528ba6",
     "title": "Family Storytime",
     "start": "2026-12-18T11:00:00-08:00",
@@ -4560,6 +5122,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1d38c81a7c57e50cf524",
     "title": "Play Time",
     "start": "2026-12-18T11:00:00-08:00",
@@ -4572,6 +5135,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3f2c00448cf72b4fd0b6",
     "title": "Bellevue Job Fair - Bellevue Career Fair",
     "start": "2026-12-18T11:00:00-08:00",
@@ -4584,6 +5148,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4d40054ea939c92e20b0",
     "title": "SkillCon Seattle 2026",
     "start": "2026-12-18T11:00:00-08:00",
@@ -4596,6 +5161,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a2e0bd7e85b8eb6cdf5f",
     "title": "Kent Job Fair - Kent Career Fair",
     "start": "2026-12-18T11:00:00-08:00",
@@ -4608,6 +5174,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8e84a0c757f64986201b",
     "title": "Story Time for Mixed Ages",
     "start": "2026-12-18T11:15:00-08:00",
@@ -4620,6 +5187,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e6579c3474c5a11c8c7b",
     "title": "Shell Holiday Shop",
     "start": "2026-12-18T12:00:00-08:00",
@@ -4632,6 +5200,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "13726e695a5839677e31",
     "title": "Play Time",
     "start": "2026-12-18T12:30:00-08:00",
@@ -4644,6 +5213,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "2e862cfd034463fcf32f",
     "title": "Baby Storytime",
     "start": "2026-12-18T13:00:00-08:00",
@@ -4656,6 +5226,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5769c3baa601d96d38b2",
     "title": "Meditation Event: Stillness Starts Here",
     "start": "2026-12-18T13:00:00-08:00",
@@ -4668,6 +5239,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c88c5a7090c8d373979f",
     "title": "Talk Time: English Conversation Practice",
     "start": "2026-12-18T13:00:00-08:00",
@@ -4680,6 +5252,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "81a1fd2102e676de9298",
     "title": "Lindberg Designer Showcase",
     "start": "2026-12-18T14:00:00-08:00",
@@ -4692,6 +5265,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3be895f66db3633c6a84",
     "title": "Digital Commons",
     "start": "2026-12-18T14:00:00-08:00",
@@ -4704,6 +5278,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fb6cfc4589547e89233e",
     "title": "Tacoma Boat Builders Make & Take Pop-Up",
     "start": "2026-12-18T15:00:00-08:00",
@@ -4716,6 +5291,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "87f7ee0de16efa2b2e76",
     "title": "Mommy & Me",
     "start": "2026-12-18T16:00:00-08:00",
@@ -4728,6 +5304,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "168531b51c16015ef7e1",
     "title": "Tacoma Creates: Mommy & Me",
     "start": "2026-12-18T16:00:00-08:00",
@@ -4740,6 +5317,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "85755b2f5e1d3dca2a44",
     "title": "WildLanterns: Night Owls",
     "start": "2026-12-18T16:00:00-08:00",
@@ -4752,6 +5330,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "deb0d0ed4f60422c4919",
     "title": "Happy Hour",
     "start": "2026-12-18T16:00:00-08:00",
@@ -4764,6 +5343,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7667243b3d0a1c8ee05d",
     "title": "Waterfront Holiday Market",
     "start": "2026-12-18T16:00:00-08:00",
@@ -4776,6 +5356,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3dff28019b34709594eb",
     "title": "The Holiday Lane: Free Neighborhood Holiday Lights Contest",
     "start": "2026-12-18T16:30:00-08:00",
@@ -4788,6 +5369,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "700620d85583a5e8b6ec",
     "title": "Cole Street, Enumclaw: Reindeer on Cole",
     "start": "2026-12-18T17:00:00-08:00",
@@ -4800,6 +5382,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "59c124840e286b167430",
     "title": "Client Appreciation Holiday Celebration",
     "start": "2026-12-18T17:00:00-08:00",
@@ -4812,6 +5395,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "caf5f0a42741c4a74275",
     "title": "Holiday Downtown Art Walk",
     "start": "2026-12-18T17:00:00-08:00",
@@ -4824,6 +5408,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c7c8f39603771c15cede",
     "title": "Holiday Art Show Opening",
     "start": "2026-12-18T17:00:00-08:00",
@@ -4836,6 +5421,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7ebded859859e54e9aa3",
     "title": "Holiday Cocoa Party & Raffle",
     "start": "2026-12-18T17:00:00-08:00",
@@ -4848,6 +5434,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "624410dd8fd20a18690a",
     "title": "Ed Pepple Court Community Celebration",
     "start": "2026-12-18T17:30:00-08:00",
@@ -4860,6 +5447,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c2e9a3241d5e5f3d605f",
     "title": "Espresso 101: Home Barista Fundamentals with Seattle Coffee Gear",
     "start": "2026-12-18T17:30:00-08:00",
@@ -4872,6 +5460,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4cef7e78baac85bc7e12",
     "title": "Sip and Centerpiece- A Floral Design Class",
     "start": "2026-12-18T17:30:00-08:00",
@@ -4884,6 +5473,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f6471903a816c4eaead3",
     "title": "Seattle Language Exchange Friday | Make Friends, Learn Languages & Culture",
     "start": "2026-12-18T17:30:00-08:00",
@@ -4896,6 +5486,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "438916b077e28f3a7662",
     "title": "Illusions of Elvis Christmas Dinner and Christmas Show",
     "start": "2026-12-18T17:30:00-08:00",
@@ -4908,6 +5499,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d1691f60aead08ce6f17",
     "title": "Live Music Fridays at Northwest Spirits Woodinville",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4920,6 +5512,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "14350d243f5f0aefb6ac",
     "title": "Holiday Pajama Party!",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4932,6 +5525,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3201b8e4b7ef2a09ecd0",
     "title": "Improv Happy Hour",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4944,6 +5538,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "231d6b710a24c16c0ff0",
     "title": "Otoconia :: Rotating Local Djs :: 1st Fridays House Music Social",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4956,6 +5551,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "282b1c9c6c73671c4b5c",
     "title": "WEEKLIES: Pokemon TCG Standard Tournament",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4968,6 +5564,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "a5fec77255c43e5234f4",
     "title": "Figure Drawing at Side Rail Collective",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4980,6 +5577,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "6c3ca633310c781db8ca",
     "title": "Ian Ayers at Prohibition Cellars (Tacoma)",
     "start": "2026-12-18T18:00:00-08:00",
@@ -4992,6 +5590,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "6df8ea23b60e61a33698",
     "title": "Bonney Lake High School: The Coats Holiday Show",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5004,6 +5603,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f04c06f087ea44bd3e37",
     "title": "Electric Boots - Elton John Time Machine",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5016,6 +5616,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "f2ba769540697a713b63",
     "title": "Kids Christmas | Christmas Express",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5028,6 +5629,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "7fb22f5263a718e87b28",
     "title": "2026 The Nutcracker - Holiday Performances",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5040,6 +5642,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d431c0c8825f2452b907",
     "title": "Movie Nights: Elf",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5052,6 +5655,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "688df07d339781a3b4de",
     "title": "Rain City Doom Fest 2026",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5064,6 +5668,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "bf71dd2350c4d7b28a72",
     "title": "Washington Gymnastics vs Purple and Gold Showcase",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5076,6 +5681,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1df48ecc41a519f98050",
     "title": "Holiday Charity Event ~ GIVING BACK to the Future 2026",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5088,6 +5694,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "5e699772ce5c2fc31f19",
     "title": "The Coats",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5100,6 +5707,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "0df528077d9d99d1f90f",
     "title": "A Charlie Brown Christmas",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5112,6 +5720,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a4dac16c76dc896a04a3",
     "title": "The Nutcracker: Symphony of Lights",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5124,6 +5733,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "baaeb331574d488bd59c",
     "title": "Babaji's Kriya Yoga Level 1 Initiation",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5136,6 +5746,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d2799a1e7d9eee2a1f64",
     "title": "Arijit and more",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5148,6 +5759,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1405282c35479e04b08c",
     "title": "Haley Johnsen Holiday Show",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5160,6 +5772,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c7820e371711bc4ff152",
     "title": "Live Music with Chase Rabideau",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5172,6 +5785,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1664fd4409bd7e976daa",
     "title": "Stand-Up Comedy with Jerry Miner featuring Duane Goad @ Darby Winery",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5184,6 +5798,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "8f912a2bf734a5a33bf7",
     "title": "Dusty Slay: The Neighborhood Guy",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5196,6 +5811,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "bee935b2b0320c81610c",
     "title": "Brittany Anjou",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5208,6 +5824,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "3ab4ba0eb41ef0bb2d80",
     "title": "Train Breaks Down",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5220,6 +5837,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "51f29d61d06c5b97b3db",
     "title": "Plant Bingo",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5232,6 +5850,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "5c0602483c704046fec5",
     "title": "JUNHEE",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5244,6 +5863,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "b2735fca4c14d85cee45",
     "title": "Witcho Ugly Ass Christmas Sweater Party | Live Music, Wine & Holiday Vibes",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5256,6 +5876,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "1b2cbc1c916aed794e36",
     "title": "Barony of Wyewood Monthly Social — Dec 2026",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5268,6 +5889,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "31ad535b0af27f485fae",
     "title": "Foodies + New Friends: Giving Back Edition",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5280,6 +5902,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "757635559538f36ce01e",
     "title": "3rd Fridays at Black & Tan Hall!",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5292,6 +5915,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "16d8b265bb067be57daa",
     "title": "Stevie &#038; The Blue Flames at Kimball Coffeehouse, Gig Harbor",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5304,6 +5928,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "f3905a7b5db57d9b706f",
     "title": "Mark Dufresne Band at the North City Bistro, Shoreline",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5316,6 +5941,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "96e865f76e2ee88823f9",
     "title": "The Groove colony and the loose floorboards at The Valley",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5328,6 +5954,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "9c6c9be8211ed8b99d9d",
     "title": "Seattle Thunderbirds vs Calgary Hitmen",
     "start": "2026-12-18T19:05:00-08:00",
@@ -5340,6 +5967,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "e67121380abe223f4b56",
     "title": "Pickleball Open Gym - Issaquah",
     "start": "2026-12-18T19:30:00-08:00",
@@ -5352,6 +5980,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "233fd356160c5b4edf5b",
     "title": "ZOUK WEEKENDER ✨ HARUMI & KAMACHO",
     "start": "2026-12-18T19:30:00-08:00",
@@ -5364,6 +5993,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "4e9d0a7c71d5175c5922",
     "title": "Crack Sabbath Xmas Show!",
     "start": "2026-12-18T19:30:00-08:00",
@@ -5376,6 +6006,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "93584ee17aaaae38befb",
     "title": "Music BINGO | Dave & Buster's - Bellevue WA - FRI 8p @LeaderboardGames",
     "start": "2026-12-18T20:00:00-08:00",
@@ -5388,6 +6019,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "66744425871e5fdeb29e",
     "title": "Fridays at LaVida: Salsa & Bachata Social + Classes",
     "start": "2026-12-18T20:00:00-08:00",
@@ -5400,6 +6032,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "d0745e62880ca12c521c",
     "title": "All Stars No Stripes at the Salmon Bay Eagles, Seattle",
     "start": "2026-12-18T20:00:00-08:00",
@@ -5412,6 +6045,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "b89792c08474b5918b80",
     "title": "Artificial Heat + ABC Quick, Yost at The New Frontier Lounge",
     "start": "2026-12-18T20:00:00-08:00",
@@ -5424,6 +6058,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "80f6e30bb84671cde504",
     "title": "Lyle Ronglien at Center Bar at Emerald Queen Casino",
     "start": "2026-12-18T20:00:00-08:00",
@@ -5436,6 +6071,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "372cf813729151e0abe2",
     "title": "12/18 Harmonious at The Lime",
     "start": "2026-12-18T21:30:00-08:00",
@@ -5448,6 +6084,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "2dbd090103b1dd9bb762",
     "title": "CON TODO, EN LA POSADA AFTER DARK",
     "start": "2026-12-18T22:00:00-08:00",
@@ -5460,6 +6097,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "74ec5a5c01debfeebfff",
     "title": "Soulful Duo at Rock the Dock Pub & Grill",
     "start": "2026-12-19T00:00:00-08:00",
@@ -5472,6 +6110,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "eea228575801a5bd6170",
     "title": "Tacoma Cars and Coffee - LeMay American Car Museum",
     "start": "2026-12-19T09:00:00-08:00",
@@ -5484,6 +6123,7 @@
     "source": "Western Washington Firebirds calendar export"
   },
   {
+    "major": false,
     "id": "e6d4d6582a3cd1ca513c",
     "title": "Drop-in Hikes at Point Defiance",
     "start": "2026-12-19T09:00:00-08:00",
@@ -5496,6 +6136,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "814d2539c4d29a3fad37",
     "title": "Tacoma Cars and Coffee",
     "start": "2026-12-19T09:00:00-08:00",
@@ -5508,6 +6149,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a36711eb6154c911a476",
     "title": "Artisan Makers Market",
     "start": "2026-12-19T09:00:00-08:00",
@@ -5520,6 +6162,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "78988b1b556f4eecfa42",
     "title": "The Learning Experience, Edgewood: Pictures with Santa",
     "start": "2026-12-19T09:30:00-08:00",
@@ -5532,6 +6175,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d61eb0c944e64e7e7cbc",
     "title": "Issaquah Cars & Coffee + Holiday Toy Drive",
     "start": "2026-12-19T10:00:00-08:00",
@@ -5544,6 +6188,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "cbb90d06cf34ae8e4204",
     "title": "Winter Solstice Gathering",
     "start": "2026-12-19T10:00:00-08:00",
@@ -5556,6 +6201,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "c554c0c8c3714bdd3ca7",
     "title": "Everest Park Forest Stewardship Event",
     "start": "2026-12-19T10:00:00-08:00",
@@ -5568,6 +6214,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "fe86ef81f31829d8144a",
     "title": "Christmas Meditation",
     "start": "2026-12-19T10:00:00-08:00",
@@ -5580,6 +6227,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "79f485f7827ff2095857",
     "title": "Unlimited BREAKFAST BUFFET",
     "start": "2026-12-19T10:00:00-08:00",
@@ -5592,6 +6240,7 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "major": false,
     "id": "725cf59bec94c8f8888d",
     "title": "Art in the Atelier: Merry Card Making",
     "start": "2026-12-19T10:30:00-08:00",
@@ -5604,6 +6253,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e4e7657d904fb250dcd8",
     "title": "Play Time",
     "start": "2026-12-19T10:30:00-08:00",
@@ -5616,6 +6266,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b0ed137293347a54c1c7",
     "title": "Read to a Dog",
     "start": "2026-12-19T10:30:00-08:00",
@@ -5628,6 +6279,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a11ad0a3acde7c5d4461",
     "title": "Alex's Safe Place, University Place: Holiday Magic",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5640,6 +6292,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d9cea46b1380648dce33",
     "title": "Cole Street Game Vault: Lorcana KiDs Club!",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5652,6 +6305,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d36222bb4b03c035027e",
     "title": "Family STEAM Days",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5664,6 +6318,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "00cb6eb00807eb664b72",
     "title": "Grit City Harley-Davidson: Photos with Santa & the Elves",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5676,6 +6331,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "98c50ad548a9654b1350",
     "title": "Holiday Blast at Eastside Community Center",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5688,6 +6344,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1eb68c9ab53b797c8e9e",
     "title": "Lake Kathryn Hero ACE Hardware & Grocery, Gig Harbor: FREE Photos with Santa & The Grinch",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5700,6 +6357,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b723a245c85231d65fcf",
     "title": "The Old Cannery Furniture: Free Santa Photos",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5712,6 +6370,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5a5815e9adf85edbe9de",
     "title": "Сказки на русском/Russian Storytime",
     "start": "2026-12-19T11:00:00-08:00",
@@ -5724,6 +6383,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "95be0bd58f4343b8af88",
     "title": "Sprouting Joy Children's Music Therapy Group",
     "start": "2026-12-19T11:30:00-08:00",
@@ -5736,6 +6396,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b25cf495033c30004d1f",
     "title": "Dock Walk",
     "start": "2026-12-19T12:00:00-08:00",
@@ -5748,6 +6409,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "21b400f1845ad5ee5aa7",
     "title": "Galaxy Theatres Gig Harbor: Photos with Santa",
     "start": "2026-12-19T12:00:00-08:00",
@@ -5760,6 +6422,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f382c42226a705674ed8",
     "title": "Santa Photos at Harbor History Museum",
     "start": "2026-12-19T12:00:00-08:00",
@@ -5772,6 +6435,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "ac988a05c42a172bb0dc",
+    "title": "NWPC Free Play Open House",
+    "start": "2026-12-19T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 60,
+    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball machines alongside our members! Go the NWPC website for more info about the Collective and their different events: https://nwpinballcoll",
+    "url": "https://skill-shot.com/event/nwpc-free-play-open-house-5/2026-12-19/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "6da860c283067df895b4",
     "title": "Monarch Diaper Bank at the Children’s Museum of Tacoma",
     "start": "2026-12-19T13:00:00-08:00",
@@ -5784,6 +6461,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7ec075a1647d78d65092",
     "title": "Motions & Patterns: A Children’s Planetarium Show",
     "start": "2026-12-19T13:00:00-08:00",
@@ -5796,6 +6474,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "7951acc6a6f62ccf2f68",
+    "title": "Flipperspill",
+    "start": "2026-12-19T13:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Olaf&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly Saturday tournament 1:30 sign ups 2 PM start 3 strikes $5</p>\\n",
+    "url": "https://skill-shot.com/event/flipperspill/2026-12-19/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "840e8ae45ac9eeedb89e",
     "title": "Pantages Theater: Tacoma City Ballet - The Nutcracker",
     "start": "2026-12-19T14:00:00-08:00",
@@ -5808,6 +6500,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "9b9376a55ecb8be7e1d3",
     "title": "Puppets Please Marionettes",
     "start": "2026-12-19T14:00:00-08:00",
@@ -5820,6 +6513,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f84bb16685bb56949e64",
     "title": "Craftopia Free Craft Night",
     "start": "2026-12-19T15:00:00-08:00",
@@ -5832,6 +6526,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c23af661cb87d388904d",
     "title": "Fireside: Holiday Night at Museum of Glass",
     "start": "2026-12-19T17:00:00-08:00",
@@ -5844,6 +6539,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a961b03b036b8a23add0",
     "title": "McMillin Farm Collective, Puyallup: Rock N Roll BINGO – Holiday Songs Edition",
     "start": "2026-12-19T17:00:00-08:00",
@@ -5856,6 +6552,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6952b183cdc3a4bc8408",
     "title": "106 & Sleigh: Holiday Music and Dance Countdown",
     "start": "2026-12-19T18:00:00-08:00",
@@ -5868,6 +6565,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "90e62e7765ebea4001d3",
     "title": "Dusty Souls at The Spar",
     "start": "2026-12-19T19:00:00-08:00",
@@ -5880,6 +6578,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "f5751261249767b6c1de",
     "title": "Donny and Heather Jones, &#8220;The Soulful Duo&#8221; at Rock The Dock, Tacoma",
     "start": "2026-12-19T19:00:00-08:00",
@@ -5892,6 +6591,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "370dd3e3091bb7036c99",
     "title": "Stickshift Annie with Kimball Conant &#038; The Fugitives at Leif Erikson Hall, Seattle",
     "start": "2026-12-19T19:00:00-08:00",
@@ -5904,6 +6604,33 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "5c9c246b4cb40c84edfe",
+    "title": "ACAE Weekly 3-Strike",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Another Castle Arcade Edition Edmonds weekly: Classic head to head 3-strike knockout Registration @ 7pm Flippers Up @ 8pm $5 100% cash payouts to the top 4 All-ages</p>\\n",
+    "url": "https://skill-shot.com/event/acae-weekly-3-strike-2/2026-12-19/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "a592df0c6be142b4521c",
+    "title": "Alki Flip",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Gary&#8217;s Place",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>$100 Pot Splash! $5 Entry Fee 3rd Saturday of Every Month Sign-ups at 7:00 PM Tournament Starts at 7:30 PM</p>\\n",
+    "url": "https://skill-shot.com/event/alki-flip/2026-12-19/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "f5cf738fa8943addb631",
     "title": "Purdy's Public House, Sumner: The Hipsters",
     "start": "2026-12-19T20:00:00-08:00",
@@ -5916,6 +6643,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "083b941bbcaeb53466a3",
     "title": "Lyle Ronglien at Center Bar at Emerald Queen Casino",
     "start": "2026-12-19T20:00:00-08:00",
@@ -5928,6 +6656,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "bcdd7311d33eae2f0c10",
     "title": "Hiram B. Freedom & His Honky Tonk Holy Ghost Revival at The Valley",
     "start": "2026-12-19T20:00:00-08:00",
@@ -5940,6 +6669,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "75af054d5f0dab4f18ca",
     "title": "Rock &#038; Roll Magic at Dawson&#8217;s",
     "start": "2026-12-19T21:00:00-08:00",
@@ -5952,6 +6682,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "84989e95d67ca36fbff8",
     "title": "The Old Cannery Furniture: Free Santa Photos",
     "start": "2026-12-20T11:00:00-08:00",
@@ -5964,6 +6695,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "04e42e9ce8bdd9860f7d",
     "title": "STEAM Sunday",
     "start": "2026-12-20T13:30:00-08:00",
@@ -5976,6 +6708,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1ff2a9a35e7accf06081",
     "title": "University Place Library: Christmas Crafting Party",
     "start": "2026-12-20T13:30:00-08:00",
@@ -5988,6 +6721,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "ee63a644d7333caaa667",
     "title": "Pantages Theater: Tacoma City Ballet - The Nutcracker",
     "start": "2026-12-20T14:00:00-08:00",
@@ -6000,6 +6734,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "2a723df67a12f6fda3be",
     "title": "106 & Sleigh: Holiday Music and Dance Countdown",
     "start": "2026-12-20T15:00:00-08:00",
@@ -6012,6 +6747,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8b8233b92fa03c4b159c",
     "title": "The Kareem Kandi World Orchestra @ Museum of Glass",
     "start": "2026-12-20T15:00:00-08:00",
@@ -6024,6 +6760,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "af428134838f7045afdc",
     "title": "Washington Blues Society Holiday Party at Aurora Borealis",
     "start": "2026-12-20T16:00:00-08:00",
@@ -6036,6 +6773,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "92010ad464a12ffabac3",
     "title": "Rhubarb Sumner: Rhubarb Family Christmas with Meghanne Storey & Brandt Parke",
     "start": "2026-12-20T17:00:00-08:00",
@@ -6048,6 +6786,33 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "eb6cfbd3eb047cc58bc6",
+    "title": "Still Drunk Sundays Double Header",
+    "start": "2026-12-20T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Kraken Bar &#038; Lounge",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Two pinball tournaments on the same day at the Kraken! The first one begin sign ups at 5 with a 5:30 start time. The second tourney begin sign ups at 8 with a 8:30 start time. -ish! Format depends on the number of players. $5</p>\\n",
+    "url": "https://skill-shot.com/event/still-drunk-sundays-double-header/2026-12-20/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "54ffb3f2c1b25e557e1a",
+    "title": "Airport Tavern Matchplay Tournament",
+    "start": "2026-12-20T17:30:00-08:00",
+    "city": "Tacoma",
+    "venue": "Airport Tavern",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Airport Tavern Matchplay Tournament: 1st and 3rd Sunday. IFPA. Tavern pays fee. $10. Registration at 5:15. Starts at 6. 5 rounds matchplay qualifying. Single elimination bracket final</p>\\n",
+    "url": "https://skill-shot.com/event/airport-tavern-matchplay-tournament/2026-12-20/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "13dd20f775b636f830c0",
     "title": "Puget Sound Pizza Lakewood: Family-Friendly A Very Merry Disney Christmas Trivia",
     "start": "2026-12-20T18:00:00-08:00",
@@ -6060,6 +6825,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "71bd888910f64778ed29",
     "title": "Puget Sound Pizza Lakewood: Family-Friendly Food & Drink Trivia",
     "start": "2026-12-20T18:00:00-08:00",
@@ -6072,6 +6838,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c5323301c77d7e6092cb",
     "title": "Tim Hall Blues Jam every Sunday at Zesty’s Steakhouse, Lakewood",
     "start": "2026-12-20T18:00:00-08:00",
@@ -6084,6 +6851,33 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "824930686fc3b5ae7e7b",
+    "title": "ACAE Sunday Tournament",
+    "start": "2026-12-20T18:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Sunday 6pm $5 3 strike knockout All-Ages</p>\\n",
+    "url": "https://skill-shot.com/event/acae-sunday-tournament/2026-12-20/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "7903683c2ace5816b52e",
+    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
+    "start": "2026-12-20T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
+    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-20/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "3931a9e3459000f86727",
     "title": "Sunday Blues at the Spar, Silver Tongued Devils, Tacoma",
     "start": "2026-12-20T19:00:00-08:00",
@@ -6096,6 +6890,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "968b80a9857920fcf62e",
     "title": "Silver Tongued Devils at The Spar",
     "start": "2026-12-20T19:00:00-08:00",
@@ -6108,6 +6903,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "97912cee0018bcb90208",
     "title": "50+ Day Trip - Model Train Festival - Norpoint",
     "start": "2026-12-21T00:00:00-08:00",
@@ -6120,6 +6916,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "279e3f6f27d7347bb4d9",
     "title": "All-Day Sports and Play Winter Break Camp at Jefferson",
     "start": "2026-12-21T00:00:00-08:00",
@@ -6132,6 +6929,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3a0f9d560ec625c1b6a1",
     "title": "Bricks 4 Kidz - LEGO Camp",
     "start": "2026-12-21T00:00:00-08:00",
@@ -6144,6 +6942,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "009434e42502c8d52fd5",
     "title": "Snapology: Holiday Creator's Club Camp",
     "start": "2026-12-21T00:00:00-08:00",
@@ -6156,6 +6955,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c0ab7fca84916a00b896",
     "title": "Light Up the Night",
     "start": "2026-12-21T14:00:00-08:00",
@@ -6168,6 +6968,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "783fba169db5f53996b9",
     "title": "Science Explorers",
     "start": "2026-12-21T16:00:00-08:00",
@@ -6180,6 +6981,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a5e337330f6cf1c942a6",
     "title": "Health Sovereignty Celebration - Coping with Grief During Winter",
     "start": "2026-12-21T17:00:00-08:00",
@@ -6192,6 +6994,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "2dd46f13d895229c8286",
+    "title": "Multiball Mondays",
+    "start": "2026-12-21T17:30:00-08:00",
+    "city": "Woodinville",
+    "venue": "Black Raven Brewery",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) 13+ (almost all-ages)</p>\\n",
+    "url": "https://skill-shot.com/event/multiball-mondays-2/2026-12-21/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "2f94aba99ba98bc19a4d",
     "title": "Beach Monitoring- Purdy Sand Spit",
     "start": "2026-12-21T19:00:00-08:00",
@@ -6204,6 +7020,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8a18f25d5005dd0c8f17",
     "title": "Read to a Robot & Toys for Rescue Animals",
     "start": "2026-12-22T11:00:00-08:00",
@@ -6216,6 +7033,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6aabaae7701cda991128",
     "title": "Tacoma Dome: 2026 Hams for the Holidays",
     "start": "2026-12-22T12:00:00-08:00",
@@ -6228,6 +7046,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "55e4d2fd2a5291fbbf6b",
     "title": "City of Milton: East Pierce Fire Santa Run",
     "start": "2026-12-22T12:30:00-08:00",
@@ -6240,6 +7059,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5b4ad0d9ac86271a0968",
     "title": "Baby Storytime",
     "start": "2026-12-22T13:00:00-08:00",
@@ -6252,6 +7072,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "89370f30cb21964c1b50",
     "title": "Art Exploration",
     "start": "2026-12-22T16:30:00-08:00",
@@ -6264,6 +7085,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3e220013bea76a5f741a",
     "title": "Random Fandom",
     "start": "2026-12-22T16:30:00-08:00",
@@ -6276,6 +7098,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4e3bdd93a7c64826f61f",
     "title": "Art Studio 27, University Place: Kids ONLY! Holiday Gift Making Workshop",
     "start": "2026-12-22T17:30:00-08:00",
@@ -6288,6 +7111,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8cd806c503ada26edb5e",
     "title": "Family Storytime",
     "start": "2026-12-22T18:00:00-08:00",
@@ -6300,6 +7124,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "39c3d095d38741d57712",
     "title": "Stacy Jones Band Family Christmas with Nick Mardon at the Blackwater Brewing Company, North Bend",
     "start": "2026-12-22T18:30:00-08:00",
@@ -6312,6 +7137,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "f4e90c658eb6e040c0de",
     "title": "Beach Monitoring – DeMolay Sandspit",
     "start": "2026-12-22T19:00:00-08:00",
@@ -6324,6 +7150,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "568c65f67c25c4d72901",
     "title": "Pajama Storytime",
     "start": "2026-12-22T19:00:00-08:00",
@@ -6336,6 +7163,33 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "048e5cdf099401789808",
+    "title": "8-Bit Tuesday Night Weekly",
+    "start": "2026-12-22T19:00:00-08:00",
+    "city": "Renton",
+    "venue": "8 Bit Arcade bar",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Tuesday night at the 8-Bit. 3 Strike format unless the tournament director is feeling \"spicy\" Sign ups at 7 Start time at 7:30 Look for updates on Facebook: https://www.facebook.com/8bitarcaderenton</p>\\n",
+    "url": "https://skill-shot.com/event/8-bit-tuesday-night-weekly-4/2026-12-22/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "fe31a15b7bc92441d00a",
+    "title": "Shift Change Tourney",
+    "start": "2026-12-22T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Gary&#8217;s Place",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Tuesday at Gary’s Place (West Seattle Arcade) Sign ups at 7:30 Matches start at 8:15 $5 buy in Pot splash 3 strike knockout</p>\\n",
+    "url": "https://skill-shot.com/event/shift-change-tourney-2/2026-12-22/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "0260c2e6197f6e1b9fdf",
     "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
     "start": "2026-12-22T20:00:00-08:00",
@@ -6348,6 +7202,33 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "c75b6d738d6baf4d5313",
+    "title": "NWPC Open House Vinyl Night",
+    "start": "2026-12-22T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Open House Vinyl Night at the Northwest Pinball Collective every 2nd and 4th Tuesdays of the month. 20+ games on freeplay, BYOB, and bring some records to play! Doors open to the public at 8pm $5 suggested donation for non-members. Go the NWPC website for more info about the Collective and their different events: https://nwpinballcollective.org/",
+    "url": "https://skill-shot.com/event/nwpc-open-house-vinyl-night-2/2026-12-22/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "8bce7db02167c922c838",
+    "title": "Jupi-Tourney!",
+    "start": "2026-12-22T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Jupiter",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Three Strikes format Sign ups starting at 8:30pm with a 8:45pm start! $5 IFPA points! Hosted by Dwayne!</p>\\n",
+    "url": "https://skill-shot.com/event/jupi-tourney-11/2026-12-22/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "46f0a38bebd85dce66e9",
     "title": "Saint Patrick Catholic Church: Mom's Group",
     "start": "2026-12-23T10:00:00-08:00",
@@ -6360,6 +7241,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a38356010437d1a7b541",
     "title": "Salish Sea Storytime",
     "start": "2026-12-23T11:30:00-08:00",
@@ -6372,6 +7254,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "9b237e8b78fef0f2192b",
     "title": "Bookbinding and Creative Writing Calligraphy",
     "start": "2026-12-23T16:30:00-08:00",
@@ -6384,6 +7267,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "63726ed6dc7db870faea",
     "title": "Firemind Brewing: Ignite Open Mic",
     "start": "2026-12-23T17:30:00-08:00",
@@ -6396,6 +7280,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5273c6817fde90858e4a",
     "title": "Avelon Ballroom, Tacoma: Carols + Candles – Christmas Eve Eve with Union Church",
     "start": "2026-12-23T18:00:00-08:00",
@@ -6408,6 +7293,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6a376fe0fce87a7a41c3",
     "title": "Family Storytime",
     "start": "2026-12-23T18:00:00-08:00",
@@ -6420,6 +7306,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6605b79baa4c78ce4d27",
     "title": "SOZO Church, Tacoma: Christmas Candlelight Service",
     "start": "2026-12-23T18:00:00-08:00",
@@ -6432,6 +7319,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "375758dca64c9d10eb19",
     "title": "Octopus Ballet at Tk Irish Pub &#038; Eatery, Puyallup",
     "start": "2026-12-23T18:00:00-08:00",
@@ -6444,6 +7332,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "ae7e73bff203de600e27",
+    "title": "Another Castle&#8217;s Amazing Race Tournament",
+    "start": "2026-12-23T18:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Sign ups at 6:30 starts at 7:00, $5 entry. The first player knocked out gets free entry for next week\\'s tournament. Every player signed up and ACAE adds $1 to the prize pool because more players means more money. Plus three games are on free play all day? All-Ages</p>\\n",
+    "url": "https://skill-shot.com/event/another-castles-amazing-race-tournament/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "cd4eff70d27679e67b3e",
     "title": "6th & Proctor Tacoma Comedy Club: Festivus - Comedy Show for the Rest of Us",
     "start": "2026-12-23T19:00:00-08:00",
@@ -6456,6 +7358,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "49b5f0a47d6c79d289fe",
     "title": "Life Center Central Campus, Tacoma: Christmas at Life Center",
     "start": "2026-12-23T19:00:00-08:00",
@@ -6468,6 +7371,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "2191297269c2204b23c4",
     "title": "Maia Santell &#038; House Blend Holiday Show on the Mill Town Stage, Milton",
     "start": "2026-12-23T19:00:00-08:00",
@@ -6480,6 +7384,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "d311b070acce63246e02",
     "title": "Funky Jazz at the Spar, King Dre Trio, Tacoma",
     "start": "2026-12-23T19:00:00-08:00",
@@ -6492,6 +7397,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "d4d80bdb405a412bb559",
     "title": "King Dre at The Spar",
     "start": "2026-12-23T19:00:00-08:00",
@@ -6504,6 +7410,33 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "0a4d8f2a5131ebeec812",
+    "title": "Triple Knock Weekly",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Triple Knock",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food in.</p>\\n",
+    "url": "https://skill-shot.com/event/triple-knock-weekly-6/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "4e54e9d30a3b5468db98",
+    "title": "Shorty’s Clown Town Throw Down Championship Series",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>New: Shorty’s Clown Town Throw Down Championship Series 2026! No more IFPA points. Instead, the $1 player fee from every tournament will fund an end-of-year prize pot! Series ranking throughout the year will qualify players toward an end of year championship playoffs. More details in series TBD. Group matchplay format (subject to change). $5 ent",
+    "url": "https://skill-shot.com/event/shortys-clown-town-throw-down-championship-series/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "010fbf0b4d88f44e0bfb",
     "title": "Beach Monitoring- Kopachuck State Park",
     "start": "2026-12-23T20:00:00-08:00",
@@ -6516,6 +7449,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d49a2c804355fc72d767",
     "title": "Billy Shew at Dawson's Bar & Grill",
     "start": "2026-12-23T20:00:00-08:00",
@@ -6528,6 +7462,46 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "332bd35293492e0f8bdd",
+    "title": "Hounds Tooth Weekly",
+    "start": "2026-12-23T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hounds Tooth Public House",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
+    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "ada1e7ab400357e7c8f4",
+    "title": "Add-a-Ball Weekly Flip Off",
+    "start": "2026-12-23T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Add-a-Ball Amusements",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Wednesday at Add-a-Ball Amusements! 8-ish sign up 8:30pm start 3 strikes format $5 entry IFPA Points</p>\\n",
+    "url": "https://skill-shot.com/event/add-a-ball-weekly-flip-off-5/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "c121e0db73a76a9a6330",
+    "title": "Revenge of the Clowns",
+    "start": "2026-12-23T22:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up time; just be there before the start time and ask for Gus. Starts at 10:30 2-strike Top 2 payout $5 entry</p>\\n",
+    "url": "https://skill-shot.com/event/revenge-of-the-clowns/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "78b2734f1294f4527cfc",
     "title": "All Branches Closed",
     "start": "2026-12-24T00:00:00-08:00",
@@ -6540,6 +7514,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "80982396ff8e8a87ee39",
     "title": "Bradley Lake Park: Christmas Eve Ugly Sweater 5K Run/Walk & Elf Kids' Dash",
     "start": "2026-12-24T08:30:00-08:00",
@@ -6552,6 +7527,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "efa264ce05352fb69434",
     "title": "Wright Park: Jingle Bell Run",
     "start": "2026-12-24T09:00:00-08:00",
@@ -6564,6 +7540,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "fb4435d386dbbff21e79",
     "title": "Marine Life Center- Holiday Hours (Early Closure)",
     "start": "2026-12-24T11:00:00-08:00",
@@ -6576,6 +7553,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d86fe4d75fb6f6264ff9",
     "title": "Discovery Community Church, Tacoma: Christmas Eve with Discovery",
     "start": "2026-12-24T16:00:00-08:00",
@@ -6588,6 +7566,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e18705b27063187318d9",
     "title": "Inspiration Bible Church, Tacoma: Christmas Eve Service",
     "start": "2026-12-24T17:00:00-08:00",
@@ -6600,6 +7579,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "58f922f6212362434ce4",
     "title": "Mount Cross Evangelical Lutheran Church, University Place: Christmas Eve Family Service – The One for Kids!",
     "start": "2026-12-24T17:00:00-08:00",
@@ -6612,6 +7592,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "dfdb7c51562681a104bd",
     "title": "Northwest Community Church: Christmas Eve Service",
     "start": "2026-12-24T17:00:00-08:00",
@@ -6624,6 +7605,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "be85a996d4b92ea39346",
     "title": "Mark Hurwitz and Gin Creek at the McMenamins Spanish Ballroom, Tacoma",
     "start": "2026-12-24T17:00:00-08:00",
@@ -6636,6 +7618,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "ab8edfbeb5d2422779a8",
     "title": "CenterPoint Christian Fellowship, Tacoma: Christmas Eve at CenterPoint",
     "start": "2026-12-24T19:00:00-08:00",
@@ -6648,6 +7631,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4b28b6330795b6f47249",
     "title": "Billy Shew at Dawson's Bar & Grill",
     "start": "2026-12-24T19:00:00-08:00",
@@ -6660,6 +7644,20 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "7968e4be5c6b2bea019f",
+    "title": "Thursday $2 Come Up",
+    "start": "2026-12-24T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Jupiter",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Two dollars! Two strikes! Too much fun!two Sign ups at 8:30 Starting at 8:45 $2 IFPA points Hosted by Dwayme</p>\\n",
+    "url": "https://skill-shot.com/event/thursday-2-come-up-2/2026-12-24/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "bd059f53901c0dc3723e",
     "title": "Marine Life Center- CLOSED for Holiday",
     "start": "2026-12-25T00:00:00-08:00",
@@ -6672,6 +7670,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e190b77e9c7165fed77e",
     "title": "Library Closed for Holiday",
     "start": "2026-12-25T09:00:00-08:00",
@@ -6684,6 +7683,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "0dcdea2a8047649fdf69",
     "title": "Ft. Nisqually Picnic Shelter: Tots on the Trail",
     "start": "2026-12-25T10:00:00-08:00",
@@ -6696,6 +7696,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1a6e3de2500cabeda2be",
     "title": "Cole Street Game Vault: Lorcana KiDs Club!",
     "start": "2026-12-26T11:00:00-08:00",
@@ -6708,6 +7709,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "ef2220e9a7101bdef2db",
+    "title": "Flipperspill",
+    "start": "2026-12-26T13:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Olaf&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly Saturday tournament 1:30 sign ups 2 PM start 3 strikes $5</p>\\n",
+    "url": "https://skill-shot.com/event/flipperspill/2026-12-26/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "e2db9c721e89f812e9ca",
     "title": "Science Saturday",
     "start": "2026-12-26T14:00:00-08:00",
@@ -6720,6 +7735,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "ac489d3eeb8eea6e8ad6",
     "title": "The Gist at The Urban Elk",
     "start": "2026-12-26T18:00:00-08:00",
@@ -6732,6 +7748,20 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "51cf206f85bd80de764f",
+    "title": "NWPC Monthly Pingolf",
+    "start": "2026-12-26T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Northwest Pinball Collective Pingolf Tournament Every 4th Saturday 9 holes of pinball fun All machines on free play Everyone gets to play each game at their pace, making it an excellent format for beginners and experts alike. Top 4 earn cash prize Doors at 6pm Tournament begins at 7 $10 for non-members $5 for members […]</p>\\n",
+    "url": "https://skill-shot.com/event/nwpc-monthly-pingolf/2026-12-26/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "71bb37315f468805a912",
     "title": "Boxing Day double Bill at the Madison Pub, Everett",
     "start": "2026-12-26T19:00:00-08:00",
@@ -6744,6 +7774,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "67d244be73538618ec6b",
+    "title": "ACAE Weekly 3-Strike",
+    "start": "2026-12-26T19:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Another Castle Arcade Edition Edmonds weekly: Classic head to head 3-strike knockout Registration @ 7pm Flippers Up @ 8pm $5 100% cash payouts to the top 4 All-ages</p>\\n",
+    "url": "https://skill-shot.com/event/acae-weekly-3-strike-2/2026-12-26/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "c58bb7cbf9fa3697c917",
     "title": "Plaid Lion (with Everything Invisible Trio & Guilded Lilly) at The Valley",
     "start": "2026-12-26T20:00:00-08:00",
@@ -6756,6 +7800,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "d412e224c269eb672139",
     "title": "Platinum Soul at Dawson&#8217;s, Tacoma",
     "start": "2026-12-26T21:00:00-08:00",
@@ -6768,6 +7813,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "d1f149887dafa1de137f",
     "title": "Platinum at Dawson's Bar & Grill",
     "start": "2026-12-26T21:00:00-08:00",
@@ -6780,6 +7826,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "2496f00ca01da9864d96",
     "title": "The Kareem Kandi World Orchestra at O'Malley's Irish Pub",
     "start": "2026-12-27T11:00:00-08:00",
@@ -6792,6 +7839,72 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "e5176c6cc72ecdde20e1",
+    "title": "Triple Knock Last Sunday Tournament",
+    "start": "2026-12-27T12:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Triple Knock",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Rotating format of 3x group knockout and 7x fair strike group knockout. IFPA sanctioned (Fee paid by The Triple Knock) $5 buy-in Registration at 12 Starts at 1</p>\\n",
+    "url": "https://skill-shot.com/event/triple-knock-last-sunday-tournament-2/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "8c4401fac4fcb753b8bd",
+    "title": "GPA 4th Sunday Max Matchplay",
+    "start": "2026-12-27T15:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Georgetown Pizza &#038; Arcade",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Max Matchplay qualifying. Top qualifiers move on to Matchplay finals. $10 buy in. 3:30pm signups. 4:00pm start All Ages</p>\\n",
+    "url": "https://skill-shot.com/event/gpa-4th-sunday-max-matchplay/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "8f8883411742429d36b9",
+    "title": "Still Drunk Sundays Double Header",
+    "start": "2026-12-27T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Kraken Bar &#038; Lounge",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Two pinball tournaments on the same day at the Kraken! The first one begin sign ups at 5 with a 5:30 start time. The second tourney begin sign ups at 8 with a 8:30 start time. -ish! Format depends on the number of players. $5</p>\\n",
+    "url": "https://skill-shot.com/event/still-drunk-sundays-double-header/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "5aad20a43a94a2e1b2a9",
+    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
+    "start": "2026-12-27T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
+    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "d0744aa1af40bd173af9",
+    "title": "ACAE Sunday Tournament",
+    "start": "2026-12-27T18:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Sunday 6pm $5 3 strike knockout All-Ages</p>\\n",
+    "url": "https://skill-shot.com/event/acae-sunday-tournament/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "15b44a9c6a8116d16b86",
     "title": "Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma",
     "start": "2026-12-27T19:00:00-08:00",
@@ -6804,6 +7917,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "54d0079558d9e5dd503c",
     "title": "Sunday Blues at the Spar, Blues Redemption, Tacoma",
     "start": "2026-12-27T19:00:00-08:00",
@@ -6816,6 +7930,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "61f61aeae65573c9bd2c",
     "title": "Billy Shew at Dawson's Bar & Grill",
     "start": "2026-12-27T19:00:00-08:00",
@@ -6828,6 +7943,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "8a5866ccfe64afcd2c75",
     "title": "Blues Redemption at The Spar",
     "start": "2026-12-27T19:00:00-08:00",
@@ -6840,6 +7956,20 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "05e0c88ece4d924beeb3",
+    "title": "Airport Tavern Sunday Knockout",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Airport Tavern",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Airport Weekly: 2nd & 4th Sunday. 3x knockout. $5 buy-in Non-IFPA Registration at 7. Starts at 7:30. $25 pot splash with 10 players. $50 with 20.</p>\\n",
+    "url": "https://skill-shot.com/event/airport-tavern-weekly-4/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "eb25ef6b5cc45234d98e",
     "title": "Bricks 4 Kidz - LEGO Camp",
     "start": "2026-12-28T00:00:00-08:00",
@@ -6852,6 +7982,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "255363f9cf0867990c85",
     "title": "Snapology: Holiday Robotics Camp",
     "start": "2026-12-28T00:00:00-08:00",
@@ -6864,6 +7995,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "39f401e9ad37e3ca091d",
     "title": "The Kareem Kandi World Orchestra @ Museum of Glass",
     "start": "2026-12-28T13:00:00-08:00",
@@ -6876,6 +8008,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "d23685d8634d519ccd86",
+    "title": "Multiball Mondays",
+    "start": "2026-12-28T17:30:00-08:00",
+    "city": "Woodinville",
+    "venue": "Black Raven Brewery",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) 13+ (almost all-ages)</p>\\n",
+    "url": "https://skill-shot.com/event/multiball-mondays-2/2026-12-28/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "f1cd97cd433f9cfd1f16",
     "title": "Kacey Evans at El Gaucho Tacoma",
     "start": "2026-12-29T18:00:00-08:00",
@@ -6888,6 +8034,33 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "2ac23e46a3f493cca60f",
+    "title": "8-Bit Tuesday Night Weekly",
+    "start": "2026-12-29T19:00:00-08:00",
+    "city": "Renton",
+    "venue": "8 Bit Arcade bar",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Tuesday night at the 8-Bit. 3 Strike format unless the tournament director is feeling \"spicy\" Sign ups at 7 Start time at 7:30 Look for updates on Facebook: https://www.facebook.com/8bitarcaderenton</p>\\n",
+    "url": "https://skill-shot.com/event/8-bit-tuesday-night-weekly-4/2026-12-29/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "a022a88102f6673aad52",
+    "title": "Shift Change Tourney",
+    "start": "2026-12-29T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Gary&#8217;s Place",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Tuesday at Gary’s Place (West Seattle Arcade) Sign ups at 7:30 Matches start at 8:15 $5 buy in Pot splash 3 strike knockout</p>\\n",
+    "url": "https://skill-shot.com/event/shift-change-tourney-2/2026-12-29/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "d24ffde726f45d9a1655",
     "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
     "start": "2026-12-29T20:00:00-08:00",
@@ -6900,6 +8073,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "f7a5eb91c0b1b7b87cc3",
+    "title": "Jupi-Tourney!",
+    "start": "2026-12-29T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Jupiter",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Three Strikes format Sign ups starting at 8:30pm with a 8:45pm start! $5 IFPA points! Hosted by Dwayne!</p>\\n",
+    "url": "https://skill-shot.com/event/jupi-tourney-11/2026-12-29/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "3aa1945da36b39aa423e",
     "title": "Salish Sea Storytime",
     "start": "2026-12-30T11:30:00-08:00",
@@ -6912,6 +8099,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "2b567cbbee0d7b45fca2",
     "title": "ChompSaw Creations",
     "start": "2026-12-30T13:00:00-08:00",
@@ -6924,6 +8112,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c6700e6cfd71e90b2715",
     "title": "Gamer Guild",
     "start": "2026-12-30T15:30:00-08:00",
@@ -6936,6 +8125,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "006f162e1fae2b56d582",
     "title": "Bookbinding and Creative Writing Calligraphy",
     "start": "2026-12-30T16:30:00-08:00",
@@ -6948,6 +8138,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b663a3ae99c928ae2967",
     "title": "Mark Riley at the TK Irish Pub &#038; Eatery, Puyallup",
     "start": "2026-12-30T18:00:00-08:00",
@@ -6960,6 +8151,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "12fa77852c3da9c420b4",
+    "title": "Another Castle&#8217;s Amazing Race Tournament",
+    "start": "2026-12-30T18:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Sign ups at 6:30 starts at 7:00, $5 entry. The first player knocked out gets free entry for next week\\'s tournament. Every player signed up and ACAE adds $1 to the prize pool because more players means more money. Plus three games are on free play all day? All-Ages</p>\\n",
+    "url": "https://skill-shot.com/event/another-castles-amazing-race-tournament/2026-12-30/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "07166a00b2bd6e95f84c",
     "title": "Wednesdays Jam at the Valley, Tacoma",
     "start": "2026-12-30T19:00:00-08:00",
@@ -6972,6 +8177,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "a817eed61f051ee602db",
     "title": "Funky Jazz at the Spar with SPF-6, Tacoma",
     "start": "2026-12-30T19:00:00-08:00",
@@ -6984,6 +8190,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "89233639c7fd8e44350f",
     "title": "Spf6 at The Spar",
     "start": "2026-12-30T19:00:00-08:00",
@@ -6996,6 +8203,72 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "3e306bcdf074bae602ec",
+    "title": "Triple Knock Weekly",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Triple Knock",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food in.</p>\\n",
+    "url": "https://skill-shot.com/event/triple-knock-weekly-6/2026-12-30/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "e01bca703a64636aeabf",
+    "title": "Shorty’s Clown Town Throw Down Championship Series",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>New: Shorty’s Clown Town Throw Down Championship Series 2026! No more IFPA points. Instead, the $1 player fee from every tournament will fund an end-of-year prize pot! Series ranking throughout the year will qualify players toward an end of year championship playoffs. More details in series TBD. Group matchplay format (subject to change). $5 ent",
+    "url": "https://skill-shot.com/event/shortys-clown-town-throw-down-championship-series/2026-12-30/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "b4dd8e92d533dcd9fd3e",
+    "title": "Hounds Tooth Weekly",
+    "start": "2026-12-30T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hounds Tooth Public House",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
+    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-30/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "050b648b17525efa1312",
+    "title": "Add-a-Ball Weekly Flip Off",
+    "start": "2026-12-30T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Add-a-Ball Amusements",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every Wednesday at Add-a-Ball Amusements! 8-ish sign up 8:30pm start 3 strikes format $5 entry IFPA Points</p>\\n",
+    "url": "https://skill-shot.com/event/add-a-ball-weekly-flip-off-5/2026-12-30/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "d8ea882b5282dd7fd200",
+    "title": "Revenge of the Clowns",
+    "start": "2026-12-30T22:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up time; just be there before the start time and ask for Gus. Starts at 10:30 2-strike Top 2 payout $5 entry</p>\\n",
+    "url": "https://skill-shot.com/event/revenge-of-the-clowns/2026-12-30/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "34304b51aa698a6b5cbc",
     "title": "Usual Suspects (New Year's Eve Party) at The Urban Elk",
     "start": "2026-12-31T00:00:00-08:00",
@@ -7008,6 +8281,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "fed415246692046126a7",
     "title": "Marine Life Center- Holiday Hours (Early Closure)",
     "start": "2026-12-31T11:00:00-08:00",
@@ -7020,6 +8294,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c015e528641977cb7c72",
     "title": "Afternoon Year's Eve",
     "start": "2026-12-31T13:30:00-08:00",
@@ -7032,6 +8307,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "44e8477e308df4c93f9c",
     "title": "New Years Eve Kick Off Celebration",
     "start": "2026-12-31T18:00:00-08:00",
@@ -7044,6 +8320,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5d23949178fa39322771",
     "title": "Tacoma Light Trail",
     "start": "2026-12-31T18:00:00-08:00",
@@ -7056,6 +8333,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d7d9fcf8c6765c94162a",
     "title": "The Cutwinkles at The Valley",
     "start": "2026-12-31T19:00:00-08:00",
@@ -7068,6 +8346,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "0a9ea0ba9dbd28cf6403",
     "title": "New Years Eve Party with Heather Jones &#038; The Groove Masters at Dawsons Bar and Grill, Tacoma",
     "start": "2026-12-31T20:30:00-08:00",
@@ -7080,6 +8359,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "ce7c2070ef67760a1ae4",
     "title": "New Years Blues Jam at The Salmon Bay Eagles, Seattle",
     "start": "2026-12-31T20:30:00-08:00",
@@ -7092,6 +8372,20 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
+    "id": "2cea02ba11fabe6c9f42",
+    "title": "Thursday $2 Come Up",
+    "start": "2026-12-31T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Jupiter",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Two dollars! Two strikes! Too much fun!two Sign ups at 8:30 Starting at 8:45 $2 IFPA points Hosted by Dwayme</p>\\n",
+    "url": "https://skill-shot.com/event/thursday-2-come-up-2/2026-12-31/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "266b0baf2cbf136b4c29",
     "title": "Ring in the New Year with Saltwater Sky and Engage at Purdy&#8217;s, Sumner",
     "start": "2026-12-31T21:00:00-08:00",
@@ -7104,6 +8398,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "6b4b80dcbe370861640f",
     "title": "Marine Life Center- CLOSED for Holiday",
     "start": "2027-01-01T00:00:00-08:00",
@@ -7116,6 +8411,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c4e1ac94d775e5c81642",
     "title": "Starry Constellation Scavenger Hunt",
     "start": "2027-01-01T09:00:00-08:00",
@@ -7128,6 +8424,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1f3f6960bf1af19891c1",
     "title": "COMMIT",
     "start": "2027-01-02T00:00:00-08:00",
@@ -7140,6 +8437,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6430e5bf2ebd99b49b40",
     "title": "Gateway Park Birding Walk (Courtesy of Key Peninsula Parks)",
     "start": "2027-01-02T08:30:00-08:00",
@@ -7152,6 +8450,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7cdfa85f10259b704093",
     "title": "Gateway Park: Bird Walk",
     "start": "2027-01-02T08:30:00-08:00",
@@ -7164,6 +8463,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3636b560779b3b9f39ef",
     "title": "ESL Classes",
     "start": "2027-01-02T09:00:00-08:00",
@@ -7176,6 +8476,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8d8992d9f10698aefeef",
     "title": "Writer's Club",
     "start": "2027-01-02T10:00:00-08:00",
@@ -7188,6 +8489,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "31a40727a79f1db0a9f6",
     "title": "Prominent Chess Club Tournament",
     "start": "2027-01-02T12:00:00-08:00",
@@ -7200,6 +8502,33 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "9c024527671e596bb1f2",
+    "title": "NWPC Free Play Open House",
+    "start": "2027-01-02T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 60,
+    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball machines alongside our members! Go the NWPC website for more info about the Collective and their different events: https://nwpinballcoll",
+    "url": "https://skill-shot.com/event/nwpc-free-play-open-house-6/2027-01-02/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "c7a90748d35dd557994e",
+    "title": "Flipperspill",
+    "start": "2027-01-02T13:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Olaf&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly Saturday tournament 1:30 sign ups 2 PM start 3 strikes $5</p>\\n",
+    "url": "https://skill-shot.com/event/flipperspill/2027-01-02/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "92173c6958bd9ade5422",
     "title": "Cody Bartells (album release & birthday show) + Kyle James Bain at The New Frontier Lounge",
     "start": "2027-01-02T19:00:00-08:00",
@@ -7212,6 +8541,20 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
+    "id": "54b291515e96f9180a07",
+    "title": "ACAE Weekly 3-Strike",
+    "start": "2027-01-02T19:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Another Castle Arcade Edmonds",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Another Castle Arcade Edition Edmonds weekly: Classic head to head 3-strike knockout Registration @ 7pm Flippers Up @ 8pm $5 100% cash payouts to the top 4 All-ages</p>\\n",
+    "url": "https://skill-shot.com/event/acae-weekly-3-strike-2/2027-01-02/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "5ff06379f164f8a1caa9",
     "title": "Coffee with the Birds: Loons",
     "start": "2027-01-03T00:00:00-08:00",
@@ -7224,6 +8567,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f01f857d07c688029f3a",
     "title": "Beginning Ballet 5-7Y",
     "start": "2027-01-04T00:00:00-08:00",
@@ -7236,6 +8580,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c7025dc744864c6e9cd7",
     "title": "Beginning Jazz 5-7Y",
     "start": "2027-01-04T00:00:00-08:00",
@@ -7248,6 +8593,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7edefd01c53547ae0254",
     "title": "Creative Movement 3-4Y",
     "start": "2027-01-04T00:00:00-08:00",
@@ -7260,6 +8606,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "cd362ed609269a73999d",
     "title": "Harbor Gymnastics: Beginner Tumbling (1st-5th)",
     "start": "2027-01-04T00:00:00-08:00",
@@ -7272,6 +8619,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "417e246de7dc7cbfde0a",
     "title": "Harbor Gymnastics: Tiny Tumblers (PreK - Kindergarten)",
     "start": "2027-01-04T00:00:00-08:00",
@@ -7284,6 +8632,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7d14181d1be7da8f2088",
     "title": "Public Blood Donation Drive",
     "start": "2027-01-04T10:30:00-08:00",
@@ -7296,6 +8645,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c7417a0084952444cff4",
     "title": "Story Time for Babies",
     "start": "2027-01-04T10:30:00-08:00",
@@ -7308,6 +8658,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "8196cfa88c340671e1d7",
     "title": "MultiCare WIC Clinic",
     "start": "2027-01-04T12:00:00-08:00",
@@ -7320,6 +8671,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f50b159433c2bf2dd393",
     "title": "Read to a Dog",
     "start": "2027-01-04T16:00:00-08:00",
@@ -7332,6 +8684,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "884b0577bf29e1f743cd",
     "title": "Main Street Bistro Buckley: BINGO Night",
     "start": "2027-01-04T18:00:00-08:00",
@@ -7344,6 +8697,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "0e96de6ef7c5d4020a07",
     "title": "Commit",
     "start": "2027-01-05T00:00:00-08:00",
@@ -7356,6 +8710,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "df5a8477d0897fdd1e15",
     "title": "Homeschool PE - January (10-14 Years Old)",
     "start": "2027-01-05T00:00:00-08:00",
@@ -7368,6 +8723,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "eea697ad273abc24c9bb",
     "title": "Homeschool PE - January (5-9 Years Old)",
     "start": "2027-01-05T00:00:00-08:00",
@@ -7380,6 +8736,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "307f45ae40e9f0fe37ab",
     "title": "Snapology: Mega Machines",
     "start": "2027-01-05T00:00:00-08:00",
@@ -7392,6 +8749,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4d218dd8cd3db5ebbfb8",
     "title": "Play to Learn | Puyallup Public Library (A.M.)",
     "start": "2027-01-05T10:00:00-08:00",
@@ -7404,6 +8762,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b7ea52ae202c51e3fcd4",
     "title": "Story Time for Little Spark Plugs",
     "start": "2027-01-05T10:00:00-08:00",
@@ -7416,6 +8775,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7be97a4bb04f6b471118",
     "title": "Valentines for Veterans",
     "start": "2027-01-05T10:00:00-08:00",
@@ -7428,6 +8788,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "3f73533b4bf2fed5c961",
     "title": "Story Time for Babies",
     "start": "2027-01-05T10:30:00-08:00",
@@ -7440,6 +8801,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "35933e966d46adf44637",
     "title": "Play Time!",
     "start": "2027-01-05T11:00:00-08:00",
@@ -7452,6 +8814,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "88cce083c513cd20f5ff",
     "title": "Valentines for Veterans",
     "start": "2027-01-05T11:00:00-08:00",
@@ -7464,6 +8827,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a66a665a299b4739e3b3",
     "title": "Valentines for Veterans",
     "start": "2027-01-05T11:00:00-08:00",
@@ -7476,6 +8840,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b817bc338f08f3c0ce85",
     "title": "WayOut Kids: Bot Building",
     "start": "2027-01-05T12:00:00-08:00",
@@ -7488,6 +8853,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4056ae92b58880f38059",
     "title": "Play to Learn | Puyallup Public Library (P.M.)",
     "start": "2027-01-05T13:00:00-08:00",
@@ -7500,6 +8866,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "2b2d5af76c2f95024133",
+    "title": "NWPC Tech Tuesday",
+    "start": "2027-01-05T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Tech Tuesday at the Northwest Pinball Collective Twice monthly, every 1st and 3rd Tuesday, 6pm-9pm Curious about how pinball machines work? Want to learn to fix them? Care to share your knowledge with others? This is for you! Tech Tuesday is an informal get-together for techs, members, guests and visitors to collaborate on game maintenance […]</",
+    "url": "https://skill-shot.com/event/nwpc-tech-tuesday/2027-01-05/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "b27160da942218553153",
     "title": "Beginning Ballet 3-4Y",
     "start": "2027-01-06T00:00:00-08:00",
@@ -7512,6 +8892,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "744bcd0f912c549cd052",
     "title": "Beginning Ballet 5-7Y",
     "start": "2027-01-06T00:00:00-08:00",
@@ -7524,6 +8905,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "fb4c7f0e4c7f5c25b40e",
     "title": "MultiCare WIC Clinic",
     "start": "2027-01-06T10:30:00-08:00",
@@ -7536,6 +8918,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "73c61cd8c79a38b6f9ab",
     "title": "Play Time",
     "start": "2027-01-06T10:30:00-08:00",
@@ -7548,6 +8931,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "37fe3073a2781eec2624",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-06T10:30:00-08:00",
@@ -7560,6 +8944,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "95924d0517b1eb117fca",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-06T10:30:00-08:00",
@@ -7572,6 +8957,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "33f53075877f15dc3392",
     "title": "Family STEAM Night with Greentrike",
     "start": "2027-01-06T16:00:00-08:00",
@@ -7584,6 +8970,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "844b98bc3306927748a3",
     "title": "Beginning Hip Hop 5-7Y",
     "start": "2027-01-07T00:00:00-08:00",
@@ -7596,6 +8983,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e1596a4ed09ca300c977",
     "title": "Commit",
     "start": "2027-01-07T00:00:00-08:00",
@@ -7608,6 +8996,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d403f68c4cc56d6d5659",
     "title": "Toddler Treasures Storytime",
     "start": "2027-01-07T09:45:00-08:00",
@@ -7620,6 +9009,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "72ba01692c2d35a0e0ca",
     "title": "Play to Learn",
     "start": "2027-01-07T10:00:00-08:00",
@@ -7632,6 +9022,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "817d01245b4af34cb8c8",
     "title": "Story Time for Toddlers",
     "start": "2027-01-07T10:30:00-08:00",
@@ -7644,6 +9035,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "6d950a63cb69d2d9daa6",
     "title": "Little Learners Storytime",
     "start": "2027-01-07T10:45:00-08:00",
@@ -7656,6 +9048,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "34b8ad914f6ec81c8197",
     "title": "Build & Play",
     "start": "2027-01-07T11:00:00-08:00",
@@ -7668,6 +9061,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4d27d31390d61e171609",
     "title": "Chess Club",
     "start": "2027-01-07T17:45:00-08:00",
@@ -7680,6 +9074,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "bbe596accceade7d8ef9",
     "title": "Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma",
     "start": "2027-01-07T19:00:00-08:00",
@@ -7692,6 +9087,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "55f0db1e0605915729d5",
     "title": "Joel Astley Band at the Salmon Bay Eagles, Seattle",
     "start": "2027-01-07T19:00:00-08:00",
@@ -7704,6 +9100,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "d8c360d52f86418ab146",
     "title": "Tot Time Fridays",
     "start": "2027-01-08T00:00:00-08:00",
@@ -7716,6 +9113,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e1e3332349de527f3108",
     "title": "Story Time for Babies",
     "start": "2027-01-08T10:30:00-08:00",
@@ -7728,6 +9126,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1bd195004be08b44b21a",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-08T10:30:00-08:00",
@@ -7740,6 +9139,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "95436958cdd36c012a4c",
     "title": "Zine Workshop",
     "start": "2027-01-08T13:00:00-08:00",
@@ -7752,6 +9152,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d771a393912935f95536",
     "title": "Billy Shew at the Four Corners Bar &#038; Grill, Maple Valley",
     "start": "2027-01-08T20:00:00-08:00",
@@ -7764,6 +9165,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "11359d4768c81b57a3bf",
     "title": "Stacy Jones Band &#8216;Send off show&#8217; at Millers, Carnation",
     "start": "2027-01-08T20:00:00-08:00",
@@ -7776,6 +9178,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "449e13171c28bdaf42a0",
     "title": "Rowdy Friends at The New Frontier Lounge",
     "start": "2027-01-08T20:00:00-08:00",
@@ -7788,6 +9191,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "64ae4fa3480877e26fd2",
     "title": "Snapology: Snow Day Build-Off: A Parents' Night Out",
     "start": "2027-01-09T00:00:00-08:00",
@@ -7800,6 +9204,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "78bb406105bdc7fd7d73",
     "title": "Friends of the Buckley Library Book Sale",
     "start": "2027-01-09T10:30:00-08:00",
@@ -7812,6 +9217,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "7502733d6ba101cfa809",
     "title": "Let's Play!",
     "start": "2027-01-09T10:30:00-08:00",
@@ -7824,6 +9230,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "9bc7ce395ba26d79710b",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-09T10:30:00-08:00",
@@ -7836,6 +9243,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d9fa0b91bebaa736060a",
     "title": "Studio and Storytime with Tacoma Art Museum",
     "start": "2027-01-09T11:00:00-08:00",
@@ -7848,6 +9256,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "13af233c90065f09d14c",
     "title": "Tree of Gratitude",
     "start": "2027-01-09T12:00:00-08:00",
@@ -7860,6 +9269,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "408a57ba97210e344b77",
     "title": "Cuentos Bilingües / Bilingual Story Time",
     "start": "2027-01-09T13:00:00-08:00",
@@ -7872,6 +9282,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a42ef1b08f0cef6ade22",
     "title": "Prominent Chess Club",
     "start": "2027-01-09T13:00:00-08:00",
@@ -7884,6 +9295,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c849368cb6024ad554a3",
     "title": "Kids D&D Club",
     "start": "2027-01-09T14:00:00-08:00",
@@ -7896,6 +9308,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "027668e85e5397fd3ff3",
     "title": "Play Pokemon TCG!",
     "start": "2027-01-09T15:00:00-08:00",
@@ -7908,6 +9321,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "58ea0510733af740208a",
     "title": "Billy Shew at North End on Pearl, Tacoma",
     "start": "2027-01-09T20:00:00-08:00",
@@ -7920,6 +9334,7 @@
     "source": "South Sound Blues Association"
   },
   {
+    "major": false,
     "id": "4fbdb430042729c602d9",
     "title": "Billy Shew at North End on Pearl",
     "start": "2027-01-09T20:00:00-08:00",
@@ -7932,6 +9347,7 @@
     "source": "Seattle Live Tonight Tacoma"
   },
   {
+    "major": false,
     "id": "3a961953555a0ad890f4",
     "title": "FIP Elite Basketball Winter Clinic Series",
     "start": "2027-01-10T00:00:00-08:00",
@@ -7944,6 +9360,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "2ebe066d8946b14af574",
     "title": "FIP Elite Basketball Winter Clinics - January",
     "start": "2027-01-10T00:00:00-08:00",
@@ -7956,6 +9373,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "aca5a26f9189c517ae10",
     "title": "Mini Maestros The Great String Thing-a-Machine",
     "start": "2027-01-10T14:30:00-08:00",
@@ -7968,6 +9386,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d2fbabc03eeb8ece50fa",
     "title": "2026/2027 Play, Learn & Grow Program - Session 3",
     "start": "2027-01-11T00:00:00-08:00",
@@ -7980,6 +9399,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "bfa7090a70380952eb8d",
     "title": "Code Ninjas: JR Minecraft Coding Club",
     "start": "2027-01-11T00:00:00-08:00",
@@ -7992,6 +9412,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "b794e9f888c612d08125",
     "title": "Story Time for Toddlers",
     "start": "2027-01-11T10:30:00-08:00",
@@ -8004,6 +9425,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "af90888a4865d90e8860",
     "title": "Homeschool Chess Meet Up",
     "start": "2027-01-11T13:45:00-08:00",
@@ -8016,6 +9438,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "4123695c1bdf80cbcf55",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-12T11:15:00-08:00",
@@ -8028,6 +9451,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "a63ab278d27b94764951",
     "title": "Drop-In Fun",
     "start": "2027-01-12T11:30:00-08:00",
@@ -8040,6 +9464,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "c771f94159aa557ea585",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-12T11:30:00-08:00",
@@ -8052,6 +9477,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "d9ab913df5d7117ea43b",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-12T11:30:00-08:00",
@@ -8064,6 +9490,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "643f01142b3b748b0adc",
     "title": "Awesome Autism Parent Support Group",
     "start": "2027-01-12T12:00:00-08:00",
@@ -8076,6 +9503,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "117dad35d440cce2bae0",
     "title": "Art Explorers",
     "start": "2027-01-12T16:30:00-08:00",
@@ -8088,6 +9516,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "1d609ac38b6d2c941277",
     "title": "Elephant & Piggie Book Party!",
     "start": "2027-01-12T16:30:00-08:00",
@@ -8100,6 +9529,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "f9b7f5c49b41ef1e8763",
     "title": "Intro to Ukulele Workshop",
     "start": "2027-01-12T17:30:00-08:00",
@@ -8112,6 +9542,20 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
+    "id": "4f3b2da6c81d41008d2c",
+    "title": "Kraken&#8217;s Monthly Women&#8217;s Tourney",
+    "start": "2027-01-12T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Kraken Bar &#038; Lounge",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Every 2nd Tuesday at the Kraken: Sign ups at 7 Starts at 7:30 $5 Buy-in 3 Strikes</p>\\n",
+    "url": "https://skill-shot.com/event/krakens-monthly-womens-tourney-2/2027-01-12/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
     "id": "27de907edaa3cbbd0ea9",
     "title": "Story Time for Babies",
     "start": "2027-01-13T10:30:00-08:00",
@@ -8124,6 +9568,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "ed52dda783faa9dc85ae",
     "title": "Story Time for Toddlers",
     "start": "2027-01-13T10:30:00-08:00",
@@ -8136,6 +9581,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "e8956d9f1a27cf9b3fa7",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-13T11:30:00-08:00",
@@ -8148,6 +9594,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "5af39da9b7759ccfa3df",
     "title": "LEGO Night",
     "start": "2027-01-13T16:00:00-08:00",
@@ -8160,6 +9607,7 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "major": false,
     "id": "df0e93723b5930fe4570",
     "title": "Squishy Circuits!",
     "start": "2027-01-13T16:00:00-08:00",
@@ -8170,5 +9618,18 @@
     "description": "Ages: Tweens (9-12), Family, Elementary (6-12). Hands-on fun with science, technology, engineering, art, and math - designed just for kids!\nhttps://piercecounty.libnet.info/event/17494702",
     "url": "https://piercecounty.libnet.info/event/17494702",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": true,
+    "id": "76f239c61784f6e807de",
+    "title": "Washington State Gaming Expo 2027",
+    "start": "2027-02-19T00:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "Washington State Fair Events Center",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "Three days of video gaming, tabletop gaming, tournaments, vendors, and special guests at the Washington State Fair Events Center in Puyallup, WA (Seattle-Tacoma area), held alongside Anime Washington.",
+    "url": "https://wagamingexpo.com/",
+    "source": "Washington State Gaming Expo"
   }
 ]

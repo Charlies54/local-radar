@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-14T19:06:13.216662+00:00",
-  "source_count": 18,
-  "events_count": 681,
+  "updated_at": "2026-12-14T19:20:03.755621+00:00",
+  "source_count": 29,
+  "events_count": 741,
   "errors": [
-    "City of Bellevue calendar: HTTPSConnectionPool(host='bellevuewa.gov', port=443): Read timed out. (read timeout=15)",
     "The Spar live music: 403 Client Error: Forbidden for url: https://thespartavern.com/live-music",
     "Dawson's music schedule: Automated access unavailable or disallowed",
     "LTD Presents partner calendars: Automated access unavailable or disallowed"
@@ -60,6 +59,11 @@
       "warnings": []
     },
     {
+      "name": "City of Bellevue calendar",
+      "events": 0,
+      "warnings": []
+    },
+    {
       "name": "BaseLocal Eastside",
       "events": 576,
       "warnings": []
@@ -81,6 +85,61 @@
     {
       "name": "Seattle Live Tonight Tacoma",
       "events": 27,
+      "warnings": []
+    },
+    {
+      "name": "Northwest Halo",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Level Up LAN Parties Seattle",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Emerald City LAN",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Halo Community Social",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "PAX West",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Washington State Gaming Expo",
+      "events": 1,
+      "warnings": []
+    },
+    {
+      "name": "Seattle Indies",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Northwest Pinball and Arcade Show",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Skill Shot",
+      "events": 86,
+      "warnings": []
+    },
+    {
+      "name": "Seattle Indies Expo",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Northwest Pinball Collective",
+      "events": 0,
       "warnings": []
     }
   ]
