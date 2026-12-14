@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo("America/Los_Angeles")
-USER_AGENT = "LocalRadar/0.4"
+USER_AGENT = "LocalRadar/0.4.1"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT})
 ROBOTS = {}
@@ -350,6 +350,10 @@ def collect_ical(source, now):
             location = str(item.get("LOCATION", ""))
             city = next((c for c in sorted(CITIES, key=len, reverse=True)
                          if re.search(r"\b" + re.escape(c) + r"\b", location, re.I)), "")
+            if not city:
+                title = str(item.get("SUMMARY", ""))
+                city = next((c for c in sorted(CITIES, key=len, reverse=True)
+                             if re.match(r"^" + re.escape(c) + r"\b", title, re.I)), "")
             obj = {
                 "name": str(item.get("SUMMARY", "")),
                 "startDate": start.isoformat(),
