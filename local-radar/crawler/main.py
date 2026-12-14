@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo("America/Los_Angeles")
-USER_AGENT = "LocalRadar/0.2"
+USER_AGENT = "LocalRadar/0.3"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT})
 ROBOTS = {}
@@ -308,6 +308,30 @@ def extract(html, url, source, now):
             event = parse_event(obj, url, source, now)
             if event:
                 events.append(event)
+
+
+    cards = soup.select(".tribe-events-calendar-list__event, .tribe-events-calendar-month__calendar-event, .tribe-events-calendar-day__event, [itemtype$='/Event']")
+    for card in cards:
+        heading = card.select_one(".tribe-events-calendar-list__event-title a, .tribe-events-calendar-month__calendar-event-title a, .tribe-events-calendar-day__event-title a, [itemprop='name'], h2 a, h3 a")
+        date = card.select_one("[itemprop='startDate'], time[datetime]")
+        if not heading or not date:
+            continue
+        raw = date.get("datetime") or date.get("content")
+        if not raw:
+            continue
+        city = card.select_one("[itemprop='addressLocality'], .tribe-locality")
+        obj = {
+            "name": heading.get_text(" ", strip=True),
+            "startDate": raw,
+            "url": heading.get("href") or url,
+            "location": {"address": {"addressLocality": city.get_text(" ", strip=True) if city else source.get("city", "")}}
+        }
+        if re.search(r"\b(cancelled|canceled|postponed)\b", card.get_text(" ", strip=True), re.I):
+            continue
+        event = parse_event(obj, url, source, now)
+        if event:
+            events.append(event)
+    print(f"Extract {url}: {len(cards)} HTML cards, {len(events)} accepted events", flush=True)
 
     return events, soup
 
