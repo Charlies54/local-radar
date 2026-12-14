@@ -50,7 +50,10 @@ WORDS = {
     ],
     "Gaming & technology": [
         "gaming", "esports", "technology",
-        "comic con", "video game", "board game"
+        "comic con", "video game", "board game", "lan party", "lan parties",
+        "halofest", "halo fest", "byoc", "retro gaming", "system link",
+        "xbox", "gaming convention", "gaming tournament", "arcade",
+        "speedrunning", "lanfest", "pax west", "halo tournament"
     ],
     "Antiques & swap meets": [
         "antique", "swap meet", "collectibles"
@@ -209,7 +212,7 @@ def parse_event(obj, link, source, now):
         return None
 
     if not now.date() <= local.date() <= (
-        now.date() + timedelta(days=30)
+        now.date() + timedelta(days=min(365, max(30, int(source.get("lookahead_days", 30)))))
     ):
         return None
 
@@ -277,6 +280,7 @@ def parse_event(obj, link, source, now):
     ).hexdigest()[:20]
 
     return {
+        "major": bool(source.get("lookahead_days", 30) > 30),
         "id": key,
         "title": title.strip()[:180],
         "start": local.isoformat(),
@@ -468,6 +472,8 @@ def main():
             events, warnings = collect(source, now)
 
             for event in events:
+                if event["id"] in output and output[event["id"]].get("major"):
+                    event["major"] = True
                 output[event["id"]] = event
 
             reports.append({
