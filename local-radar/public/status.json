@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T17:36:58.955682+00:00",
-  "source_count": 4,
+  "updated_at": "2026-12-14T17:39:38.420921+00:00",
+  "source_count": 5,
   "events_count": 0,
   "errors": [],
   "sources": [
@@ -21,6 +21,11 @@
     },
     {
       "name": "Washington State Fair Calendar",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Western Washington Firebirds calendar export",
       "events": 0,
       "warnings": []
     }
