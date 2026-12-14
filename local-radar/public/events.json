@@ -756,6 +756,18 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "7be14f0d45080b71f31b",
+    "title": "The CD Woodbury Trio at El Sid, Everett",
+    "start": "2026-12-14T19:00:00-08:00",
+    "city": "Everett",
+    "venue": "APEX EVERETT",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>The CD Woodbury Trio will be performing at the El Sid Lounge-Apex Everett on Monday December 14th 7pm as part of their Monday blues series.  </p>\\n",
+    "url": "https://southsoundblues.org/event/the-cd-woodbury-trio-at-el-sid-everett/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "7c87106b2e0ead12e6b5",
     "title": "Atomic Wild",
     "start": "2026-12-14T19:30:00-08:00",
@@ -1908,6 +1920,18 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "870ea29a7c964fc102d0",
+    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
+    "start": "2026-12-15T20:00:00-08:00",
+    "city": "Burien",
+    "venue": "Elmer&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien 8-11:30 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-10/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "1979497823985305fb29",
     "title": "\"Here Then\" portrait experience",
     "start": "2026-12-15T21:00:00-08:00",
@@ -2712,6 +2736,42 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "4965ea22b942bf0256a3",
+    "title": "Annie Eastwood &#038; Billy Stapleton Duo at Sparrow, Kirkland",
+    "start": "2026-12-16T18:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Sparrow",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Wednesday December 16th, 6pm - 8pm, Annie Eastwood & Billy Stapleton Duo at Sparrow in Kirkland.    Award Winning Guitarist Billy Stapleton & Vocalist Annie Eastwood perform an eclectic variety of Rhythm & Blues, Rock, Blues, Soul, Swing, [...]</p>",
+    "url": "https://southsoundblues.org/event/annie-eastwood-billy-stapleton-duo-at-sparrow-kirkland-2/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "49146097dece7e7635e5",
+    "title": "Billy Stapleton &#038; Annie Eastwood at the Sparrow, Kirkland",
+    "start": "2026-12-16T18:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Sparrow",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Stapleton & Annie Eastwood at the Sparrow Live music at Sparrow in Kirkland Wednesday December 16th from 6pm to 8pm with Guitarist Billy Stapleton & Vocalist Annie Eastwood. Rhythm & Blues, Rock, Blues, Soul, […]</p>\\n",
+    "url": "https://southsoundblues.org/event/billy-stapleton-annie-eastwood-at-the-sparrow-kirkland/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "a3ba76a4d4ed28db82c2",
+    "title": "Velocity at The Spar",
+    "start": "2026-12-16T18:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Velocity at The Spar in Tacoma.",
+    "url": "https://thespartavern.com/live-music",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "8f086301f89bbb460ed0",
     "title": "Trivia",
     "start": "2026-12-16T18:30:00-08:00",
@@ -2988,6 +3048,30 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "4702955716e2fccb910c",
+    "title": "Velocity Christmas Show at the Spar, Tacoma",
+    "start": "2026-12-16T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz Velocity Christmas Show at the Spar</p>\\n",
+    "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-11/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "b0cbd63cccf0208347e9",
+    "title": "Wednesdays Jam at the Valley, Tacoma",
+    "start": "2026-12-16T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Wednesdays Jam at the Valley, Tacoma 7-10 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/wednesdays-jam-at-the-valley-tacoma-22/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "200d035443f9465a9b2d",
     "title": "Cascadia Big Band Christmas Show",
     "start": "2026-12-16T19:30:00-08:00",
@@ -3106,6 +3190,18 @@
     "description": "O’Houlies offers a welcoming, inclusive place where people from all walks of life gather to sing and have fun. Quality Karaoke has been a fixture at the pub for five nights a week since 2013.",
     "url": "https://baselocal.com/wa/shoreline/events/#karaoke-at-ohoulies-pub-in-mountlake-terrace",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "id": "32f19037faf7ae8eaad5",
+    "title": "Tripe, Foxtail Buttplug Infestation, 6mmJade, ORTHODOXXER & Grimpeuse et Gaulouise (Baby Jesus Demon Party!) at The New Frontier Lounge",
+    "start": "2026-12-17T00:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The New Frontier Lounge",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Tripe, Foxtail Buttplug Infestation, 6mmJade, ORTHODOXXER & Grimpeuse et Gaulouise (Baby Jesus Demon Party!) at The New Frontier Lounge in Tacoma.",
+    "url": "https://tickets.venuepilot.com/e/baby-jesus-demon-party-2026-12-17-new-frontier-lounge-tacoma-da0acf",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "6567d05892b961ac810b",
@@ -3972,6 +4068,30 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "4c5239b830df98e56ce7",
+    "title": "Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma",
+    "start": "2026-12-17T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma 7-10 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/thursday-nights-billy-the-pocket-blues-jams-at-dawsons-tacoma-20/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "fce6f9c12da5eb7f041b",
+    "title": "Acoustic Open Jam Thursdays at North End on Pearl, Tacoma",
+    "start": "2026-12-17T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "North End On Pearl",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Acoustic Open Jam Thursdays at North End on Pearl 7-11 pm Hosts Lynn Sorensen/Manuel Morais/Al Maier 21+ no cover</p>\\n",
+    "url": "https://southsoundblues.org/event/acoustic-open-jam-thursdays-at-north-end-on-pearl-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "cdf727c14b9aedc0b6a5",
     "title": "David Benoit Christmas Tribute to Charlie Brown with Special Guest Courtney Fortune",
     "start": "2026-12-17T19:30:00-08:00",
@@ -4174,6 +4294,18 @@
     "description": "BASIC’s music combines atmospheric melodies with a strong bass line and groove. Its stated inspirations include afrobeat, Amon Tobin, Remus, Leisure-B, modern electronics, and 1960s jazz.",
     "url": "https://baselocal.com/wa/shoreline/events/#basic",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "id": "deb6036e8d1b0617f9e8",
+    "title": "Lonnie Williams Band at the Salmon Bay Eagles",
+    "start": "2026-12-17T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Lonnie Williams Band at the Salmon Bay Eagles</p>\\n",
+    "url": "https://southsoundblues.org/event/lonnie-williams-band-at-the-salmon-bay-eagles-3/",
+    "source": "South Sound Blues Association"
   },
   {
     "id": "3ddc551dfd0af3953d71",
@@ -4848,6 +4980,18 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "6c3ca633310c781db8ca",
+    "title": "Ian Ayers at Prohibition Cellars (Tacoma)",
+    "start": "2026-12-18T18:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Prohibition Cellars (Tacoma)",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live acoustic by Ian Ayers at Prohibition Cellars (Tacoma) in Tacoma.",
+    "url": "https://www.prohibitioncellars.com/events-1",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "6df8ea23b60e61a33698",
     "title": "Bonney Lake High School: The Coats Holiday Show",
     "start": "2026-12-18T18:30:00-08:00",
@@ -5148,6 +5292,42 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "16d8b265bb067be57daa",
+    "title": "Stevie &#038; The Blue Flames at Kimball Coffeehouse, Gig Harbor",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Gig Harbor",
+    "venue": "Kimball&#8217;s Coffeehouse",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stevie & The Blue Flames at Kimball Coffeehouse December 18th 7-9 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/stevie-the-blue-flames-at-kimball-coffeehouse-gig-harbor-2/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "f3905a7b5db57d9b706f",
+    "title": "Mark Dufresne Band at the North City Bistro, Shoreline",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "North City Bistro",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Mark Dufresne Band at the North City Bistro December 18th, 7pm North City Bistro, 1520 NE 177th St, Shoreline, WA 98155</p>\\n",
+    "url": "https://southsoundblues.org/event/mark-dufresne-band-at-the-north-city-bistro-shoreline/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "96e865f76e2ee88823f9",
+    "title": "The Groove colony and the loose floorboards at The Valley",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by The Groove colony and the loose floorboards at The Valley in Tacoma.",
+    "url": "https://www.thevalleytacoma.com/new-events-1",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "9c6c9be8211ed8b99d9d",
     "title": "Seattle Thunderbirds vs Calgary Hitmen",
     "start": "2026-12-18T19:05:00-08:00",
@@ -5220,6 +5400,42 @@
     "source": "BaseLocal Eastside"
   },
   {
+    "id": "d0745e62880ca12c521c",
+    "title": "All Stars No Stripes at the Salmon Bay Eagles, Seattle",
+    "start": "2026-12-18T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>All Stars No Stripes at the Salmon Bay Eagles</p>\\n",
+    "url": "https://southsoundblues.org/event/all-stars-no-stripes-at-the-salmon-bay-eagles-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "b89792c08474b5918b80",
+    "title": "Artificial Heat + ABC Quick, Yost at The New Frontier Lounge",
+    "start": "2026-12-18T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The New Frontier Lounge",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Artificial Heat + ABC Quick, Yost at The New Frontier Lounge in Tacoma.",
+    "url": "https://www.newfrontierlounge.com/calendar",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "80f6e30bb84671cde504",
+    "title": "Lyle Ronglien at Center Bar at Emerald Queen Casino",
+    "start": "2026-12-18T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Center Bar at Emerald Queen Casino",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live acoustic by Lyle Ronglien at Center Bar at Emerald Queen Casino in Tacoma.",
+    "url": "https://emeraldqueen.com/jolly-bar",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "372cf813729151e0abe2",
     "title": "12/18 Harmonious at The Lime",
     "start": "2026-12-18T21:30:00-08:00",
@@ -5242,6 +5458,18 @@
     "description": "Una celebración navideña con música, baile y un ambiente festivo. DJ Barrera pondrá salsa, merengue, cumbia y bachata, junto con música en vivo de Pura Lumbre Tamborazo. También habrá apariciones de Dr. Simi y otros personajes sorpresa. El evento es exclusivo para personas de 21 años en adelante y…",
     "url": "https://baselocal.com/wa/eastside/events/#con-todo-en-la-posada-after-dark",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "id": "74ec5a5c01debfeebfff",
+    "title": "Soulful Duo at Rock the Dock Pub & Grill",
+    "start": "2026-12-19T00:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Rock the Dock Pub & Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Soulful Duo at Rock the Dock Pub & Grill in Tacoma.",
+    "url": "https://rockthedockpub.com/music-calendar.html",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "eea228575801a5bd6170",
@@ -5640,6 +5868,42 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "90e62e7765ebea4001d3",
+    "title": "Dusty Souls at The Spar",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Dusty Souls at The Spar in Tacoma.",
+    "url": "https://thespartavern.com/live-music",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "f5751261249767b6c1de",
+    "title": "Donny and Heather Jones, &#8220;The Soulful Duo&#8221; at Rock The Dock, Tacoma",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Rock the Dock",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Heather & Donny will be performing as \"The Soulful Duo\" at Rock The Dock Pub & Grill, December 19th, 7pm.  </p>\\n",
+    "url": "https://southsoundblues.org/event/donny-and-heather-jones-the-soulful-duo-at-rock-the-dock-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "370dd3e3091bb7036c99",
+    "title": "Stickshift Annie with Kimball Conant &#038; The Fugitives at Leif Erikson Hall, Seattle",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Leif Erickson Hall",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stickshift Annie with Kimball Conant & The Fugitives Saturday December 19th, 7 - 11:00pm Annie Eastwood (Dan Hill Photo) Expect an eclectic mix of danceable tunes from Freddie King shuffles, smoldering grinders and Texas 2-beat […]</p>\\n",
+    "url": "https://southsoundblues.org/event/stickshift-annie-with-kimball-conant-the-fugitives-at-leif-erikson-hall-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "f5cf738fa8943addb631",
     "title": "Purdy's Public House, Sumner: The Hipsters",
     "start": "2026-12-19T20:00:00-08:00",
@@ -5650,6 +5914,42 @@
     "description": "Each year lets be a little thankful for the good time we get to be a part of. Giving back is a key function of a good community and this year (like last) We will be having a \"Tips The Season\" event at Purdy's Public House. 100% of the tips that we collect this night will go to a needy family in the northwest via the Tukwila police department. Prize",
     "url": "https://tockify.com/volcano/detail/7364/1797739200000",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "083b941bbcaeb53466a3",
+    "title": "Lyle Ronglien at Center Bar at Emerald Queen Casino",
+    "start": "2026-12-19T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Center Bar at Emerald Queen Casino",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live acoustic by Lyle Ronglien at Center Bar at Emerald Queen Casino in Tacoma.",
+    "url": "https://emeraldqueen.com/jolly-bar",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "bcdd7311d33eae2f0c10",
+    "title": "Hiram B. Freedom & His Honky Tonk Holy Ghost Revival at The Valley",
+    "start": "2026-12-19T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Hiram B. Freedom & His Honky Tonk Holy Ghost Revival at The Valley in Tacoma.",
+    "url": "https://www.thevalleytacoma.com/new-events-1",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "75af054d5f0dab4f18ca",
+    "title": "Rock &#038; Roll Magic at Dawson&#8217;s",
+    "start": "2026-12-19T21:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Rock & Roll Magic at Dawson\\'s</p>\\n",
+    "url": "https://southsoundblues.org/event/rock-roll-magic-at-dawsons/",
+    "source": "South Sound Blues Association"
   },
   {
     "id": "84989e95d67ca36fbff8",
@@ -5724,6 +6024,18 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "af428134838f7045afdc",
+    "title": "Washington Blues Society Holiday Party at Aurora Borealis",
+    "start": "2026-12-20T16:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "Aurora Borealis",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Washington Blues Society Holiday Party at Aurora Borealis December 20th 4-8 pm Featuring Two Scoops & Jim KIng, also Mojo Cannon Photo Booth/Santa/Auction $20 suggested Donation    </p>\\n",
+    "url": "https://southsoundblues.org/event/washington-blues-society-holiday-party-at-aurora-borealis/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "92010ad464a12ffabac3",
     "title": "Rhubarb Sumner: Rhubarb Family Christmas with Meghanne Storey & Brandt Parke",
     "start": "2026-12-20T17:00:00-08:00",
@@ -5758,6 +6070,42 @@
     "description": "Every Sunday from 6pm-8pm at our Lakewood location! + Fun prizes 🎁 4 rounds 1st prize each round = something cool & nerdy. 2nd & 3rd Place (Each Round) = 1 of our delicious in-house baked cookies. LAKEWOOD 12924 Pacific Hwy SW Lakewood, WA 98499\nhttps://tockify.com/volcano/detail/5470/1797818400000",
     "url": "https://tockify.com/volcano/detail/5470/1797818400000",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "c5323301c77d7e6092cb",
+    "title": "Tim Hall Blues Jam every Sunday at Zesty’s Steakhouse, Lakewood",
+    "start": "2026-12-20T18:00:00-08:00",
+    "city": "Lakewood",
+    "venue": "Zesty&#8217;s Cajun Steakhouse",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Tim Hall Blues Jam every Sunday at Zesty’s Steakhouse, Lakewood 6-9 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/tim-hall-blues-jam-every-sunday-at-zestys-steakhouse-lakewood-8/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "3931a9e3459000f86727",
+    "title": "Sunday Blues at the Spar, Silver Tongued Devils, Tacoma",
+    "start": "2026-12-20T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Sunday Blues at the Spar with the Silver Tongued Devils</p>\\n",
+    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-14/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "968b80a9857920fcf62e",
+    "title": "Silver Tongued Devils at The Spar",
+    "start": "2026-12-20T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Silver Tongued Devils at The Spar in Tacoma.",
+    "url": "https://thespartavern.com/live-music",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "97912cee0018bcb90208",
@@ -5952,6 +6300,18 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "39c3d095d38741d57712",
+    "title": "Stacy Jones Band Family Christmas with Nick Mardon at the Blackwater Brewing Company, North Bend",
+    "start": "2026-12-22T18:30:00-08:00",
+    "city": "North Bend",
+    "venue": "Blackwater Brewing",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stacy Jones Band Family Christmas with Nick Mardon at the Blackwater Brewing Company December 22nd, 6:30-9:30 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/stacy-jones-band-family-christmas-with-nick-mardon-at-the-blackwater-brewing-company-north-bend/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "f4e90c658eb6e040c0de",
     "title": "Beach Monitoring – DeMolay Sandspit",
     "start": "2026-12-22T19:00:00-08:00",
@@ -5974,6 +6334,18 @@
     "description": "Join us for an evening of stories, activities, and songs in a LIVE storytime on Zoom for families and children of all ages on Tuesdays at 7:00 pm. Please note: Online registration is required. Please provide an adult's email address when registering. Tacoma Public Library is committed to fostering an inclusive, supportive, and respectful environmen",
     "url": "https://tacoma.bibliocommons.com/events/6b064f01c225ba002c103ff8",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "0260c2e6197f6e1b9fdf",
+    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
+    "start": "2026-12-22T20:00:00-08:00",
+    "city": "Burien",
+    "venue": "Elmer&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien 8-11:30 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-11/",
+    "source": "South Sound Blues Association"
   },
   {
     "id": "46f0a38bebd85dce66e9",
@@ -6060,6 +6432,18 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "375758dca64c9d10eb19",
+    "title": "Octopus Ballet at Tk Irish Pub &#038; Eatery, Puyallup",
+    "start": "2026-12-23T18:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "Twisted Kilt",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Octopus Ballet at Tk Irish Pub & Eatery</p>\\n",
+    "url": "https://southsoundblues.org/event/octopus-ballet-at-tk-irish-pub-eatery-puyallup/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "cd4eff70d27679e67b3e",
     "title": "6th & Proctor Tacoma Comedy Club: Festivus - Comedy Show for the Rest of Us",
     "start": "2026-12-23T19:00:00-08:00",
@@ -6084,6 +6468,42 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "2191297269c2204b23c4",
+    "title": "Maia Santell &#038; House Blend Holiday Show on the Mill Town Stage, Milton",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Milton",
+    "venue": "The Mill of Milton",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Maia Santell & House Blend Holiday Show on the Mill Town Stage December 23rd 7-9 pm! Jazz, blues and holiday favorites, with room for dancing! (Arrive early for table.) House Blend includes Gary Crooks on […]</p>\\n",
+    "url": "https://southsoundblues.org/event/maia-santell-house-blend-holiday-show-on-the-mill-town-stage-milton/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "d311b070acce63246e02",
+    "title": "Funky Jazz at the Spar, King Dre Trio, Tacoma",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar with the King Dre Trio</p>\\n",
+    "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-13/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "d4d80bdb405a412bb559",
+    "title": "King Dre at The Spar",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by King Dre at The Spar in Tacoma.",
+    "url": "https://thespartavern.com/live-music",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "010fbf0b4d88f44e0bfb",
     "title": "Beach Monitoring- Kopachuck State Park",
     "start": "2026-12-23T20:00:00-08:00",
@@ -6094,6 +6514,18 @@
     "description": "Beach Monitoring is one of Harbor WildWatch’s signature Participatory Science Programs where twice a year (summer & winter), we collect data from different beaches throughout the South Sound area. This information helps us determine how the beaches change over time and could be useful in determining the impact of a future natural or human induced e",
     "url": "https://harborwildwatch.org/events/beach-monitoring-tacoma-narrows-park-707-109/",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "d49a2c804355fc72d767",
+    "title": "Billy Shew at Dawson's Bar & Grill",
+    "start": "2026-12-23T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson's Bar & Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live jazz-blues by Billy Shew at Dawson's Bar & Grill in Tacoma.",
+    "url": "https://www.billyshew.com/tour",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "78b2734f1294f4527cfc",
@@ -6192,6 +6624,18 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "be85a996d4b92ea39346",
+    "title": "Mark Hurwitz and Gin Creek at the McMenamins Spanish Ballroom, Tacoma",
+    "start": "2026-12-24T17:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "McMenaminsTacoma Elks",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Mark Hurwitz and Gin Creek at the McMenamins Spanish Ballroom the 24th of December 4pm doors, 5pm show, Free All ages welcome Blues/Jazz Mark Hurwitz and Gin Creek is a two-time nominee for the Best Band […]</p>\\n",
+    "url": "https://southsoundblues.org/event/mark-hurwitz-and-gin-creek-at-the-mcmenamins-spanish-ballroom-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "ab8edfbeb5d2422779a8",
     "title": "CenterPoint Christian Fellowship, Tacoma: Christmas Eve at CenterPoint",
     "start": "2026-12-24T19:00:00-08:00",
@@ -6202,6 +6646,18 @@
     "description": "Candlelight Service with music and a Christmas message. Bring the whole family and celebrate with us!\nhttps://tockify.com/volcano/detail/7341/1798167600000",
     "url": "https://tockify.com/volcano/detail/7341/1798167600000",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "4b28b6330795b6f47249",
+    "title": "Billy Shew at Dawson's Bar & Grill",
+    "start": "2026-12-24T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson's Bar & Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live jazz-blues by Billy Shew at Dawson's Bar & Grill in Tacoma.",
+    "url": "https://www.billyshew.com/tour",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "bd059f53901c0dc3723e",
@@ -6264,6 +6720,126 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "ac489d3eeb8eea6e8ad6",
+    "title": "The Gist at The Urban Elk",
+    "start": "2026-12-26T18:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Urban Elk",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by The Gist at The Urban Elk in Tacoma.",
+    "url": "https://allenmoregolfcourse.com/events/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "71bb37315f468805a912",
+    "title": "Boxing Day double Bill at the Madison Pub, Everett",
+    "start": "2026-12-26T19:00:00-08:00",
+    "city": "Everett",
+    "venue": "Madison Avenue Pub",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Keep the holiday spirit going on Boxing Day, December 26th with a Double Feature of music - Bakke, Sutton & Bowen and the CD Woodbury Trio!</p>\\n",
+    "url": "https://southsoundblues.org/event/boxing-day-double-bill-at-the-madison-pub-everett/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "c58bb7cbf9fa3697c917",
+    "title": "Plaid Lion (with Everything Invisible Trio & Guilded Lilly) at The Valley",
+    "start": "2026-12-26T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Plaid Lion (with Everything Invisible Trio & Guilded Lilly) at The Valley in Tacoma.",
+    "url": "https://www.instagram.com/p/DgLXlKKy88a/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "d412e224c269eb672139",
+    "title": "Platinum Soul at Dawson&#8217;s, Tacoma",
+    "start": "2026-12-26T21:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Platinum Soul at Dawson\\'s Bar & Grill  </p>\\n",
+    "url": "https://southsoundblues.org/event/platinum-soul-at-dawsons-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "d1f149887dafa1de137f",
+    "title": "Platinum at Dawson's Bar & Grill",
+    "start": "2026-12-26T21:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson's Bar & Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live covers by Platinum at Dawson's Bar & Grill in Tacoma.",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02pEreQFKFLUTN8mFFbz4L7Q1Kbsro1bFAQ4222QH4may2k9nnzhEgBD6MBn5KzF6Dl&id=61587705603555",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "2496f00ca01da9864d96",
+    "title": "The Kareem Kandi World Orchestra at O'Malley's Irish Pub",
+    "start": "2026-12-27T11:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "O'Malley's Irish Pub",
+    "category": "Live music",
+    "score": 60,
+    "description": "Live music by The Kareem Kandi World Orchestra at O'Malley's Irish Pub in Tacoma.",
+    "url": "https://www.kareemkandi.com/tour",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "15b44a9c6a8116d16b86",
+    "title": "Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma 7-10 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/dawsons-sunday-night-jam-host-billy-shew-and-friends-tacoma-19/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "54d0079558d9e5dd503c",
+    "title": "Sunday Blues at the Spar, Blues Redemption, Tacoma",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Sunday Blues at the Spar with Blues Redemption</p>\\n",
+    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-13/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "61f61aeae65573c9bd2c",
+    "title": "Billy Shew at Dawson's Bar & Grill",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson's Bar & Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live open mic by Billy Shew at Dawson's Bar & Grill in Tacoma.",
+    "url": "https://tacomadawsons.com/events.php",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "8a5866ccfe64afcd2c75",
+    "title": "Blues Redemption at The Spar",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live jazz-blues by Blues Redemption at The Spar in Tacoma.",
+    "url": "https://thespartavern.com/live-music",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "eb25ef6b5cc45234d98e",
     "title": "Bricks 4 Kidz - LEGO Camp",
     "start": "2026-12-28T00:00:00-08:00",
@@ -6298,6 +6874,30 @@
     "description": "Live Jazz!\nthe-kareem-kandi-world-orchestra-museum-of-glass-14",
     "url": "https://southsoundevents.com/the-kareem-kandi-world-orchestra-museum-of-glass-14",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "f1cd97cd433f9cfd1f16",
+    "title": "Kacey Evans at El Gaucho Tacoma",
+    "start": "2026-12-29T18:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "El Gaucho Tacoma",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live jazz-blues by Kacey Evans at El Gaucho Tacoma in Tacoma.",
+    "url": "https://www.earshot.org/event/kacey-evans-6/2026-12-29/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "d24ffde726f45d9a1655",
+    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
+    "start": "2026-12-29T20:00:00-08:00",
+    "city": "Burien",
+    "venue": "Elmer&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien,  8-11:30 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-12/",
+    "source": "South Sound Blues Association"
   },
   {
     "id": "3aa1945da36b39aa423e",
@@ -6348,6 +6948,66 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "b663a3ae99c928ae2967",
+    "title": "Mark Riley at the TK Irish Pub &#038; Eatery, Puyallup",
+    "start": "2026-12-30T18:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "Twisted Kilt",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Mark Riley at the TK Irish Pub & Eatery</p>\\n",
+    "url": "https://southsoundblues.org/event/mark-riley-at-the-tk-irish-pub-eatery-puyallup/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "07166a00b2bd6e95f84c",
+    "title": "Wednesdays Jam at the Valley, Tacoma",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Wednesdays Jam at the Valley, Tacoma 7-10 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/wednesdays-jam-at-the-valley-tacoma-23/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "a817eed61f051ee602db",
+    "title": "Funky Jazz at the Spar with SPF-6, Tacoma",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar with SPF-6 (Soul, R&B), Tacoma</p>\\n",
+    "url": "https://southsoundblues.org/event/funky-jazz-wednesday-at-the-spar-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "89233639c7fd8e44350f",
+    "title": "Spf6 at The Spar",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Spf6 at The Spar in Tacoma.",
+    "url": "https://thespartavern.com/live-music",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "34304b51aa698a6b5cbc",
+    "title": "Usual Suspects (New Year's Eve Party) at The Urban Elk",
+    "start": "2026-12-31T00:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Urban Elk",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Usual Suspects (New Year's Eve Party) at The Urban Elk in Tacoma.",
+    "url": "https://allenmoregolfcourse.com/restaurant/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
     "id": "fed415246692046126a7",
     "title": "Marine Life Center- Holiday Hours (Early Closure)",
     "start": "2026-12-31T11:00:00-08:00",
@@ -6394,6 +7054,54 @@
     "description": "Experience the magic of the Tacoma Light Trail from December 31 to January 17! This free, walkable/driveable trail features dazzling light art on display every night from 5 PM to 9 PM throughout downt…\nview-the-tacoma-light-trail-2",
     "url": "https://southsoundevents.com/view-the-tacoma-light-trail-2",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "d7d9fcf8c6765c94162a",
+    "title": "The Cutwinkles at The Valley",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by The Cutwinkles at The Valley in Tacoma.",
+    "url": "https://www.thevalleytacoma.com/new-events-1",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "id": "0a9ea0ba9dbd28cf6403",
+    "title": "New Years Eve Party with Heather Jones &#038; The Groove Masters at Dawsons Bar and Grill, Tacoma",
+    "start": "2026-12-31T20:30:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>New Years Eve Party with Heather Jones & The Groove Masters Thu Dec 31st 8:30pm - 12:30am Dawson\\'s Bar and Grill at 5443 S Tacoma Way, Tacoma, WA 98409, USA, 5443 S Tacoma Way, Tacoma, WA […]</p>\\n",
+    "url": "https://southsoundblues.org/event/billy-the-pockets-blues-jam-new-years-eve-party-at-dawsons-bar-and-grill-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "ce7c2070ef67760a1ae4",
+    "title": "New Years Blues Jam at The Salmon Bay Eagles, Seattle",
+    "start": "2026-12-31T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>New Years Blues Jam at The Salmon Bay Eagles Ring in 2027 at the Salmon Bay Eagles with Salmon Dan\\'s Blues Jam band, hosted by Dan Abernethy with special guest John Marshall! Winners of the […]</p>\\n",
+    "url": "https://southsoundblues.org/event/new-years-blues-jam-at-the-salmon-bay-eagles-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "266b0baf2cbf136b4c29",
+    "title": "Ring in the New Year with Saltwater Sky and Engage at Purdy&#8217;s, Sumner",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Sumner",
+    "venue": "Purdy&#8217;s Public House &#038; Arcade, Sumner",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Ring in the New Year with Saltwater Sky and Engage at Purdy\\'s!</p>\\n",
+    "url": "https://southsoundblues.org/event/ring-in-the-new-year-with-saltwater-sky-and-engage-at-purdys-sumner/",
+    "source": "South Sound Blues Association"
   },
   {
     "id": "6b4b80dcbe370861640f",
@@ -6490,6 +7198,18 @@
     "description": "Prominent Chess Club Join Prominent Chess Club for an afternoon of chess, strategy, and community! Whether you’re brand new to chess or an experienced player, our club welcomes players of all ages and skill levels. Enjoy friendly matches, meet fellow chess enthusiasts, sharpen your skills, and learn from others in a fun, welcoming environment. Our ",
     "url": "https://puyalluplibrary.libcal.com/event/17979584",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "92173c6958bd9ade5422",
+    "title": "Cody Bartells (album release & birthday show) + Kyle James Bain at The New Frontier Lounge",
+    "start": "2027-01-02T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The New Frontier Lounge",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Cody Bartells (album release & birthday show) + Kyle James Bain at The New Frontier Lounge in Tacoma.",
+    "url": "https://www.newfrontierlounge.com/calendar#/events",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "5ff06379f164f8a1caa9",
@@ -6960,6 +7680,30 @@
     "source": "South Sound Events public calendar"
   },
   {
+    "id": "bbe596accceade7d8ef9",
+    "title": "Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma",
+    "start": "2027-01-07T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma 7-10 pm</p>\\n",
+    "url": "https://southsoundblues.org/event/thursday-nights-billy-the-pocket-blues-jams-at-dawsons-tacoma-21/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "55f0db1e0605915729d5",
+    "title": "Joel Astley Band at the Salmon Bay Eagles, Seattle",
+    "start": "2027-01-07T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Joel Astley Band at the Salmon Bay Eagles January 7th, 7pm  </p>\\n",
+    "url": "https://southsoundblues.org/event/joel-astley-band-at-the-salmon-bay-eagles-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
     "id": "d8c360d52f86418ab146",
     "title": "Tot Time Fridays",
     "start": "2027-01-08T00:00:00-08:00",
@@ -7006,6 +7750,42 @@
     "description": "Join us for an open Zine and paper craft workshop for all artistic abilities. Explore mixed media crafts, typewriters, and create your own artwork. This event is open for all ages and all supplies are included.\nhttps://puyalluplibrary.libcal.com/event/17953403",
     "url": "https://puyalluplibrary.libcal.com/event/17953403",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "d771a393912935f95536",
+    "title": "Billy Shew at the Four Corners Bar &#038; Grill, Maple Valley",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Maple Valley",
+    "venue": "Four Corners Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew at the Four Corners Bar & Grill January 8th, 8pm Billy Shew</p>\\n",
+    "url": "https://southsoundblues.org/event/billy-shew-at-the-four-corners-bar-grill-maple-valley/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "11359d4768c81b57a3bf",
+    "title": "Stacy Jones Band &#8216;Send off show&#8217; at Millers, Carnation",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Carnation",
+    "venue": "Millers",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stacy Jones Band Send off show at Millers January 8th 8pm The Band will be representing The Washington Blues Society at the 2027 International Blues Challenge in Memphis TN -JAN 18-23.          […]</p>\\n",
+    "url": "https://southsoundblues.org/event/stacy-jones-band-send-off-show-at-millers-carnation/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "449e13171c28bdaf42a0",
+    "title": "Rowdy Friends at The New Frontier Lounge",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The New Frontier Lounge",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Rowdy Friends at The New Frontier Lounge in Tacoma.",
+    "url": "https://www.newfrontierlounge.com/calendar",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "64ae4fa3480877e26fd2",
@@ -7126,6 +7906,30 @@
     "description": "Ages: Tweens (9-12), Family, Elementary (6-12). Play your way into STEAM! Join us for games that spark curiosity, build critical thinking and encourage storytelling, strategy and problem-solving.\nhttps://piercecounty.libnet.info/event/17494868",
     "url": "https://piercecounty.libnet.info/event/17494868",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "id": "58ea0510733af740208a",
+    "title": "Billy Shew at North End on Pearl, Tacoma",
+    "start": "2027-01-09T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "North End On Pearl",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew at North End on Pearl, January 9th, 2027, 8pm Billy Shew</p>\\n",
+    "url": "https://southsoundblues.org/event/billy-shew-at-north-end-on-pearl-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "id": "4fbdb430042729c602d9",
+    "title": "Billy Shew at North End on Pearl",
+    "start": "2027-01-09T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "North End on Pearl",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live jazz-blues by Billy Shew at North End on Pearl in Tacoma.",
+    "url": "https://southsoundblues.org/event/billy-shew-at-north-end-on-pearl-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "id": "3a961953555a0ad890f4",
