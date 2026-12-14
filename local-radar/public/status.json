@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-14T17:14:01.940726+00:00",
-  "source_count": 0,
+  "updated_at": "2026-12-14T17:32:57.178513+00:00",
+  "source_count": 4,
   "events_count": 0,
-  "errors": []
+  "errors": [],
+  "sources": [
+    {
+      "name": "Pacific Raceways",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Western Washington Firebirds",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Washington State Fair",
+      "events": 0,
+      "warnings": []
+    },
+    {
+      "name": "Washington State Fair Calendar",
+      "events": 0,
+      "warnings": []
+    }
+  ]
 }
