@@ -122,6 +122,46 @@
       "type": "html",
       "category": "Live music",
       "follow_links": true
+    },
+    {
+      "name": "Northwest Halo",
+      "url": "https://www.northwesthalo.org/",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "Level Up LAN Parties Seattle",
+      "url": "https://leveluplanparties.com/seattle",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "Emerald City LAN",
+      "url": "https://lanfest.com/chapter/emeraldcitylan/",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "Halo Community Social",
+      "url": "https://halocommunitysocial.com/",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "PAX West",
+      "url": "https://west.paxsite.com/",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
     }
   ]
 }
