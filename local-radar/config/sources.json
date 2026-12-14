@@ -28,6 +28,12 @@
       "type": "html",
       "city": "Puyallup",
       "follow_links": true
+    },
+    {
+      "name": "Western Washington Firebirds calendar export",
+      "url": "https://wwfirebirds.com/events/list/?ical=1",
+      "type": "ical",
+      "category": "Car shows & automotive"
     }
   ]
 }
