@@ -34,6 +34,37 @@
       "url": "https://wwfirebirds.com/events/list/?ical=1",
       "type": "ical",
       "category": "Car shows & automotive"
+    },
+    {
+      "name": "South Sound Events public calendar",
+      "url": "https://southsoundevents.com/events.ics",
+      "type": "ical"
+    },
+    {
+      "name": "Seattle Special Events",
+      "url": "https://www.cityofseattle.org/special-events/plan-an-event/calendar",
+      "type": "html",
+      "city": "Seattle",
+      "follow_links": true
+    },
+    {
+      "name": "Seattle Public Library",
+      "url": "https://www.spl.org/event-calendar",
+      "type": "html",
+      "city": "Seattle",
+      "follow_links": true
+    },
+    {
+      "name": "Seattle Urban Native Nonprofits",
+      "url": "https://www.seattleurbannatives.org/events-calendar",
+      "type": "html",
+      "follow_links": true
+    },
+    {
+      "name": "Northwest Prime Time",
+      "url": "https://northwestprimetime.com/calendar/",
+      "type": "html",
+      "follow_links": true
     }
   ]
 }
