@@ -84,6 +84,44 @@
       "url": "https://www.eastsidecalendar.com/this-weekend/",
       "type": "html",
       "follow_links": true
+    },
+    {
+      "name": "The Spar live music",
+      "url": "https://thespartavern.com/live-music",
+      "type": "html",
+      "city": "Tacoma",
+      "category": "Live music",
+      "follow_links": true
+    },
+    {
+      "name": "South Sound Blues Association",
+      "url": "https://southsoundblues.org/events/",
+      "type": "html",
+      "category": "Live music",
+      "follow_links": true
+    },
+    {
+      "name": "Seattle Live Tonight Tacoma",
+      "url": "https://seattlelivetonight.com/neighborhood/tacoma/",
+      "type": "html",
+      "city": "Tacoma",
+      "category": "Live music",
+      "follow_links": false
+    },
+    {
+      "name": "Dawson's music schedule",
+      "url": "https://tacomadawsons.com/events.php",
+      "type": "html",
+      "city": "Tacoma",
+      "category": "Live music",
+      "follow_links": false
+    },
+    {
+      "name": "LTD Presents partner calendars",
+      "url": "https://www.ltdpresentslive.com/partner-venues",
+      "type": "html",
+      "category": "Live music",
+      "follow_links": true
     }
   ]
 }
