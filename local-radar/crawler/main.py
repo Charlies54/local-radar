@@ -1,83 +1,446 @@
-"""Conservative event collector: RSS items with embedded JSON-LD Event metadata only."""
 import hashlib
 import json
+import re
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
+from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
+
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-ROOT=Path(__file__).resolve().parents[1]
-ZONE=ZoneInfo('America/Los_Angeles')
-WORDS={'Car shows & automotive':['car show','automotive','motorsport','cars and coffee'],'Outdoor activities & hiking':['hike','hiking','trail','outdoor'],'Fishing & outdoor expos':['fishing','angling','outdoor expo'],'Festivals & seasonal events':['festival','fair','holiday','parade'],'Farmers & vintage markets':['farmers market','flea market','vintage'],'Sports':['sports','football','baseball','basketball','soccer'],'Pool & billiards':['billiards','pool tournament','nine ball'],'Gaming & technology':['gaming','esports','technology'],'Antiques & swap meets':['antique','swap meet'],'Community events':['community','neighborhood'],'Comedy':['comedy','stand-up','improv'],'Live music':['concert','live music','live band']}
+ROOT = Path(__file__).resolve().parents[1]
+ZONE = ZoneInfo("America/Los_Angeles")
+USER_AGENT = "LocalRadar/0.2"
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": USER_AGENT})
+ROBOTS = {}
+
+WORDS = {
+    "Car shows & automotive": [
+        "car show", "cars and coffee", "automotive",
+        "motorsport", "classic car", "raceway", "hot rod"
+    ],
+    "Outdoor activities & hiking": [
+        "hiking", "hike", "trail", "outdoor",
+        "climbing", "nature walk"
+    ],
+    "Fishing & outdoor expos": [
+        "fishing", "angling", "sportsmen",
+        "outdoor expo", "boat show"
+    ],
+    "Festivals & seasonal events": [
+        "festival", "fair", "holiday", "parade",
+        "celebration", "christmas"
+    ],
+    "Farmers & vintage markets": [
+        "farmers market", "flea market",
+        "vintage market", "craft market"
+    ],
+    "Sports": [
+        "football", "baseball", "basketball",
+        "soccer", "hockey", "sports"
+    ],
+    "Pool & billiards": [
+        "billiards", "pool tournament",
+        "nine ball", "8-ball", "9-ball"
+    ],
+    "Gaming & technology": [
+        "gaming", "esports", "technology",
+        "comic con", "video game", "board game"
+    ],
+    "Antiques & swap meets": [
+        "antique", "swap meet", "collectibles"
+    ],
+    "Community events": [
+        "community", "neighborhood",
+        "open house", "volunteer"
+    ],
+    "Comedy": [
+        "comedy", "stand-up", "standup", "improv"
+    ],
+    "Live music": [
+        "concert", "live music", "live band",
+        "music festival", "orchestra"
+    ]
+}
+
+CITIES = {
+    "seattle", "tacoma", "maple valley", "bellevue",
+    "renton", "kent", "auburn", "covington",
+    "black diamond", "enumclaw", "puyallup",
+    "sumner", "bonney lake", "federal way",
+    "issaquah", "snoqualmie", "north bend",
+    "fall city", "redmond", "kirkland",
+    "woodinville", "everett", "monroe",
+    "snohomish", "bothell", "burien", "tukwila",
+    "des moines", "lakewood", "gig harbor",
+    "fife", "orting", "buckley", "dupont",
+    "steilacoom", "shoreline", "edmonds",
+    "lynnwood", "mercer island", "newcastle",
+    "sammamish", "carnation", "duvall",
+    "seatac", "milton", "edgewood", "ruston",
+    "university place", "mountlake terrace"
+}
+
+
+def allowed(url):
+    p = urlparse(url)
+    if p.scheme != "https" or not p.hostname:
+        return False
+
+    origin = f"{p.scheme}://{p.netloc}"
+
+    if origin not in ROBOTS:
+        rp = RobotFileParser()
+        try:
+            r = SESSION.get(
+                origin + "/robots.txt",
+                timeout=10,
+                allow_redirects=False
+            )
+            if r.status_code == 200:
+                rp.parse(r.text.splitlines())
+            elif r.status_code in (404, 410):
+                rp.parse(["User-agent: *", "Disallow:"])
+            else:
+                return False
+            ROBOTS[origin] = rp
+        except requests.RequestException:
+            return False
+
+    return ROBOTS[origin].can_fetch(USER_AGENT, url)
+
+
+def fetch(url):
+    if not allowed(url):
+        raise ValueError("Automated access unavailable or disallowed")
+
+    time.sleep(1)
+
+    with SESSION.get(
+        url,
+        timeout=15,
+        allow_redirects=False,
+        stream=True
+    ) as response:
+        response.raise_for_status()
+
+        if response.status_code != 200:
+            raise ValueError("Unexpected HTTP response")
+
+        data = bytearray()
+        for chunk in response.iter_content(65536):
+            data.extend(chunk)
+            if len(data) > 3000000:
+                raise ValueError("Response too large")
+
+        return bytes(data)
+
 
 def graph(obj):
-    if isinstance(obj,list):
-        for child in obj:yield from graph(child)
-    elif isinstance(obj,dict):
-        types=obj.get('@type',[])
-        if isinstance(types,str):types=[types]
-        if 'Event' in types:yield obj
-        for key in ('@graph','mainEntity','itemListElement'):
-            if key in obj:yield from graph(obj[key])
+    if isinstance(obj, list):
+        for child in obj:
+            yield from graph(child)
 
-def event(obj,link,source,now):
-    title=obj.get('name','')
-    raw=obj.get('startDate','')
-    if not isinstance(title,str) or not isinstance(raw,str) or not title.strip():return None
+    elif isinstance(obj, dict):
+        types = obj.get("@type", [])
+        if isinstance(types, str):
+            types = [types]
+
+        if isinstance(types, list) and any(
+            isinstance(t, str) and t.endswith("Event")
+            for t in types
+        ):
+            yield obj
+
+        for child in obj.values():
+            if isinstance(child, (dict, list)):
+                yield from graph(child)
+
+
+def classify(title, description):
+    blob = (title + " " + description).lower()
+
+    scores = {
+        category: sum(word in blob for word in words)
+        for category, words in WORDS.items()
+    }
+
+    category = max(scores, key=scores.get)
+
+    if not scores[category]:
+        return "Community events", 10
+
+    return category, min(100, 30 + scores[category] * 15)
+
+
+def parse_event(obj, link, source, now):
+    title = obj.get("name", "")
+    raw = obj.get("startDate", "")
+
+    if not isinstance(title, str) or not title.strip():
+        return None
+
+    if not isinstance(raw, str):
+        return None
+
+    status = str(obj.get("eventStatus", "")).lower()
+
+    if any(x in status for x in (
+        "cancelled", "canceled", "postponed", "movedonline"
+    )):
+        return None
+
     try:
-        d=datetime.fromisoformat(raw.replace('Z','+00:00'))
-        if d.tzinfo is None:d=d.replace(tzinfo=ZONE)
-    except ValueError:return None
-    local=d.astimezone(ZONE)
-    if not now.date()<=local.date()<=now.date()+timedelta(days=30):return None
-    loc=obj.get('location') or {}
-    if isinstance(loc,list):loc=loc[0] if loc else {}
-    if not isinstance(loc,dict):loc={'name':str(loc)}
-    address=loc.get('address') or {}
-    if not isinstance(address,dict):address={}
-    city=address.get('addressLocality','') or ''
-    venue=loc.get('name','') or ''
-    description=obj.get('description','')
-    blob=(title+' '+description).lower() if isinstance(description,str) else title.lower()
-    scores={c:sum(x in blob for x in kws) for c,kws in WORDS.items()}
-    category=max(scores,key=scores.get) if any(scores.values()) else 'Community events'
-    event_url=obj.get('url') or link
-    if not isinstance(event_url,str) or urlparse(event_url).scheme not in ('https','http'):event_url=link
-    key=hashlib.sha256((title.lower()+'|'+local.date().isoformat()+'|'+str(city).lower()).encode()).hexdigest()[:20]
-    return {'id':key,'title':title[:180],'start':d.isoformat(),'city':str(city)[:120],'venue':str(venue)[:120],'category':category,'url':event_url,'source':source}
+        start = datetime.fromisoformat(
+            raw.replace("Z", "+00:00")
+        )
+
+        if start.tzinfo is None:
+            start = start.replace(tzinfo=ZONE)
+
+        local = start.astimezone(ZONE)
+
+    except ValueError:
+        return None
+
+    if not now.date() <= local.date() <= (
+        now.date() + timedelta(days=30)
+    ):
+        return None
+
+    location = obj.get("location") or {}
+
+    if isinstance(location, list):
+        location = location[0] if location else {}
+
+    if not isinstance(location, dict):
+        location = {"name": str(location)}
+
+    address = location.get("address") or {}
+
+    if not isinstance(address, dict):
+        address = {}
+
+    city = str(address.get("addressLocality") or "").strip()
+    region = str(address.get("addressRegion") or "").strip()
+    venue = str(location.get("name") or "").strip()
+
+    if region and region.lower() not in (
+        "wa", "washington", "us-wa"
+    ):
+        return None
+
+    if not city:
+        city = source.get("city", "")
+
+    if city.lower() not in CITIES:
+        return None
+
+    description = obj.get("description") or ""
+
+    if not isinstance(description, str):
+        description = ""
+
+    description = BeautifulSoup(
+        description, "html.parser"
+    ).get_text(" ", strip=True)
+
+    category, score = classify(title, description)
+
+    if source.get("category") in WORDS:
+        category = source["category"]
+        score = max(score, 50)
+
+    event_url = obj.get("url") or link
+
+    if not isinstance(event_url, str):
+        event_url = link
+
+    event_url = urljoin(link, event_url)
+
+    if urlparse(event_url).scheme not in ("https", "http"):
+        event_url = link
+
+    normalized = re.sub(r"\W+", " ", title.lower()).strip()
+
+    key = hashlib.sha256(
+        (
+            normalized + "|" +
+            local.date().isoformat() + "|" +
+            city.lower()
+        ).encode()
+    ).hexdigest()[:20]
+
+    return {
+        "id": key,
+        "title": title.strip()[:180],
+        "start": local.isoformat(),
+        "city": city,
+        "venue": venue[:120],
+        "category": category,
+        "score": score,
+        "description": description[:350],
+        "url": event_url,
+        "source": source["name"]
+    }
+
+
+def extract(html, url, source, now):
+    soup = BeautifulSoup(html, "html.parser")
+    events = []
+
+    for script in soup.find_all(
+        "script", type="application/ld+json"
+    ):
+        try:
+            data = json.loads(
+                script.string or script.get_text()
+            )
+        except (ValueError, TypeError):
+            continue
+
+        for obj in graph(data):
+            event = parse_event(obj, url, source, now)
+            if event:
+                events.append(event)
+
+    return events, soup
+
+
+def collect(source, now):
+    url = source["url"]
+    kind = source.get("type", "rss")
+    results = []
+    errors = []
+
+    if kind == "rss":
+        feed = feedparser.parse(fetch(url))
+        links = []
+
+        for item in feed.entries[:25]:
+            link = item.get("link", "")
+            if not link.startswith("https://"):
+                continue
+
+            fragments = [item.get("summary", "")]
+            fragments += [
+                c.get("value", "")
+                for c in item.get("content", [])
+            ]
+
+            for fragment in fragments:
+                events, _ = extract(
+                    fragment, link, source, now
+                )
+                results.extend(events)
+
+            if source.get("follow_links", False):
+                links.append(link)
+
+    elif kind == "html":
+        events, soup = extract(
+            fetch(url), url, source, now
+        )
+        results.extend(events)
+        links = []
+
+        if source.get("follow_links", False):
+            for anchor in soup.find_all("a", href=True):
+                link = urljoin(url, anchor["href"])
+                parsed = urlparse(link)
+
+                if parsed.netloc != urlparse(url).netloc:
+                    continue
+
+                if parsed.scheme != "https":
+                    continue
+
+                if link == url:
+                    continue
+
+                if re.search(
+                    r"/(event|events|calendar|shows?)/",
+                    parsed.path,
+                    re.I
+                ):
+                    links.append(link.split("#")[0])
+
+    else:
+        raise ValueError("Unsupported source type: " + kind)
+
+    for link in list(dict.fromkeys(links))[:15]:
+        try:
+            events, _ = extract(
+                fetch(link), link, source, now
+            )
+            results.extend(events)
+        except Exception as exc:
+            errors.append(str(exc)[:120])
+
+    return results, errors
+
 
 def main():
-    feeds=json.loads((ROOT/'config/sources.json').read_text()).get('feeds',[])
-    now=datetime.now(ZONE)
-    output={};errors=[]
-    for src in feeds:
-        name=src.get('name','Unnamed');url=src.get('url','')
-        if urlparse(url).scheme!='https':errors.append(name+': HTTPS required');continue
-        try:
-            resp=requests.get(url,timeout=15,allow_redirects=False,headers={'User-Agent':'LocalRadar/0.1 (+https://github.com/Charlies54/local-radar)'})
-            resp.raise_for_status()
-            if len(resp.content)>2_000_000:raise ValueError('Feed too large')
-            parsed=feedparser.parse(resp.content)
-            for item in parsed.entries[:100]:
-                link=item.get('link','')
-                if urlparse(link).scheme not in ('https','http'):continue
-                for raw in [item.get('summary','')]+[c.get('value','') for c in item.get('content',[])]:
-                    soup=BeautifulSoup(raw,'html.parser')
-                    for script in soup.find_all('script',type='application/ld+json'):
-                        try: data=json.loads(script.string or script.get_text())
-                        except (ValueError,TypeError):continue
-                        for ob in graph(data):
-                            ev=event(ob,link,name,now)
-                            if ev:output[ev['id']]=ev
-        except Exception as exc:
-            errors.append(name+': '+str(exc)[:140])
-    data=sorted(output.values(),key=lambda e:e['start'])
-    (ROOT/'public/events.json').write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
-    status={'updated_at':datetime.now(timezone.utc).isoformat(),'source_count':len(feeds),'events_count':len(data),'errors':errors}
-    (ROOT/'public/status.json').write_text(json.dumps(status,indent=2)+'\n')
-    print(json.dumps(status))
+    config = json.loads(
+        (ROOT / "config/sources.json").read_text()
+    )
 
-if __name__=='__main__':main()
+    sources = config.get("feeds", [])
+    now = datetime.now(ZONE)
+
+    output = {}
+    errors = []
+    reports = []
+
+    for source in sources:
+        name = source.get("name", "Unnamed")
+        print("Scanning:", name, flush=True)
+
+        try:
+            events, warnings = collect(source, now)
+
+            for event in events:
+                output[event["id"]] = event
+
+            reports.append({
+                "name": name,
+                "events": len(events),
+                "warnings": warnings
+            })
+
+            print("Found:", len(events), flush=True)
+
+        except Exception as exc:
+            errors.append(name + ": " + str(exc)[:160])
+
+    data = sorted(
+        output.values(),
+        key=lambda e: e["start"]
+    )
+
+    (ROOT / "public/events.json").write_text(
+        json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+    )
+
+    status = {
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "source_count": len(sources),
+        "events_count": len(data),
+        "errors": errors,
+        "sources": reports
+    }
+
+    (ROOT / "public/status.json").write_text(
+        json.dumps(status, indent=2) + "\n"
+    )
+
+    print(json.dumps(status, indent=2))
+
+
+if __name__ == "__main__":
+    main()
