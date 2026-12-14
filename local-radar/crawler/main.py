@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo("America/Los_Angeles")
-USER_AGENT = "LocalRadar/0.3"
+USER_AGENT = "LocalRadar/0.4"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT})
 ROBOTS = {}
@@ -336,11 +336,46 @@ def extract(html, url, source, now):
     return events, soup
 
 
+
+def collect_ical(source, now):
+    from icalendar import Calendar
+    calendar = Calendar.from_ical(fetch(source["url"]))
+    results = []
+    warnings = []
+    for item in calendar.walk("VEVENT"):
+        try:
+            if str(item.get("STATUS", "")).upper() == "CANCELLED":
+                continue
+            start = item.decoded("DTSTART")
+            location = str(item.get("LOCATION", ""))
+            city = next((c for c in sorted(CITIES, key=len, reverse=True)
+                         if re.search(r"\b" + re.escape(c) + r"\b", location, re.I)), "")
+            obj = {
+                "name": str(item.get("SUMMARY", "")),
+                "startDate": start.isoformat(),
+                "description": str(item.get("DESCRIPTION", "")),
+                "url": str(item.get("URL", source["url"])),
+                "location": {"name": location, "address": {"addressLocality": city or source.get("city", "")}}
+            }
+            event = parse_event(obj, source["url"], source, now)
+            if event:
+                results.append(event)
+            else:
+                print("Rejected calendar entry:", obj["name"], obj["startDate"], city, flush=True)
+        except Exception as exc:
+            warnings.append(str(exc)[:160])
+    print("Calendar entries:", len(calendar.walk("VEVENT")), "accepted:", len(results), flush=True)
+    return results, warnings
+
+
 def collect(source, now):
     url = source["url"]
     kind = source.get("type", "rss")
     results = []
     errors = []
+
+    if kind == "ical":
+        return collect_ical(source, now)
 
     if kind == "rss":
         feed = feedparser.parse(fetch(url))
