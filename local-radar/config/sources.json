@@ -162,6 +162,58 @@
       "category": "Gaming & technology",
       "follow_links": true,
       "lookahead_days": 365
+    },
+    {
+      "name": "Washington State Gaming Expo",
+      "url": "https://wagamingexpo.com/",
+      "type": "html",
+      "city": "Puyallup",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "Seattle Indies",
+      "url": "https://seattleindies.org/",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 30
+    },
+    {
+      "name": "Northwest Pinball and Arcade Show",
+      "url": "https://www.nwpinballshow.com/",
+      "type": "html",
+      "city": "Tacoma",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "Skill Shot",
+      "url": "https://skill-shot.com/calendar/",
+      "type": "html",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 30
+    },
+    {
+      "name": "Seattle Indies Expo",
+      "url": "https://six.seattleindies.org/",
+      "type": "html",
+      "city": "Seattle",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 365
+    },
+    {
+      "name": "Northwest Pinball Collective",
+      "url": "https://nwpinballcollective.org/",
+      "type": "html",
+      "city": "Seattle",
+      "category": "Gaming & technology",
+      "follow_links": true,
+      "lookahead_days": 30
     }
   ]
 }
