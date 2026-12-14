@@ -181,6 +181,38 @@ def classify(title, description):
     return category, min(100, 30 + scores[category] * 15)
 
 
+def admission(obj, description):
+    offers = obj.get("offers") or []
+    if isinstance(offers, dict):
+        offers = [offers]
+    prices = []
+    for offer in offers if isinstance(offers, list) else []:
+        if not isinstance(offer, dict):
+            continue
+        if str(offer.get("priceCurrency", "USD")).upper() != "USD":
+            continue
+        try:
+            value = float(offer.get("price", offer.get("lowPrice")))
+            if 0 <= value < 100000:
+                prices.append(value)
+        except (TypeError, ValueError):
+            pass
+    free = str(obj.get("isAccessibleForFree", "")).lower()
+    if prices:
+        low = min(prices)
+        high = max(prices)
+        if low == high == 0:
+            return {"kind": "free"}
+        return {"kind": "paid", "amount": low, "mixed": low == 0 or high != low}
+    if free == "true":
+        return {"kind": "free"}
+    if free == "false":
+        return {"kind": "paid"}
+    if re.search(r"\b(free admission|no cover charge|no admission fee|admission is free)\b", description, re.I):
+        return {"kind": "free"}
+    return {"kind": "unknown"}
+
+
 def parse_event(obj, link, source, now):
     title = obj.get("name", "")
     raw = obj.get("startDate", "")
@@ -289,6 +321,7 @@ def parse_event(obj, link, source, now):
         "category": category,
         "score": score,
         "description": description[:350],
+        "admission": admission(obj, description),
         "url": event_url,
         "source": source["name"]
     }
@@ -472,6 +505,8 @@ def main():
             events, warnings = collect(source, now)
 
             for event in events:
+                if event["id"] in output and event["admission"]["kind"] == "unknown":
+                    event["admission"] = output[event["id"]].get("admission", event["admission"])
                 if event["id"] in output and output[event["id"]].get("major"):
                     event["major"] = True
                 output[event["id"]] = event
