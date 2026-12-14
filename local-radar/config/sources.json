@@ -41,13 +41,6 @@
       "type": "ical"
     },
     {
-      "name": "Seattle Special Events",
-      "url": "https://www.cityofseattle.org/special-events/plan-an-event/calendar",
-      "type": "html",
-      "city": "Seattle",
-      "follow_links": true
-    },
-    {
       "name": "Seattle Public Library",
       "url": "https://www.spl.org/event-calendar",
       "type": "html",
@@ -63,6 +56,32 @@
     {
       "name": "Northwest Prime Time",
       "url": "https://northwestprimetime.com/calendar/",
+      "type": "html",
+      "follow_links": true
+    },
+    {
+      "name": "City of Redmond calendar",
+      "url": "https://www.redmond.gov/Calendar.aspx",
+      "type": "html",
+      "city": "Redmond",
+      "follow_links": true
+    },
+    {
+      "name": "City of Bellevue calendar",
+      "url": "https://bellevuewa.gov/calendar",
+      "type": "html",
+      "city": "Bellevue",
+      "follow_links": true
+    },
+    {
+      "name": "BaseLocal Eastside",
+      "url": "https://baselocal.com/wa/eastside/events/",
+      "type": "html",
+      "follow_links": true
+    },
+    {
+      "name": "Eastside Family Calendar",
+      "url": "https://www.eastsidecalendar.com/this-weekend/",
       "type": "html",
       "follow_links": true
     }
