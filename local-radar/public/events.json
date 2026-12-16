@@ -2339,6 +2339,22 @@
   },
   {
     "major": false,
+    "id": "750ad7b1da34db336091",
+    "title": "Spa-la-la",
+    "start": "2026-12-17T16:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Woodmark Hotel & Still Spa",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Enjoy a festive evening at Still Spa featuring pampering, drinks, shopping, skincare, and holiday fun.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#spa-la-la",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "d7a04cab92dedbeeb53c",
     "title": "Mello-Aires Holiday Concert",
     "start": "2026-12-17T16:00:00-08:00",
@@ -3007,6 +3023,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#winter-soul-stice-sound-bath",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f929510f035b038a18c8",
+    "title": "Holiday Snowman",
+    "start": "2026-12-17T19:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Tapster Bellevue",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Enjoy a paint-and-sip experience at Tapster Bellevue, where a professional artist provides step-by-step instruction as you create a painting to take home. No experience is necessary, and painting supplies, canvas, aprons, and instruction are included.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#holiday-snowman",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4995,6 +5027,22 @@
   },
   {
     "major": false,
+    "id": "95a1c67d25a4600ddcf8",
+    "title": "Stand-Up Comedy",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Woodinville",
+    "venue": "Darby Winery",
+    "category": "Comedy",
+    "score": 60,
+    "description": "Enjoy an intimate evening of live stand-up comedy featuring Pacific Northwest comedians Jerry Miner and Duane Goad. With decades of combined experience, they bring clean-ish, relatable humor to topics including relationships, aging, and everyday life. Wines from Darby Winery will be available for p…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#stand-up-comedy",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "8f912a2bf734a5a33bf7",
     "title": "Dusty Slay: The Neighborhood Guy",
     "start": "2026-12-18T19:00:00-08:00",
@@ -5375,6 +5423,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#fridays-at-lavida-salsa-and-bachata-social-classes",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "70a9e4ae7d78fde048bf",
+    "title": "Music Bingo",
+    "start": "2026-12-18T20:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Dave & Buster's",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy a lively game of Music Bingo featuring familiar song clips instead of numbers. Listen as the host plays a variety of songs, then mark the matching squares on your bingo card using your phone. The game includes one card per person and is free to attend, with prizes for winners and opportunitie…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#music-bingo",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6565,6 +6629,22 @@
   },
   {
     "major": false,
+    "id": "59e1973d67ddd4088dc6",
+    "title": "Improv & Flow: Free Community Jam",
+    "start": "2026-12-19T14:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Eastside, WA",
+    "category": "Community events",
+    "score": 45,
+    "description": "This free community improv jam brings together rhythm, movement, music, and scene work in a creative experience shaped by everyone in the room. Created by Jermaine Trice, the format is different each time, with ideas developing from a beat, gesture, or sound into scenes and shared momentum. Open to…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#improv-and-flow-free-community-jam",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "6e44e94f056539da8558",
     "title": "One Night Ultimate Werewolf",
     "start": "2026-12-19T14:00:00-08:00",
@@ -6661,6 +6741,22 @@
   },
   {
     "major": false,
+    "id": "6023be568190be49432c",
+    "title": "The Longest Night, a Winter Solstice Immersion",
+    "start": "2026-12-19T16:00:00-08:00",
+    "city": "Issaquah",
+    "venue": "Eastside, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Step into the stillness and mystery of the Winter Solstice during an immersive evening centered on darkness, ritual, and reflection. In a candlelit setting, ancient symbolism, quiet moments, and a ceremonial return of light create a space to explore the unknown and rest from the need to have every…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#the-longest-night-a-winter-solstice-immersion",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "702f8fa67d771838d2af",
     "title": "The Christmas Bar Crawl - Seattle",
     "start": "2026-12-19T16:00:00-08:00",
@@ -6741,6 +6837,22 @@
   },
   {
     "major": false,
+    "id": "29cff31b9a3696cab1f4",
+    "title": "Breathwork, Reiki & Sound Bath",
+    "start": "2026-12-19T17:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Eastside, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "This gentle winter evening combines guided breathwork, Reiki, and sound healing to support relaxation, ease tension, and encourage a sense of balance and calm. The experience begins with breathing practices, continues with restful stillness, and closes with singing bowls, gongs, and other sounds. N…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#breathwork-reiki-and-sound-bath",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "6952b183cdc3a4bc8408",
     "title": "106 & Sleigh: Holiday Music and Dance Countdown",
     "start": "2026-12-19T18:00:00-08:00",
@@ -6754,6 +6866,86 @@
     },
     "url": "https://southsoundevents.com/106-sleigh-holiday-music-and-dance-countdown",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "7aa6cd3ac945541371ba",
+    "title": "Hubinette Lights & Santa 2026",
+    "start": "2026-12-19T18:00:00-08:00",
+    "city": "Bothell",
+    "venue": "Hubinette Christmas Tree Display",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "This annual holiday gathering features Santa at the tree, where he will be available for photos, holiday greetings, and handing out candy canes. Hot water and cups will be provided so guests can make their own hot cocoa or hot apple cider. Cash donations will be collected in memory of the hosts’ tw…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#hubinette-lights-and-santa-2026",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "687b9d57b852cc719976",
+    "title": "Natalya Ageyeva",
+    "start": "2026-12-19T18:00:00-08:00",
+    "city": "Mercer Island",
+    "venue": "Barrels",
+    "category": "Live music",
+    "score": 45,
+    "description": "Celebrate an elegant black-tie evening of classical music, fine wine, and festive glamour. Internationally acclaimed concert pianist Dr. Natalya Ageyeva performs alongside a guest artist in an intimate, salon-style concert. The evening also features a curated selection of wines and celebratory bubb…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#natalya-ageyeva",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "33f5ebf92054209401f9",
+    "title": "Yalda Night Celebration",
+    "start": "2026-12-19T18:30:00-08:00",
+    "city": "Bellevue",
+    "venue": "The Event Center at Vasa Park Resort",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "The Yalda Night Celebration brings Persian traditions together with a live concert featuring Nooshafarin.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#yalda-night-celebration",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "48494fa72de8308ca8be",
+    "title": "The Nutcracker: Symphony of Lights • Kirkland",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Kirkland Performance Center",
+    "category": "Gaming & technology",
+    "score": 45,
+    "description": "Step into a reinvented Nutcracker where extraordinary athleticism pairs with wearable light technology to transform the stage into a responsive digital realm. Guided by Tchaikovsky’s timeless score, illuminated costumes and top-tier performers reshape the beloved story into a rich visual and sonic…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#the-nutcracker-symphony-of-lights-kirkland",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "8fb6b7141a973c3ea4bb",
+    "title": "Floating Social Sauna",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "VON SAUNA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy a social sauna experience in a welcoming, English-friendly setting. Bring two towels, a water bottle, and a swimsuit. Non-Russian-speaking friends are welcome.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#floating-social-sauna",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -6853,6 +7045,22 @@
   },
   {
     "major": false,
+    "id": "91d208c58b4fa5551478",
+    "title": "Pub85 welcomes the B-SIDES Band",
+    "start": "2026-12-19T20:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Pub 85",
+    "category": "Community events",
+    "score": 10,
+    "description": "Pub85 welcomes the B-Sides Band for a performance of classic rock and blues covers. There is no cover charge.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#pub85-welcomes-the-b-sides-band",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "083b941bbcaeb53466a3",
     "title": "Lyle Ronglien at Center Bar at Emerald Queen Casino",
     "start": "2026-12-19T20:00:00-08:00",
@@ -6898,6 +7106,22 @@
     },
     "url": "https://southsoundblues.org/event/rock-roll-magic-at-dawsons/",
     "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "e040500eab3d3e8c5c24",
+    "title": "Prom Date Mixtape - LIVE 80s New Wave @ The Lime",
+    "start": "2026-12-19T22:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "The Lime",
+    "category": "Community events",
+    "score": 10,
+    "description": "Prom Date Mixtape returns to The Lime with 80s new wave performed by alumni of the era. Expect MTV-era hits throughout the night, with no cover charge.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#prom-date-mixtape-live-80s-new-wave-the-lime",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
