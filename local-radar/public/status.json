@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-17T15:04:20.264498+00:00",
+  "updated_at": "2026-12-17T22:53:05.252783+00:00",
   "source_count": 29,
-  "events_count": 619,
+  "events_count": 707,
   "errors": [
     "The Spar live music: 403 Client Error: Forbidden for url: https://thespartavern.com/live-music",
-    "South Sound Blues Association: Automated access unavailable or disallowed",
     "Dawson's music schedule: Automated access unavailable or disallowed",
     "LTD Presents partner calendars: Automated access unavailable or disallowed"
   ],
@@ -66,13 +65,22 @@
     },
     {
       "name": "BaseLocal Eastside",
-      "events": 440,
+      "events": 562,
       "warnings": []
     },
     {
       "name": "Eastside Family Calendar",
       "events": 0,
       "warnings": []
+    },
+    {
+      "name": "South Sound Blues Association",
+      "events": 155,
+      "warnings": [
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-11-29/",
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-11-30/",
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-12-01/"
+      ]
     },
     {
       "name": "Seattle Live Tonight Tacoma",
@@ -121,7 +129,7 @@
     },
     {
       "name": "Skill Shot",
-      "events": 67,
+      "events": 72,
       "warnings": []
     },
     {

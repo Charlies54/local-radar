@@ -78,7 +78,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#decembers-monthly-bird-walk",
+    "url": "https://baselocal.com/wa/shoreline/events/#decembers-monthly-bird-walk",
     "source": "BaseLocal Eastside"
   },
   {
@@ -100,7 +100,7 @@
   {
     "major": false,
     "id": "1c25a2a8c39df106f831",
-    "title": "WAnder Tiny Movers & Grown-Ups",
+    "title": "Wander Tiny Movers & Grown-Ups",
     "start": "2026-12-17T09:30:00-08:00",
     "city": "Edmonds",
     "venue": "FAC",
@@ -147,8 +147,8 @@
   },
   {
     "major": false,
-    "id": "9f82063f7ed0dec0d5db",
-    "title": "Discover Burien Winter Market",
+    "id": "5eb700e30d06ad53f05c",
+    "title": "Winter Market",
     "start": "2026-12-17T10:00:00-08:00",
     "city": "Burien",
     "venue": "Burien Town Square Park",
@@ -158,7 +158,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/renton/events/#discover-burien-winter-market",
+    "url": "https://baselocal.com/wa/renton/events/#winter-market",
     "source": "BaseLocal Eastside"
   },
   {
@@ -579,22 +579,6 @@
   },
   {
     "major": false,
-    "id": "d7a04cab92dedbeeb53c",
-    "title": "Mello-Aires Holiday Concert",
-    "start": "2026-12-17T16:00:00-08:00",
-    "city": "Edmonds",
-    "venue": "Edmonds Public Library",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Edmonds-Woodway High School’s Mello-Aires will perform a holiday concert at the Edmonds Library, presented by the Friends of Edmonds Library.",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#mello-aires-holiday-concert",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "eb49ce6a55105f4e847c",
     "title": "Line Dancing",
     "start": "2026-12-17T16:00:00-08:00",
@@ -607,6 +591,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#line-dancing",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d7a04cab92dedbeeb53c",
+    "title": "Mello-Aires Holiday Concert",
+    "start": "2026-12-17T16:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Edmonds Public Library",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Edmonds-Woodway High School’s Mello-Aires will perform a holiday concert at the Edmonds Library, presented by the Friends of Edmonds Library.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#mello-aires-holiday-concert",
     "source": "BaseLocal Eastside"
   },
   {
@@ -750,7 +750,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#drop-in-studio-weaving-connections",
+    "url": "https://baselocal.com/wa/renton/events/#drop-in-studio-weaving-connections",
     "source": "BaseLocal Eastside"
   },
   {
@@ -878,7 +878,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#holiday-winter-market-2",
+    "url": "https://baselocal.com/wa/shoreline/events/#holiday-winter-market-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1187,22 +1187,6 @@
   },
   {
     "major": false,
-    "id": "c961cadd84f79da690a0",
-    "title": "Burke Book Club: The Rise and Fall of the Dinosaurs",
-    "start": "2026-12-17T18:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Burke Museum",
-    "category": "Community events",
-    "score": 10,
-    "description": "The Burke Book Club features recommendations from Burke staff, with the option to read each selection beforehand or simply attend to learn more. This discussion explores Steve Brusatte’s The Rise and Fall of the Dinosaurs: A New History of Their Lost World and will be led by Burke Museum educator a…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#burke-book-club-the-rise-and-fall-of-the-dinosaurs",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "dd13960156ac0e5f8c16",
     "title": "Gentle Yoga for Caregivers",
     "start": "2026-12-17T18:30:00-08:00",
@@ -1215,6 +1199,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#gentle-yoga-for-caregivers",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "c961cadd84f79da690a0",
+    "title": "Burke Book Club: The Rise and Fall of the Dinosaurs",
+    "start": "2026-12-17T18:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Burke Museum",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Burke Book Club features recommendations from Burke staff, with the option to read each selection beforehand or simply attend to learn more. This discussion explores Steve Brusatte’s The Rise and Fall of the Dinosaurs: A New History of Their Lost World and will be led by Burke Museum educator a…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#burke-book-club-the-rise-and-fall-of-the-dinosaurs",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1358,7 +1358,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#beats-antique",
+    "url": "https://baselocal.com/wa/shoreline/events/#beats-antique",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1374,7 +1374,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#cascadia-winter-solstice-weekend",
+    "url": "https://baselocal.com/wa/shoreline/events/#cascadia-winter-solstice-weekend",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1383,14 +1383,14 @@
     "title": "Washington Women's Basketball vs Santa Clara",
     "start": "2026-12-17T19:00:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Renton, WA",
     "category": "Sports",
     "score": 45,
     "description": "Washington faces Santa Clara in a women's basketball matchup.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#washington-womens-basketball-vs-santa-clara",
+    "url": "https://baselocal.com/wa/renton/events/#washington-womens-basketball-vs-santa-clara",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1406,7 +1406,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#community-sound-bath",
+    "url": "https://baselocal.com/wa/bothell/events/#community-sound-bath",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1454,23 +1454,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#yin-yoga-with-soundbath",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "91150fce092e3213a808",
-    "title": "Yin Yoga with Soundbath - Thursday Evenings at Inner Alchemy",
-    "start": "2026-12-17T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Inner Alchemy Sanctuary and Studio",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore Yin Yoga alongside a soundbath, with an invitation to nurture your body, work with your energy, and nourish your soul.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#yin-yoga-with-soundbath-thursday-evenings-at-inner-alchemy",
+    "url": "https://baselocal.com/wa/renton/events/#yin-yoga-with-soundbath",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1523,6 +1507,22 @@
   },
   {
     "major": false,
+    "id": "831cf9755f64509ae0a0",
+    "title": "Turbo Turkey Improv Beginners Class for Adults",
+    "start": "2026-12-17T19:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Comedy",
+    "score": 45,
+    "description": "This beginner improv class offers adults a chance to practice thinking freely and responding in the moment through playful scenes, games, and funny characters. Improv is a fun activity and a way to exercise the mind, with no experience necessary. Drop-in participation is available for $10, payable…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#turbo-turkey-improv-beginners-class-for-adults",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "3b1e9e11f07bbfef0393",
     "title": "Karaoke at the Lodge",
     "start": "2026-12-17T19:00:00-08:00",
@@ -1539,19 +1539,51 @@
   },
   {
     "major": false,
-    "id": "831cf9755f64509ae0a0",
-    "title": "Turbo Turkey Improv Beginners Class for Adults",
+    "id": "791f1e53f452918d2414",
+    "title": "Holiday Mosaic Ornament Workshop in Seattle",
     "start": "2026-12-17T19:00:00-08:00",
-    "city": "Edmonds",
-    "venue": "FAC",
-    "category": "Comedy",
+    "city": "Seattle",
+    "venue": "Magnolia Mosaic Studio",
+    "category": "Festivals & seasonal events",
     "score": 45,
-    "description": "This beginner improv class offers adults a chance to practice thinking freely and responding in the moment through playful scenes, games, and funny characters. Improv is a fun activity and a way to exercise the mind, with no experience necessary. Drop-in participation is available for $10, payable…",
+    "description": "Create a handmade 7-inch hanging holiday ornament with colorful glass tiles at Magnolia Mosaic Studio. This hands-on workshop welcomes beginners and experienced artists, and all materials and tools are provided. Take home your finished mosaic ornament as a seasonal keepsake or handmade gift.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#turbo-turkey-improv-beginners-class-for-adults",
+    "url": "https://baselocal.com/wa/shoreline/events/#holiday-mosaic-ornament-workshop-in-seattle",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "4c5239b830df98e56ce7",
+    "title": "Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma",
+    "start": "2026-12-17T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/thursday-nights-billy-the-pocket-blues-jams-at-dawsons-tacoma-20/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "fce6f9c12da5eb7f041b",
+    "title": "Acoustic Open Jam Thursdays at North End on Pearl, Tacoma",
+    "start": "2026-12-17T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "North End On Pearl",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Acoustic Open Jam Thursdays at North End on Pearl 7-11 pm Hosts Lynn Sorensen/Manuel Morais/Al Maier 21+ no cover</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/acoustic-open-jam-thursdays-at-north-end-on-pearl-tacoma/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -1678,7 +1710,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#trivia-geeks-who-drink",
+    "url": "https://baselocal.com/wa/renton/events/#trivia-geeks-who-drink",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1710,7 +1742,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#kristin-keys-chosen-family-christmas",
+    "url": "https://baselocal.com/wa/renton/events/#kristin-keys-chosen-family-christmas",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1859,6 +1891,22 @@
   },
   {
     "major": false,
+    "id": "deb6036e8d1b0617f9e8",
+    "title": "Lonnie Williams Band at the Salmon Bay Eagles",
+    "start": "2026-12-17T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Lonnie Williams Band at the Salmon Bay Eagles</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/lonnie-williams-band-at-the-salmon-bay-eagles-3/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "3a7dc5545793f0ccf585",
     "title": "Zootopia Tournament",
     "start": "2026-12-17T20:00:00-08:00",
@@ -1911,14 +1959,14 @@
     "title": "The Cypher",
     "start": "2026-12-17T21:00:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Renton, WA",
     "category": "Community events",
     "score": 10,
     "description": "A gathering at Vermillion featuring DJs, beatmakers, MCs, and dancers. A suggested donation of $5 supports the event.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#the-cypher",
+    "url": "https://baselocal.com/wa/renton/events/#the-cypher",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2055,14 +2103,14 @@
     "title": "Kirkland Community Weekend",
     "start": "2026-12-18T09:00:00-08:00",
     "city": "Kirkland",
-    "venue": "Bothell, WA",
+    "venue": "Shoreline, WA",
     "category": "Community events",
     "score": 45,
     "description": "Find a warm space to unwind and reconnect during a community gathering at Arise Yoga Movement. The weekend includes a special Tai Chi and Qigong pop-up taught by Doug Hicks, with no prior experience needed. HER Kitchen, a local homemade vegan and gluten-free bakery, is offering pre-orders for picku…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#kirkland-community-weekend",
+    "url": "https://baselocal.com/wa/shoreline/events/#kirkland-community-weekend",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2339,8 +2387,8 @@
   },
   {
     "major": false,
-    "id": "a2e0bd7e85b8eb6cdf5f",
-    "title": "Kent Job Fair - Kent Career Fair",
+    "id": "c648328440eda8f5ded0",
+    "title": "Kent Job Fair",
     "start": "2026-12-18T11:00:00-08:00",
     "city": "Kent",
     "venue": "Kent",
@@ -2350,7 +2398,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#kent-job-fair-kent-career-fair",
+    "url": "https://baselocal.com/wa/renton/events/#kent-job-fair",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2478,7 +2526,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/renton/events/#digital-commons-2",
+    "url": "https://baselocal.com/wa/renton/events/#digital-commons",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2739,6 +2787,22 @@
   },
   {
     "major": false,
+    "id": "2b85a88cdc764ef42b6c",
+    "title": "SEA YOU NEXT YEAR",
+    "start": "2026-12-18T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Lucy’s Bottle Shop",
+    "category": "Community events",
+    "score": 45,
+    "description": "Celebrate the end of the year with Chef Jonnah, DJ GWNN, food included with your ticket, and drink specials. Expect tasty bites, dancing, and a chance to make end-of-year memories at a neighborhood wine shop.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#sea-you-next-year",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "2bd96e90635b37fd407e",
     "title": "Gingerbread House Decorating",
     "start": "2026-12-18T17:00:00-08:00",
@@ -2814,7 +2878,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#seattle-language-exchange-friday-make-friends-learn-languages-and-culture",
+    "url": "https://baselocal.com/wa/renton/events/#seattle-language-exchange-friday-make-friends-learn-languages-and-culture",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2835,8 +2899,8 @@
   },
   {
     "major": false,
-    "id": "d1691f60aead08ce6f17",
-    "title": "Live Music Fridays at Northwest Spirits Woodinville",
+    "id": "e31e46f023c6580ba648",
+    "title": "Live Music Fridays",
     "start": "2026-12-18T18:00:00-08:00",
     "city": "Woodinville",
     "venue": "Northwest Spirits",
@@ -2846,7 +2910,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#live-music-fridays-at-northwest-spirits-woodinville",
+    "url": "https://baselocal.com/wa/bothell/events/#live-music-fridays",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2894,7 +2958,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#improv-happy-hour",
+    "url": "https://baselocal.com/wa/shoreline/events/#improv-happy-hour",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3011,8 +3075,8 @@
   },
   {
     "major": false,
-    "id": "f04c06f087ea44bd3e37",
-    "title": "Electric Boots - Elton John Time Machine",
+    "id": "953fdf27c5623b26fdd6",
+    "title": "Elton John Time Machine",
     "start": "2026-12-18T18:30:00-08:00",
     "city": "Woodinville",
     "venue": "Chelan Ridge Winery Woodinville Tasting Room",
@@ -3022,7 +3086,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#electric-boots-elton-john-time-machine",
+    "url": "https://baselocal.com/wa/bothell/events/#elton-john-time-machine",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3086,7 +3150,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#movie-nights-elf",
+    "url": "https://baselocal.com/wa/bothell/events/#movie-nights-elf",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3111,14 +3175,14 @@
     "title": "Washington Gymnastics vs Purple and Gold Showcase",
     "start": "2026-12-18T18:30:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Renton, WA",
     "category": "Community events",
     "score": 10,
     "description": "The Purple and Gold Showcase features Washington Gymnastics.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#washington-gymnastics-vs-purple-and-gold-showcase",
+    "url": "https://baselocal.com/wa/renton/events/#washington-gymnastics-vs-purple-and-gold-showcase",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3134,7 +3198,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#giving-back-to-the-future-2026",
+    "url": "https://baselocal.com/wa/shoreline/events/#giving-back-to-the-future-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3342,7 +3406,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#dusty-slay-the-neighborhood-guy",
+    "url": "https://baselocal.com/wa/renton/events/#dusty-slay-the-neighborhood-guy",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3374,7 +3438,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#still-seeing-things-tour",
+    "url": "https://baselocal.com/wa/shoreline/events/#still-seeing-things-tour",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3454,7 +3518,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#barony-of-wyewood-monthly-social-dec-2026",
+    "url": "https://baselocal.com/wa/bothell/events/#barony-of-wyewood-monthly-social-dec-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3470,7 +3534,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#foodies-new-friends-giving-back-edition",
+    "url": "https://baselocal.com/wa/bothell/events/#foodies-new-friends-giving-back-edition-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3503,6 +3567,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#the-nutcracker",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d8462f7f54024a6882bc",
+    "title": "The Bell Ringer",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Everett",
+    "venue": "New Everett Theater",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Symphony North brings its symphonic rock sound to a newly staged presentation of its debut album, The Bell Ringer. The original holiday story was created by band founder and composer Peter Orullian, who has also written a full novelization. This fresh version features an overture, a new running ord…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#the-bell-ringer",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3568,6 +3648,38 @@
     },
     "url": "https://baselocal.com/wa/shoreline/events/#steve-messicks-holiday-jazz-showcase",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "16d8b265bb067be57daa",
+    "title": "Stevie &#038; The Blue Flames at Kimball Coffeehouse, Gig Harbor",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Gig Harbor",
+    "venue": "Kimball&#8217;s Coffeehouse",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stevie & The Blue Flames at Kimball Coffeehouse December 18th 7-9 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/stevie-the-blue-flames-at-kimball-coffeehouse-gig-harbor-2/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "f3905a7b5db57d9b706f",
+    "title": "Mark Dufresne Band at the North City Bistro, Shoreline",
+    "start": "2026-12-18T19:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "North City Bistro",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Mark Dufresne Band at the North City Bistro December 18th, 7pm North City Bistro, 1520 NE 177th St, Shoreline, WA 98155</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/mark-dufresne-band-at-the-north-city-bistro-shoreline/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -3870,7 +3982,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#girls-only-pj-party",
+    "url": "https://baselocal.com/wa/bothell/events/#girls-only-pj-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3886,7 +3998,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#about-last-night-dating-disaster-stories",
+    "url": "https://baselocal.com/wa/shoreline/events/#about-last-night-dating-disaster-stories",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4067,19 +4179,19 @@
   },
   {
     "major": false,
-    "id": "9a78b145a97b75f41b24",
-    "title": "About Last Night: Dating Disaster Stories Seattle!",
+    "id": "d0745e62880ca12c521c",
+    "title": "All Stars No Stripes at the Salmon Bay Eagles, Seattle",
     "start": "2026-12-18T20:00:00-08:00",
     "city": "Seattle",
-    "venue": "Fremont Abbey Arts Center",
-    "category": "Comedy",
-    "score": 45,
-    "description": "Locals take the stage to share memorable dating and hookup mishaps in a live storytelling show filled with awkward, funny, and relatable moments. The show has entertained audiences in cities across the U.S. since 2016, turning cringe-worthy experiences into comedy and connection. Live music by Jimm…",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>All Stars No Stripes at the Salmon Bay Eagles</p>\\n",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#about-last-night-dating-disaster-stories-seattle",
-    "source": "BaseLocal Eastside"
+    "url": "https://southsoundblues.org/event/all-stars-no-stripes-at-the-salmon-bay-eagles-seattle/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -4133,8 +4245,8 @@
   },
   {
     "major": false,
-    "id": "372cf813729151e0abe2",
-    "title": "12/18 Harmonious at The Lime",
+    "id": "95280b0dde52ee54bf54",
+    "title": "Harmonious",
     "start": "2026-12-18T21:30:00-08:00",
     "city": "Kirkland",
     "venue": "The Lime",
@@ -4144,7 +4256,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#12-18-harmonious-at-the-lime",
+    "url": "https://baselocal.com/wa/bothell/events/#harmonious",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4166,7 +4278,7 @@
   {
     "major": false,
     "id": "2dbd090103b1dd9bb762",
-    "title": "CON TODO, EN LA POSADA AFTER DARK",
+    "title": "Con Todo, en la Posada After Dark",
     "start": "2026-12-18T22:00:00-08:00",
     "city": "Bellevue",
     "venue": "Mirra | Social Entertainment Venue - Lincoln South Tower (3rd Floor)",
@@ -4453,6 +4565,54 @@
   },
   {
     "major": false,
+    "id": "92c44cb505801cf2d5bd",
+    "title": "Holiday Market",
+    "start": "2026-12-19T09:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Edmonds Holidays",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Explore a selection of produce, preserves, edibles, baked goods and sweets, specialty gifts, holiday greenery, and more at the Edmonds Holiday Market.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#holiday-market",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "c17461e2225b30d2f10f",
+    "title": "Holiday Farmers Market",
+    "start": "2026-12-19T09:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Edmonds Farmers Market",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "The Museum Holiday Market is held along 5th and Bell near the Historical Museum in the historic Carnegie building.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#holiday-farmers-market",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "307df95db45522e83963",
+    "title": "Christmas Market",
+    "start": "2026-12-19T09:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Edmonds Historical Museum",
+    "category": "Outdoor activities & hiking",
+    "score": 45,
+    "description": "Shop local at downtown Edmonds’ outdoor Christmas market, featuring more than 40 craftspeople, makers, and artisans. Browse handcrafted items for everyone on your list, sample food from local trucks, and enjoy wine as you explore the booths.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#christmas-market",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "78988b1b556f4eecfa42",
     "title": "The Learning Experience, Edgewood: Pictures with Santa",
     "start": "2026-12-19T09:30:00-08:00",
@@ -4485,8 +4645,8 @@
   },
   {
     "major": false,
-    "id": "d61eb0c944e64e7e7cbc",
-    "title": "Issaquah Cars & Coffee + Holiday Toy Drive",
+    "id": "0c7d5647f53ecdbb40ef",
+    "title": "Cars & Coffee + Holiday Toy Drive",
     "start": "2026-12-19T10:00:00-08:00",
     "city": "Issaquah",
     "venue": "Top Pot Doughnuts",
@@ -4496,7 +4656,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#issaquah-cars-and-coffee-holiday-toy-drive",
+    "url": "https://baselocal.com/wa/renton/events/#cars-and-coffee-holiday-toy-drive",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4505,14 +4665,14 @@
     "title": "Winter Solstice Gathering",
     "start": "2026-12-19T10:00:00-08:00",
     "city": "Kirkland",
-    "venue": "Eastside, WA",
+    "venue": "Bothell, WA",
     "category": "Community events",
     "score": 10,
     "description": "Celebrate the season and prepare for the turning of the year with a solstice story, time spent listening to nature’s wisdom, a luminarie-making activity for the longest night, and a shared tea ritual. Dress for the weather. An indoor space will also be available.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#winter-solstice-gathering",
+    "url": "https://baselocal.com/wa/bothell/events/#winter-solstice-gathering",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4521,14 +4681,14 @@
     "title": "Everest Park Forest Stewardship Event",
     "start": "2026-12-19T10:00:00-08:00",
     "city": "Kirkland",
-    "venue": "Eastside, WA",
+    "venue": "Bothell, WA",
     "category": "Outdoor activities & hiking",
     "score": 45,
     "description": "Spend time caring for Everest Park’s natural areas, which include conifer forests, streams, wetlands, and walking trails. Volunteers help restore habitat by removing non-native plants such as blackberry and ivy, planting native plants during the October-to-March season, and taking part in tasks suc…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#everest-park-forest-stewardship-event",
+    "url": "https://baselocal.com/wa/bothell/events/#everest-park-forest-stewardship-event",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4544,7 +4704,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#christmas-meditation",
+    "url": "https://baselocal.com/wa/shoreline/events/#christmas-meditation",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4641,6 +4801,54 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/renton/events/#santa-at-carpinito-bros-christmas-trees-holiday-light-display",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "929b15d8f24bbc34687c",
+    "title": "Holiday Artisan Bazaar",
+    "start": "2026-12-19T10:00:00-08:00",
+    "city": "Everett",
+    "venue": "Edward D. Hansen Conference Center",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Browse a range of finds and pick up last-minute gifts at this holiday shopping bazaar. It offers a chance to take care of remaining holiday shopping in one place.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#holiday-artisan-bazaar",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5e28eeda16885d9eeb39",
+    "title": "Winter Solstice Stroll",
+    "start": "2026-12-19T10:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "Kruckeberg Botanic Garden",
+    "category": "Community events",
+    "score": 45,
+    "description": "Wander softly illuminated garden paths and take in seasonal displays, music, and warm gathering spaces in a peaceful woodland setting. Inspired by light, reflection, nature, and community during the darkest days of the year, this free seasonal gathering offers a calm way to enjoy the garden in wint…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#winter-solstice-stroll",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "4c8e2c1558d9bad1b2cd",
+    "title": "Stewards of South Lynnwood Park",
+    "start": "2026-12-19T10:00:00-08:00",
+    "city": "Lynnwood",
+    "venue": "Scriber Lake Park",
+    "category": "Community events",
+    "score": 60,
+    "description": "City of Lynnwood Parks welcomes volunteers of all abilities to take part in hands-on efforts to restore and care for parks in the South Lynnwood neighborhood. Activities include removing invasive plants, helping with restoration plantings, and picking up litter. The outdoor events aim to offer a sa…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#stewards-of-south-lynnwood-park",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4949,6 +5157,54 @@
   },
   {
     "major": false,
+    "id": "74e3af8fb8de560923f4",
+    "title": "Historical Miniatures Gaming Meetup",
+    "start": "2026-12-19T11:00:00-08:00",
+    "city": "Kent",
+    "venue": "Wizards Keep Games",
+    "category": "Gaming & technology",
+    "score": 45,
+    "description": "Tables are reserved, with additional space available upon request. Guests may bring snacks and drinks with appropriate care. Wizards Keep Games is nearby and carries gaming accessories, new and used board wargames, and an expanding selection of Battlefront and World of Tanks products. Games and rul…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#historical-miniatures-gaming-meetup",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "eaea7f96c4d26d9abcd9",
+    "title": "Edmonds Holiday Trolley",
+    "start": "2026-12-19T11:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Edmonds Holidays",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Take a free Holiday Trolley ride through Downtown Edmonds with Emily the Elf, who shares cheerful fun facts about the historic seaside town along the way. Hop on and off to visit local places to eat, shop, and explore. Food and drinks are not permitted aboard the trolley.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#edmonds-holiday-trolley",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "af866703f68400d7df83",
+    "title": "Bo'Bell Jewels Pop-up",
+    "start": "2026-12-19T11:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "East West Books & Gifts",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore Bo’Bell Jewels’ handcrafted jewelry, created by founders Priyanka and Krati Arora. The collection blends intriguing Eastern craftsmanship with elegant, bold Western styles, bringing together classic designs and a playful bohemian spirit. Each piece is designed with attention to detail and a…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#bobell-jewels-pop-up",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "95be0bd58f4343b8af88",
     "title": "Sprouting Joy Children's Music Therapy Group",
     "start": "2026-12-19T11:30:00-08:00",
@@ -4984,16 +5240,16 @@
     "id": "bd60428c04a69e3805aa",
     "title": "Annual Christmas Recital 2026",
     "start": "2026-12-19T12:00:00-08:00",
-    "city": "puyallup",
-    "venue": "Puyallup Public Library, 324 S Meridian, Puyallup",
+    "city": "Puyallup",
+    "venue": "Puyallup Public Library",
     "category": "Festivals & seasonal events",
     "score": 45,
-    "description": "Mae Brown Music Studio’s fifth annual Christmas recital showcases the musical talents and skills its students have developed over the past year. Family and friends are welcome to attend. Please keep group size in mind, as the venue has a capacity limit. Guests may bring a snack to share.\nhttps://baselocal.com/wa/tacoma/events/#annual-christmas-reci",
+    "description": "Mae Brown Music Studio’s fifth annual Christmas recital showcases the musical talents and skills its students have developed over the past year. Family and friends are welcome to attend. Please keep group size in mind, as the venue has a capacity limit. Guests may bring a snack to share.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/tacoma/events/#annual-christmas-recital-2026",
-    "source": "South Sound Events public calendar"
+    "url": "https://baselocal.com/wa/renton/events/#annual-christmas-recital-2026",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -5077,6 +5333,86 @@
   },
   {
     "major": false,
+    "id": "a0782f607536a95bb8b9",
+    "title": "CPR/AED & First Aid Training",
+    "start": "2026-12-19T12:00:00-08:00",
+    "city": "Renton",
+    "venue": "Luther's Table",
+    "category": "Community events",
+    "score": 10,
+    "description": "Build lifesaving skills through CPR/AED and first aid classes taught by instructors certified by the American Heart Association.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#cpr-aed-and-first-aid-training",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "af90435d60ac8fc8c348",
+    "title": "CPR + First Aid Training",
+    "start": "2026-12-19T12:00:00-08:00",
+    "city": "Renton",
+    "venue": "Luther's Table",
+    "category": "Community events",
+    "score": 10,
+    "description": "In partnership with Medic One Foundation, Luther’s Table is hosting a hands-on CPR/AED and First Aid training led by American Heart Association-certified instructors. Participants will learn how to respond to medical emergencies, including adult, child, and infant CPR/AED, along with basic first ai…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#cpr-first-aid-training",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d6a9c29e4e54633b7465",
+    "title": "Yule Celebration 2026",
+    "start": "2026-12-19T12:00:00-08:00",
+    "city": "Lynnwood",
+    "venue": "Lynnwood Event Center",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "PNW Witches' Market presents a two-day Yule celebration at the Lynnwood Event Center in Lynnwood, WA, honoring the Winter Solstice and the cycle of the Wheel of the Year. It embraces the longest night and the gentle return of light, creating a time for rest, reflection, and renewal with an emphasis…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#yule-celebration-2026",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "544f6bdcd5bc08e9be08",
+    "title": "Free Holiday Movie",
+    "start": "2026-12-19T12:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "The Edmonds Theater",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "Enjoy a free holiday movie as part of an Edmonds tradition sponsored by Cline Jewelers, featuring Christmas classic cartoons followed by A Christmas Story at the Edmonds Movie Theatre.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#free-holiday-movie",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b0dc29921ce0b30e3ee6",
+    "title": "Santa Photos",
+    "start": "2026-12-19T12:00:00-08:00",
+    "city": "Lynnwood",
+    "venue": "Shoreline, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Bring your pet for a photo with Santa Claus. A $20 donation includes a printed photo on site and access to digital images online. All pets are welcome, but they must be restrained on a leash or in a carrier for safety.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#santa-photos",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "ac988a05c42a172bb0dc",
     "title": "NWPC Free Play Open House",
     "start": "2026-12-19T12:00:00-08:00",
@@ -5084,7 +5420,7 @@
     "venue": "The Sanctuary of the Silver Ball",
     "category": "Gaming & technology",
     "score": 60,
-    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball […]</p>\\n",
+    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball machines alongside our members! Go the NWPC website for more info about the Collective and their different events: https://nwpinballcoll",
     "admission": {
       "kind": "unknown"
     },
@@ -5184,7 +5520,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#art-and-arcana-catch-up-and-create",
+    "url": "https://baselocal.com/wa/shoreline/events/#art-and-arcana-catch-up-and-create",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5201,6 +5537,38 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#from-the-sky-down-winery-woodinville-kid-friendly-snowman",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9538623b56e15f4e0833",
+    "title": "Photos with Santa",
+    "start": "2026-12-19T13:00:00-08:00",
+    "city": "Renton",
+    "venue": "Renton Civic Theatre",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Families can enjoy complimentary holiday photos with Santa as part of a festive community tradition. Additional activities outside the theatre include holiday shopping guides, music, a Yule Log on a big screen, hot cocoa, festive selfie spots, and holiday drills and open play on the futsal court le…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#photos-with-santa",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9958aadd3913689071a1",
+    "title": "Holiday Party and Red Gobbo Gift Exchange",
+    "start": "2026-12-19T13:00:00-08:00",
+    "city": "Kent",
+    "venue": "Warhammer Kent Station",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the holidays with an annual party and Red Gobbo gift exchange. Create a gift list and sign up for the exchange. If you would like to add direct-order items to your list or select them from someone else’s list, plan ahead so there is time for the items to be ordered and received. All gifts…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#holiday-party-and-red-gobbo-gift-exchange",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5232,7 +5600,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#game-day-seattle-at-philadelphia-dec-19-sodo",
+    "url": "https://baselocal.com/wa/renton/events/#game-day-seattle-at-philadelphia-dec-19-sodo",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5312,7 +5680,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#nepal-festival-2026",
+    "url": "https://baselocal.com/wa/renton/events/#nepal-festival-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5337,7 +5705,7 @@
     "title": "Improv & Flow: Free Community Jam",
     "start": "2026-12-19T14:00:00-08:00",
     "city": "Bellevue",
-    "venue": "Eastside, WA",
+    "venue": "Studio33 (Theatre33 Rehearsal Space)",
     "category": "Community events",
     "score": 45,
     "description": "This free community improv jam brings together rhythm, movement, music, and scene work in a creative experience shaped by everyone in the room. Created by Jermaine Trice, the format is different each time, with ideas developing from a beat, gesture, or sound into scenes and shared momentum. Open to…",
@@ -5376,7 +5744,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#midwintering-a-winter-solstice-retreat",
+    "url": "https://baselocal.com/wa/renton/events/#midwintering-a-winter-solstice-retreat",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5408,7 +5776,39 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#coffeet-n-seattle-merry-perreo",
+    "url": "https://baselocal.com/wa/renton/events/#coffeet-n-seattle-merry-perreo",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0f90f46b7b65733c66de",
+    "title": "The Cold Case of the Missing Naughty List",
+    "start": "2026-12-19T14:00:00-08:00",
+    "city": "Renton",
+    "venue": "Legacy Square",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "A festive live radio play follows Sam, the North Pole’s only elf detective, as they investigate the disappearance of the top-secret Naughty List from a locked vault. With a vault full of secrets and a short list of suspects, Sam must uncover the culprit before Christmas goes cold. This free family…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#the-cold-case-of-the-missing-naughty-list",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b2fb5893922b7defdb7b",
+    "title": "This is NOT a Vampire LARP: Seattle",
+    "start": "2026-12-19T14:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Mr. B's Mead Center",
+    "category": "Community events",
+    "score": 45,
+    "description": "Step into the shared story of the Bridgeport Order of Blood, a society of people who believe they are vampires. In this parlor LARP, characters navigate a spooky, bloody community and its struggles for clout, recognition, and a place on the Vampyric Council. No LARP experience is needed, and play i…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#this-is-not-a-vampire-larp-seattle",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5445,10 +5845,10 @@
   },
   {
     "major": false,
-    "id": "0e9915d2718032c258c8",
+    "id": "de52b5e69f2a676c19b6",
     "title": "Holiday Linner",
     "start": "2026-12-19T15:00:00-08:00",
-    "city": "ruston",
+    "city": "tacoma",
     "venue": "Katie Downs Waterfront Tavern, 3211 Ruston Way, Tacoma",
     "category": "Festivals & seasonal events",
     "score": 60,
@@ -5488,7 +5888,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#spring-season-preview-show",
+    "url": "https://baselocal.com/wa/renton/events/#spring-season-preview-show",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5513,14 +5913,14 @@
     "title": "The Longest Night, a Winter Solstice Immersion",
     "start": "2026-12-19T16:00:00-08:00",
     "city": "Issaquah",
-    "venue": "Eastside, WA",
+    "venue": "Renton, WA",
     "category": "Community events",
     "score": 10,
     "description": "Step into the stillness and mystery of the Winter Solstice during an immersive evening centered on darkness, ritual, and reflection. In a candlelit setting, ancient symbolism, quiet moments, and a ceremonial return of light create a space to explore the unknown and rest from the need to have every…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#the-longest-night-a-winter-solstice-immersion",
+    "url": "https://baselocal.com/wa/renton/events/#the-longest-night-a-winter-solstice-immersion",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5536,7 +5936,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#the-christmas-bar-crawl",
+    "url": "https://baselocal.com/wa/renton/events/#the-christmas-bar-crawl",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5552,7 +5952,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#winter-beer-fest-2026",
+    "url": "https://baselocal.com/wa/renton/events/#winter-beer-fest-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5568,7 +5968,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#seattle-christmas-bar-crawl-2026",
+    "url": "https://baselocal.com/wa/renton/events/#seattle-christmas-bar-crawl-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5664,7 +6064,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#24th-annual-holiday-hootenanny-and-sing-a-long",
+    "url": "https://baselocal.com/wa/renton/events/#24th-annual-holiday-hootenanny-and-sing-a-long",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5697,6 +6097,22 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/seattle/events/#remake",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "cfc3870f95016a1a32b0",
+    "title": "Rock n Roll Bingo: Holiday Songs Edition",
+    "start": "2026-12-19T17:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "McMillin Farm Brewhouse",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "Test your knowledge of holiday music with trivia featuring Christmas classics. The event welcomes all ages and offers an evening of friendly competition and sing-alongs at McMillin Farm Brewhouse in Puyallup.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#rock-n-roll-bingo-holiday-songs-edition",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5845,6 +6261,38 @@
   },
   {
     "major": false,
+    "id": "f5751261249767b6c1de",
+    "title": "Donny and Heather Jones, &#8220;The Soulful Duo&#8221; at Rock The Dock, Tacoma",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Rock the Dock",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Heather & Donny will be performing as \"The Soulful Duo\" at Rock The Dock Pub & Grill, December 19th, 7pm.  </p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/donny-and-heather-jones-the-soulful-duo-at-rock-the-dock-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "370dd3e3091bb7036c99",
+    "title": "Stickshift Annie with Kimball Conant &#038; The Fugitives at Leif Erikson Hall, Seattle",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Leif Erickson Hall",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stickshift Annie with Kimball Conant & The Fugitives Saturday December 19th, 7 - 11:00pm Annie Eastwood (Dan Hill Photo) Expect an eclectic mix of danceable tunes from Freddie King shuffles, smoldering grinders and Texas 2-beat […]</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/stickshift-annie-with-kimball-conant-the-fugitives-at-leif-erikson-hall-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "5c9c246b4cb40c84edfe",
     "title": "ACAE Weekly 3-Strike",
     "start": "2026-12-19T19:00:00-08:00",
@@ -5893,8 +6341,8 @@
   },
   {
     "major": false,
-    "id": "91d208c58b4fa5551478",
-    "title": "Pub85 welcomes the B-SIDES Band",
+    "id": "7f21febbb444f84a577b",
+    "title": "B-SIDES Band",
     "start": "2026-12-19T20:00:00-08:00",
     "city": "Kirkland",
     "venue": "Pub 85",
@@ -5904,7 +6352,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#pub85-welcomes-the-b-sides-band",
+    "url": "https://baselocal.com/wa/eastside/events/#b-sides-band",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5941,6 +6389,22 @@
   },
   {
     "major": false,
+    "id": "75af054d5f0dab4f18ca",
+    "title": "Rock &#038; Roll Magic at Dawson&#8217;s",
+    "start": "2026-12-19T21:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Rock & Roll Magic at Dawson\\'s</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/rock-roll-magic-at-dawsons/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "e040500eab3d3e8c5c24",
     "title": "Prom Date Mixtape - LIVE 80s New Wave @ The Lime",
     "start": "2026-12-19T22:00:00-08:00",
@@ -5953,6 +6417,70 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/eastside/events/#prom-date-mixtape-live-80s-new-wave-the-lime",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "666309fc87aa30c01d85",
+    "title": "TUSA Xmas - Christmas Party Vol. 2",
+    "start": "2026-12-19T22:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Mirra | Social Entertainment Venue",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the Christmas season with a festive show and live DJ sets from DJ Enjie, DJ Belkin, and Strelchykov, with MC Alex Shtreis. Music includes pop, club, disco, dance, and electronic hits, with a Christmas glam dress code.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#tusa-xmas-christmas-party-vol-2",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f8b7253752da3b373865",
+    "title": "Social Club Cake Potluck & Early Birthday Celebration!",
+    "start": "2026-12-20T00:00:00-08:00",
+    "city": "Mercer Island",
+    "venue": "Barrels",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "Celebrate an early birthday at a holiday cake potluck for Social Club. Bring a homemade cake to share, with a special prize for the most original creation. Those who aren’t baking can enjoy taste-testing, while wine and celebratory bubbles will be available.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#social-club-cake-potluck-and-early-birthday-celebration",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0afe14dc581b69b623e0",
+    "title": "Breakfast with Santa",
+    "start": "2026-12-20T09:00:00-08:00",
+    "city": "Issaquah",
+    "venue": "Tutta Bella Neapolitan Pizzeria",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Breakfast features Santa, Mrs. Claus, and his elf. Children will receive goody bags and decorate Christmas cookies.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#breakfast-with-santa",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "1a463eff08f3e8d797a4",
+    "title": "Espresso 101: Home Barista Fundamentals with Seattle Coffee Gear",
+    "start": "2026-12-20T10:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Seattle Coffee Gear | Kirkland Urban",
+    "category": "Community events",
+    "score": 10,
+    "description": "Build confidence making espresso at home in an interactive, hands-on class for beginners, self-taught home baristas, and experienced coffee enthusiasts. Learn how to adjust your grind, refine your brewing technique, steam milk, and troubleshoot common issues as you work toward making café-quality e…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#espresso-101-home-barista-fundamentals-with-seattle-coffee-gear-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5970,6 +6498,54 @@
     },
     "url": "https://tockify.com/volcano/detail/6892/1797793200000/8",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "185145883fe4ab025e85",
+    "title": "Santa Photos",
+    "start": "2026-12-20T12:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Eastside, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Bring your pet for a photo with Santa Claus. A $20 donation includes a printed photo on site and access to digital images online. Pets of all kinds are welcome and must be secured on a leash or in a carrier for safety.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#santa-photos",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9b9b6fe4adb074cb9c80",
+    "title": "Sunday Art Cafe - Holiday Gift Making Season 🎁",
+    "start": "2026-12-20T12:00:00-08:00",
+    "city": "Woodinville",
+    "venue": "Picket Fence Art Studio",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Enjoy a relaxed, hands-on holiday art experience with changing projects each week. Create seasonal crafts such as a holiday gnome painting, personalized ornaments, bookmarks, painted candles or wine glasses, and pottery projects. Supplies and a creative space are provided, and no experience is nece…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#sunday-art-cafe-holiday-gift-making-season",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "6ca8105a8b452716389b",
+    "title": "Eastside Spin Jam",
+    "start": "2026-12-20T13:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Crossroads Community Center",
+    "category": "Community events",
+    "score": 10,
+    "description": "Eastside Spin Jam is an open, indoor gathering for flow artists, jugglers, and anyone interested in movement and flow. Participants can practice flow arts, connect with others, and explore different props, skill levels, and movement styles in a welcoming, unstructured setting. Extra props are avail…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#eastside-spin-jam",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -6021,6 +6597,38 @@
   },
   {
     "major": false,
+    "id": "983c403e31184902f254",
+    "title": "All Day Happy Hour at Northwest Spirits Woodinville",
+    "start": "2026-12-20T14:00:00-08:00",
+    "city": "Woodinville",
+    "venue": "Northwest Spirits",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy all-day discounts on select handcrafted cocktails and all mocktails at Northwest Spirits Woodinville. The cocktail selection includes the Sour Watermelon 75, Blackberry Sage Mule, and Mint Julep. Von's 1000Spirits next door offers a happy hour food menu and can bring orders straight to your t…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#all-day-happy-hour-at-northwest-spirits-woodinville",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "03e857b6c92beeccb386",
+    "title": "Square Dance Lessons",
+    "start": "2026-12-20T14:30:00-08:00",
+    "city": "Bothell",
+    "venue": "Northshore Senior Center",
+    "category": "Community events",
+    "score": 10,
+    "description": "Discover modern square dancing in a friendly, beginner-friendly class. Learn simple moves, dance to great music, and enjoy an active experience with a welcoming mix of people. The lessons are open to singles, couples, families, and youth, with Ray Gallagher as the teacher and caller. Each lesson co…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#square-dance-lessons",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "2a723df67a12f6fda3be",
     "title": "106 & Sleigh: Holiday Music and Dance Countdown",
     "start": "2026-12-20T15:00:00-08:00",
@@ -6053,6 +6661,40 @@
   },
   {
     "major": false,
+    "id": "fa422fcce3fdf907a287",
+    "title": "SWEET KINGDOM | Holiday Adventure, Chocolate Lab & Dance Party | Ages 7+",
+    "start": "2026-12-20T16:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Lota's Art Studio",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Children ages 7 and up can explore an interactive holiday adventure through three themed worlds. In the Frozen Kingdom, they can take part in winter art activities, indoor snowball games, team challenges, and clue-filled mystery boxes. The Dessert Lab offers mystery ingredient tasting and a chance…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#sweet-kingdom-holiday-adventure-chocolate-lab-and-dance-party-ages-7",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "af428134838f7045afdc",
+    "title": "Washington Blues Society Holiday Party at Aurora Borealis",
+    "start": "2026-12-20T16:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "Aurora Borealis",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Washington Blues Society Holiday Party at Aurora Borealis December 20th 4-8 pm Featuring Two Scoops & Jim KIng, also Mojo Cannon Photo Booth/Santa/Auction $20 suggested Donation    </p>\\n",
+    "admission": {
+      "kind": "paid",
+      "amount": 20.0,
+      "mixed": false
+    },
+    "url": "https://southsoundblues.org/event/washington-blues-society-holiday-party-at-aurora-borealis/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "92010ad464a12ffabac3",
     "title": "Rhubarb Sumner: Rhubarb Family Christmas with Meghanne Storey & Brandt Parke",
     "start": "2026-12-20T17:00:00-08:00",
@@ -6066,6 +6708,22 @@
     },
     "url": "https://tockify.com/volcano/detail/7394/1797814800000",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "71c9716ac914c86f28c9",
+    "title": "Pratidhwani Winter Mixer 2026",
+    "start": "2026-12-20T17:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Third Culture Coffee",
+    "category": "Community events",
+    "score": 45,
+    "description": "Celebrate Pratidhwani’s 23rd anniversary season with fellow enthusiasts. Members, performers, volunteers, participants, designers, stage managers, friends, supporters, and anyone interested in learning more are welcome. The gathering will include conversation, mingling, and Pratidhwani trivia. Prat…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#pratidhwani-winter-mixer-2026",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -6117,6 +6775,22 @@
   },
   {
     "major": false,
+    "id": "6a7a6f28fcce771b46bc",
+    "title": "Tim Hall Christmas Party at Zesty’s Steakhouse, Lakewood",
+    "start": "2026-12-20T18:00:00-08:00",
+    "city": "Lakewood",
+    "venue": "Zesty&#8217;s Cajun Steakhouse",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Tim Hall Blues at Zesty’s Steakhouse, Lakewood 6-9 pm Christmas Party at Zesty\\'s Sunday December 20th at 6 pm!</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/tim-hall-blues-jam-every-sunday-at-zestys-steakhouse-lakewood-8/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "824930686fc3b5ae7e7b",
     "title": "ACAE Sunday Tournament",
     "start": "2026-12-20T18:00:00-08:00",
@@ -6149,6 +6823,38 @@
   },
   {
     "major": false,
+    "id": "9250332b44afc01f47b8",
+    "title": "Christmas Salsa Bachata Party",
+    "start": "2026-12-20T18:30:00-08:00",
+    "city": "Bellevue",
+    "venue": "Oleaje Flamenco",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "Enjoy a festive Christmas salsa and bachata party at Flamenco Haven, where DJ Spicy keeps the floor moving with a lively mix all night. Expect upbeat Latin rhythms and a cheerful atmosphere that carries the celebration toward the new year.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#christmas-salsa-bachata-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "3931a9e3459000f86727",
+    "title": "Sunday Blues at the Spar, Silver Tongued Devils, Tacoma",
+    "start": "2026-12-20T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Sunday Blues at the Spar with the Silver Tongued Devils</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-14/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "968b80a9857920fcf62e",
     "title": "Silver Tongued Devils at The Spar",
     "start": "2026-12-20T19:00:00-08:00",
@@ -6162,6 +6868,22 @@
     },
     "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
     "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
+    "id": "c71ed79ff0bb68338d34",
+    "title": "Ladies Night",
+    "start": "2026-12-20T21:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "The Lime",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Herding Cats perform party favorites spanning generations, from the 1960s through today, with their own distinctive take on the hits. There is something for everyone, and ladies can ask a server or bartender about the Ladies Night specials and discounted drinks.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#ladies-night",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -6229,6 +6951,134 @@
   },
   {
     "major": false,
+    "id": "2bdb9ae1092f62ebaf70",
+    "title": "Reindeer Festival",
+    "start": "2026-12-21T00:00:00-08:00",
+    "city": "Issaquah",
+    "venue": "Cougar Mountain Zoo",
+    "category": "Festivals & seasonal events",
+    "score": 75,
+    "description": "Enjoy holiday sights and sounds with family and friends at Cougar Mountain Zoo. This annual celebration offers excitement and fun for everyone.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#reindeer-festival",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "85ff9193b7705e64bfcc",
+    "title": "Let’s Roam Scavenger Hunt: Beautiful Views of Bellevue",
+    "start": "2026-12-21T00:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Bellevue Arts Museum, 510 Bellevue Way NE, Bellevue, 98004, Seattle",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore Bellevue through an app-led scavenger hunt featuring landmarks and challenges. The experience offers a chance to discover the city while creating lasting memories.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#lets-roam-scavenger-hunt-beautiful-views-of-bellevue",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "eb7a90f86a31b7f641eb",
+    "title": "Holiday Catering Promotion @ Chick-fil-A",
+    "start": "2026-12-21T06:30:00-08:00",
+    "city": "Kirkland",
+    "venue": "Eastside, WA",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "Catering orders placed during Christmas week can qualify for a promotional tray. Orders of $250 or more receive a small tray, while orders of $500 or more receive a large tray. One redemption is allowed per order, and other catering promotions are no longer active.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#holiday-catering-promotion-chick-fil-a",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "3864a45d9f3928b6eb6d",
+    "title": "Winter Break Camps — Week 1",
+    "start": "2026-12-21T08:30:00-08:00",
+    "city": "Sammamish",
+    "venue": "Code Ninjas Sammamish",
+    "category": "Gaming & technology",
+    "score": 45,
+    "description": "Choose from three hands-on camps during winter break. Children ages 8 and up can design board games with Tinkercad and bring their creations to life with 3D printing, or learn to storyboard, film, and edit winter-themed videos. For ages 5 to 7, Smart City Helpers introduces LEGO robotics through bu…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#winter-break-camps-week-1",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f9b65f671b8e72b4a587",
+    "title": "School’s Out J Camp: Winter Break",
+    "start": "2026-12-21T09:00:00-08:00",
+    "city": "Mercer Island",
+    "venue": "Stroum Jewish Community Center",
+    "category": "Community events",
+    "score": 10,
+    "description": "Keep kids engaged during winter break with a year-round J Camp experience featuring special activities, games, crafts, and swimming. The program is designed to help parents maintain their routines while children enjoy a variety of activities.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#schools-out-j-camp-winter-break",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0523c44043a977673e25",
+    "title": "Frozen Wonders: Fire and Frost Winter Camp",
+    "start": "2026-12-21T09:00:00-08:00",
+    "city": "Issaquah",
+    "venue": "Suncatcher Forest School",
+    "category": "Outdoor activities & hiking",
+    "score": 45,
+    "description": "Children will explore winter science through hands-on ice experiments, frozen art, colorful ice activities, and discoveries about snowflakes, frost, winter weather, and how plants and animals survive the cold. The camp also features outdoor challenges, forest play, nature exploration, and a special…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#frozen-wonders-fire-and-frost-winter-camp",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0665b2ab57057518cf34",
+    "title": "Flame Fastpitch Battery Clinic - Pitching and Catching 10U, 12U and 14U!",
+    "start": "2026-12-21T10:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Flame Fastpitch",
+    "category": "Community events",
+    "score": 10,
+    "description": "Pitching and catching instruction is available for 10U, 12U, and 14U players, with four pitching sessions and two catching sessions.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#flame-fastpitch-battery-clinic-pitching-and-catching-10u-12u-and-14u",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "803fb840dd162af7ee9b",
+    "title": "Photos with Santa",
+    "start": "2026-12-21T10:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Eastside, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Santa welcomes visitors at The Village at Totem Lake for photo appointments. Reservations are prioritized, and walk-ins are accepted but may have a short wait. Photo packages include prints, with digital downloads available in some packages. Additional photo keepsakes are also available for purchas…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#photos-with-santa",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "47fda40f6979eb2740e1",
     "title": "Play Time",
     "start": "2026-12-21T11:00:00-08:00",
@@ -6242,6 +7092,22 @@
     },
     "url": "https://piercecounty.libnet.info/event/17274856",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "01072ca2cdea2be3c7d2",
+    "title": "CROSSROADS BELLEVUE WELCOMES SANTA  FOR HOLIDAY PHOTOS",
+    "start": "2026-12-21T12:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "CROSSROADS BELLEVUE",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Share a holiday wish list and take photos with Santa in a new Pacific Northwest-inspired setting. Professional photo packages start at $47, and advance reservations are encouraged to help reduce wait times. Walk-up visits are accommodated as space allows. Well-mannered pets may also be included in…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#crossroads-bellevue-welcomes-santa-for-holiday-photos",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -6501,6 +7367,22 @@
   },
   {
     "major": false,
+    "id": "39c3d095d38741d57712",
+    "title": "Stacy Jones Band Family Christmas with Nick Mardon at the Blackwater Brewing Company, North Bend",
+    "start": "2026-12-22T18:30:00-08:00",
+    "city": "North Bend",
+    "venue": "Blackwater Brewing",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stacy Jones Band Family Christmas with Nick Mardon at the Blackwater Brewing Company December 22nd, 6:30-9:30 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/stacy-jones-band-family-christmas-with-nick-mardon-at-the-blackwater-brewing-company-north-bend/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "f4e90c658eb6e040c0de",
     "title": "Beach Monitoring – DeMolay Sandspit",
     "start": "2026-12-22T19:00:00-08:00",
@@ -6562,6 +7444,22 @@
     },
     "url": "https://skill-shot.com/event/shift-change-tourney-2/2026-12-22/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "0260c2e6197f6e1b9fdf",
+    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
+    "start": "2026-12-22T20:00:00-08:00",
+    "city": "Burien",
+    "venue": "Elmer&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien 8-11:30 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-11/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -6757,6 +7655,22 @@
   },
   {
     "major": false,
+    "id": "375758dca64c9d10eb19",
+    "title": "Octopus Ballet at Tk Irish Pub &#038; Eatery, Puyallup",
+    "start": "2026-12-23T18:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "Twisted Kilt",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Octopus Ballet at Tk Irish Pub & Eatery</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/octopus-ballet-at-tk-irish-pub-eatery-puyallup/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "ae7e73bff203de600e27",
     "title": "Another Castle&#8217;s Amazing Race Tournament",
     "start": "2026-12-23T18:30:00-08:00",
@@ -6802,6 +7716,38 @@
     },
     "url": "https://tockify.com/volcano/detail/7292/1798081200000",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "2191297269c2204b23c4",
+    "title": "Maia Santell &#038; House Blend Holiday Show on the Mill Town Stage, Milton",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Milton",
+    "venue": "The Mill of Milton",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Maia Santell & House Blend Holiday Show on the Mill Town Stage December 23rd 7-9 pm! Jazz, blues and holiday favorites, with room for dancing! (Arrive early for table.) House Blend includes Gary Crooks on […]</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/maia-santell-house-blend-holiday-show-on-the-mill-town-stage-milton/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "d311b070acce63246e02",
+    "title": "Funky Jazz at the Spar, King Dre Trio, Tacoma",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar with the King Dre Trio</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-13/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -7077,6 +8023,22 @@
   },
   {
     "major": false,
+    "id": "be85a996d4b92ea39346",
+    "title": "Mark Hurwitz and Gin Creek at the McMenamins Spanish Ballroom, Tacoma",
+    "start": "2026-12-24T17:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "McMenaminsTacoma Elks",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Mark Hurwitz and Gin Creek at the McMenamins Spanish Ballroom the 24th of December 4pm doors, 5pm show, Free All ages welcome Blues/Jazz Mark Hurwitz and Gin Creek is a two-time nominee for the Best Band […]</p>\\n",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://southsoundblues.org/event/mark-hurwitz-and-gin-creek-at-the-mcmenamins-spanish-ballroom-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "ab8edfbeb5d2422779a8",
     "title": "CenterPoint Christian Fellowship, Tacoma: Christmas Eve at CenterPoint",
     "start": "2026-12-24T19:00:00-08:00",
@@ -7269,6 +8231,22 @@
   },
   {
     "major": false,
+    "id": "71bb37315f468805a912",
+    "title": "Boxing Day double Bill at the Madison Pub, Everett",
+    "start": "2026-12-26T19:00:00-08:00",
+    "city": "Everett",
+    "venue": "Madison Avenue Pub",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Keep the holiday spirit going on Boxing Day, December 26th with a Double Feature of music - Bakke, Sutton & Bowen and the CD Woodbury Trio!</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/boxing-day-double-bill-at-the-madison-pub-everett/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "67d244be73538618ec6b",
     "title": "ACAE Weekly 3-Strike",
     "start": "2026-12-26T19:00:00-08:00",
@@ -7300,6 +8278,22 @@
     },
     "url": "https://seattlelivetonight.com/venues/the-valley-tacoma/",
     "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
+    "id": "d412e224c269eb672139",
+    "title": "Platinum Soul at Dawson&#8217;s, Tacoma",
+    "start": "2026-12-26T21:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Platinum Soul at Dawson\\'s Bar & Grill  </p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/platinum-soul-at-dawsons-tacoma/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -7428,6 +8422,38 @@
     },
     "url": "https://skill-shot.com/event/acae-sunday-tournament/2026-12-27/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "15b44a9c6a8116d16b86",
+    "title": "Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/dawsons-sunday-night-jam-host-billy-shew-and-friends-tacoma-19/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "54d0079558d9e5dd503c",
+    "title": "Sunday Blues at the Spar, Blues Redemption, Tacoma",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Sunday Blues at the Spar with Blues Redemption</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-13/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -7623,6 +8649,22 @@
   },
   {
     "major": false,
+    "id": "d24ffde726f45d9a1655",
+    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
+    "start": "2026-12-29T20:00:00-08:00",
+    "city": "Burien",
+    "venue": "Elmer&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien,  8-11:30 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-12/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "f7a5eb91c0b1b7b87cc3",
     "title": "Jupi-Tourney!",
     "start": "2026-12-29T20:30:00-08:00",
@@ -7719,6 +8761,22 @@
   },
   {
     "major": false,
+    "id": "b663a3ae99c928ae2967",
+    "title": "Mark Riley at the TK Irish Pub &#038; Eatery, Puyallup",
+    "start": "2026-12-30T18:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "Twisted Kilt",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Mark Riley at the TK Irish Pub & Eatery</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/mark-riley-at-the-tk-irish-pub-eatery-puyallup/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "12fa77852c3da9c420b4",
     "title": "Another Castle&#8217;s Amazing Race Tournament",
     "start": "2026-12-30T18:30:00-08:00",
@@ -7732,6 +8790,38 @@
     },
     "url": "https://skill-shot.com/event/another-castles-amazing-race-tournament/2026-12-30/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "07166a00b2bd6e95f84c",
+    "title": "Wednesdays Jam at the Valley, Tacoma",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Wednesdays Jam at the Valley, Tacoma 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/wednesdays-jam-at-the-valley-tacoma-23/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "a817eed61f051ee602db",
+    "title": "Funky Jazz at the Spar with SPF-6, Tacoma",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar with SPF-6 (Soul, R&B), Tacoma</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/funky-jazz-wednesday-at-the-spar-tacoma/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -7931,6 +9021,38 @@
   },
   {
     "major": false,
+    "id": "0a9ea0ba9dbd28cf6403",
+    "title": "New Years Eve Party with Heather Jones &#038; The Groove Masters at Dawsons Bar and Grill, Tacoma",
+    "start": "2026-12-31T20:30:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>New Years Eve Party with Heather Jones & The Groove Masters Thu Dec 31st 8:30pm - 12:30am Dawson\\'s Bar and Grill at 5443 S Tacoma Way, Tacoma, WA 98409, USA, 5443 S Tacoma Way, Tacoma, WA […]</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/billy-the-pockets-blues-jam-new-years-eve-party-at-dawsons-bar-and-grill-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "ce7c2070ef67760a1ae4",
+    "title": "New Years Blues Jam at The Salmon Bay Eagles, Seattle",
+    "start": "2026-12-31T20:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>New Years Blues Jam at The Salmon Bay Eagles Ring in 2027 at the Salmon Bay Eagles with Salmon Dan\\'s Blues Jam band, hosted by Dan Abernethy with special guest John Marshall! Winners of the […]</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/new-years-blues-jam-at-the-salmon-bay-eagles-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "2cea02ba11fabe6c9f42",
     "title": "Thursday $2 Come Up",
     "start": "2026-12-31T20:30:00-08:00",
@@ -7944,6 +9066,22 @@
     },
     "url": "https://skill-shot.com/event/thursday-2-come-up-2/2026-12-31/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "266b0baf2cbf136b4c29",
+    "title": "Ring in the New Year with Saltwater Sky and Engage at Purdy&#8217;s, Sumner",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Sumner",
+    "venue": "Purdy&#8217;s Public House &#038; Arcade, Sumner",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Ring in the New Year with Saltwater Sky and Engage at Purdy\\'s!</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/ring-in-the-new-year-with-saltwater-sky-and-engage-at-purdys-sumner/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -8202,6 +9340,38 @@
     },
     "url": "https://apm.activecommunities.com/metroparkstacoma/Activity_Search/coffee-with-the-birds-loons/30491?locale=en-US",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "c40d6cab4e455a6057c7",
+    "title": "Sunday Blues at the Spar, Tacoma",
+    "start": "2027-01-03T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Sunday Blues at the Spar</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-15/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "15e3c2ae262fdd09a43b",
+    "title": "Tim Hall Band Rockin&#8217; Blues Jam Sundays at Brother Don&#8217;s Bar &#038; Grill, Bremerton",
+    "start": "2027-01-03T19:00:00-08:00",
+    "city": "Lakewood",
+    "venue": "Zesty&#8217;s Cajun Steakhouse",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Tim Hall Band Rockin\\' Blues Jam Sundays at Brother Don\\'s Bar & Grill</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/tim-hall-band-rockin-blues-jam-sundays-at-brother-dons-bar-grill-bremerton/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -8605,6 +9775,22 @@
   },
   {
     "major": false,
+    "id": "5970bd33054c541dc330",
+    "title": "Billy Shew Jam every Tuesday night at the Burien Eagles",
+    "start": "2027-01-05T19:00:00-08:00",
+    "city": "Burien",
+    "venue": "Burien Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew Jam every Tuesday night at the Burien Eagles 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/billy-shew-jam-every-tuesday-night-at-the-burien-eagles-27/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "b27160da942218553153",
     "title": "Beginning Ballet 3-4Y",
     "start": "2027-01-06T00:00:00-08:00",
@@ -8749,6 +9935,38 @@
   },
   {
     "major": false,
+    "id": "e1a970e806477fc258df",
+    "title": "Wednesdays Jam at the Valley, Tacoma",
+    "start": "2027-01-06T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Wednesdays Jam at the Valley, Tacoma 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/wednesdays-jam-at-the-valley-tacoma-24/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "b3a6a0c23f58b771d3b3",
+    "title": "Funky Jazz at the Spar, Tacoma",
+    "start": "2027-01-06T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar, Tacoma</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-14/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "844b98bc3306927748a3",
     "title": "Beginning Hip Hop 5-7Y",
     "start": "2027-01-07T00:00:00-08:00",
@@ -8877,6 +10095,38 @@
   },
   {
     "major": false,
+    "id": "bbe596accceade7d8ef9",
+    "title": "Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma",
+    "start": "2027-01-07T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Thursday nights- Billy “The Pocket” Blues Jams at Dawsons, Tacoma 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/thursday-nights-billy-the-pocket-blues-jams-at-dawsons-tacoma-21/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "55f0db1e0605915729d5",
+    "title": "Joel Astley Band at the Salmon Bay Eagles, Seattle",
+    "start": "2027-01-07T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Joel Astley Band at the Salmon Bay Eagles January 7th, 7pm  </p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/joel-astley-band-at-the-salmon-bay-eagles-seattle/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "d8c360d52f86418ab146",
     "title": "Tot Time Fridays",
     "start": "2027-01-08T00:00:00-08:00",
@@ -8938,6 +10188,56 @@
     },
     "url": "https://puyalluplibrary.libcal.com/event/17953403",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "ac622c70c1b146f10d78",
+    "title": "Ana Popovic at Apex Everett",
+    "start": "2027-01-08T19:00:00-08:00",
+    "city": "Everett",
+    "venue": "APEX EVERETT",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Ana Popovic at Everett Apex Check Ticketmaster for seats</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/ana-popovic-at-apex-everett/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "d771a393912935f95536",
+    "title": "Billy Shew at the Four Corners Bar &#038; Grill, Maple Valley",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Maple Valley",
+    "venue": "Four Corners Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew at the Four Corners Bar & Grill January 8th, 8pm Billy Shew</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/billy-shew-at-the-four-corners-bar-grill-maple-valley/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "11359d4768c81b57a3bf",
+    "title": "Stacy Jones Band &#8216;Send off show&#8217; at Millers, Carnation",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Carnation",
+    "venue": "Millers",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Stacy Jones Band Send off show at Millers January 8th 8pm The Band will be representing The Washington Blues Society at the 2027 International Blues Challenge in Memphis TN -JAN 18-23.          […]</p>\\n",
+    "admission": {
+      "kind": "paid",
+      "amount": 20.0,
+      "mixed": false
+    },
+    "url": "https://southsoundblues.org/event/stacy-jones-band-send-off-show-at-millers-carnation/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -9165,6 +10465,22 @@
   },
   {
     "major": false,
+    "id": "58ea0510733af740208a",
+    "title": "Billy Shew at North End on Pearl, Tacoma",
+    "start": "2027-01-09T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "North End On Pearl",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew at North End on Pearl, January 9th, 2027, 8pm Billy Shew</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/billy-shew-at-north-end-on-pearl-tacoma/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "4fbdb430042729c602d9",
     "title": "Billy Shew at North End on Pearl",
     "start": "2027-01-09T20:00:00-08:00",
@@ -9226,6 +10542,22 @@
     },
     "url": "https://southsoundevents.com/mini-maestros-the-great-string-thing-a-machine-2",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "ebf6cfe319c15f8d3995",
+    "title": "Sunday Blues at the Spar, Tacoma",
+    "start": "2027-01-10T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Sunday Blues at the Spar</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-16/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -9469,6 +10801,22 @@
   },
   {
     "major": false,
+    "id": "4ee6c7a6a8be7a4e2029",
+    "title": "Billy Shew Jam every Tuesday night at the Burien Eagles",
+    "start": "2027-01-12T19:00:00-08:00",
+    "city": "Burien",
+    "venue": "Burien Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew Jam every Tuesday night at the Burien Eagles 7-10 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/billy-shew-jam-every-tuesday-night-at-the-burien-eagles-24/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "4f3b2da6c81d41008d2c",
     "title": "Kraken&#8217;s Monthly Women&#8217;s Tourney",
     "start": "2027-01-12T19:00:00-08:00",
@@ -9482,6 +10830,22 @@
     },
     "url": "https://skill-shot.com/event/krakens-monthly-womens-tourney-2/2027-01-12/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "910159b8be57c5e9831c",
+    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
+    "start": "2027-01-12T20:00:00-08:00",
+    "city": "Burien",
+    "venue": "Elmer&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien 8-11:30 pm</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-14/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -9597,6 +10961,22 @@
   },
   {
     "major": false,
+    "id": "a00f7a154ff0c60ff7aa",
+    "title": "Funky Jazz at the Spar, Tacoma",
+    "start": "2027-01-13T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar, Tacoma</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-15/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
     "id": "3875f7e69c10f0b6d665",
     "title": "Story Time for Mixed Ages",
     "start": "2027-01-14T11:15:00-08:00",
@@ -9642,6 +11022,22 @@
     },
     "url": "https://puyalluplibrary.libcal.com/event/17367932",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "bdbebe2fe0eba5032abc",
+    "title": "Acoustic Open Jam Thursdays at North End on Pearl, Tacoma",
+    "start": "2027-01-14T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "North End On Pearl",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Acoustic Open Jam Thursdays at North End on Pearl 7-11 pm Hosts Lynn Sorensen/Manuel Morais/Al Maier 21+ no cover</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/acoustic-open-jam-thursdays-at-north-end-on-pearl-tacoma-2/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": false,
@@ -9898,6 +11294,22 @@
     },
     "url": "https://piercecounty.libnet.info/event/17816599",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "a308542d84b4d31eaa17",
+    "title": "Soulful 88s at Dawsons, Tacoma",
+    "start": "2027-01-16T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson&#8217;s Bar &#038; Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Soulful 88s at Dawsons January 16th, 8pm  </p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/soulful-88s-at-dawsons-tacoma/",
+    "source": "South Sound Blues Association"
   },
   {
     "major": true,
