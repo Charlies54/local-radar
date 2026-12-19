@@ -97,22 +97,6 @@
   },
   {
     "major": false,
-    "id": "eea228575801a5bd6170",
-    "title": "Tacoma Cars and Coffee - LeMay American Car Museum",
-    "start": "2026-12-19T09:00:00-08:00",
-    "city": "tacoma",
-    "venue": "WA",
-    "category": "Car shows & automotive",
-    "score": 50,
-    "description": "February 21 \nMarch 21 \nApril 18 \nMay 16 \nJune 20 \nJuly 18 \nAug 15 \nSept 19 \nOct 17 \nNov 21 \nDec 19",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://wwfirebirds.com/event/tacoma-cars-and-coffee-lemay-american-car-museum-11/",
-    "source": "Western Washington Firebirds calendar export"
-  },
-  {
-    "major": false,
     "id": "0427fe0b50759d8286c8",
     "title": "Breakfast with Santa at Muckleshoot Restaurant",
     "start": "2026-12-19T09:00:00-08:00",
@@ -2609,22 +2593,6 @@
   },
   {
     "major": false,
-    "id": "a592df0c6be142b4521c",
-    "title": "Alki Flip",
-    "start": "2026-12-19T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Gary&#8217;s Place",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>$100 Pot Splash! $5 Entry Fee 3rd Saturday of Every Month Sign-ups at 7:00 PM Tournament Starts at 7:30 PM</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/alki-flip/2026-12-19/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "5c9c246b4cb40c84edfe",
     "title": "ACAE Weekly 3-Strike",
     "start": "2026-12-19T19:00:00-08:00",
@@ -2637,6 +2605,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/acae-weekly-3-strike-2/2026-12-19/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "a592df0c6be142b4521c",
+    "title": "Alki Flip",
+    "start": "2026-12-19T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Gary&#8217;s Place",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>$100 Pot Splash! $5 Entry Fee 3rd Saturday of Every Month Sign-ups at 7:00 PM Tournament Starts at 7:30 PM</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/alki-flip/2026-12-19/",
     "source": "Skill Shot"
   },
   {
@@ -4810,7 +4794,7 @@
     "venue": "Black Raven Brewery",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) […]</p>\\n",
+    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) 13+ (almost all-ages)</p>\\n",
     "admission": {
       "kind": "unknown"
     },
