@@ -3313,22 +3313,6 @@
   },
   {
     "major": false,
-    "id": "0a4d8f2a5131ebeec812",
-    "title": "Triple Knock Weekly",
-    "start": "2026-12-23T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "The Triple Knock",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food […]</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/triple-knock-weekly-6/2026-12-23/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "4e54e9d30a3b5468db98",
     "title": "Shorty’s Clown Town Throw Down Championship Series",
     "start": "2026-12-23T19:00:00-08:00",
@@ -3341,6 +3325,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/shortys-clown-town-throw-down-championship-series/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "0a4d8f2a5131ebeec812",
+    "title": "Triple Knock Weekly",
+    "start": "2026-12-23T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Triple Knock",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food […]</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/triple-knock-weekly-6/2026-12-23/",
     "source": "Skill Shot"
   },
   {
@@ -3473,22 +3473,6 @@
   },
   {
     "major": false,
-    "id": "332bd35293492e0f8bdd",
-    "title": "Hounds Tooth Weekly",
-    "start": "2026-12-23T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Hounds Tooth Public House",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-23/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "ada1e7ab400357e7c8f4",
     "title": "Add-a-Ball Weekly Flip Off",
     "start": "2026-12-23T20:00:00-08:00",
@@ -3501,6 +3485,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/add-a-ball-weekly-flip-off-5/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "332bd35293492e0f8bdd",
+    "title": "Hounds Tooth Weekly",
+    "start": "2026-12-23T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hounds Tooth Public House",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-23/",
     "source": "Skill Shot"
   },
   {
@@ -5283,22 +5283,6 @@
   },
   {
     "major": false,
-    "id": "5aad20a43a94a2e1b2a9",
-    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Shorty&#8217;s",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "d0744aa1af40bd173af9",
     "title": "ACAE Sunday Tournament",
     "start": "2026-12-27T18:00:00-08:00",
@@ -5311,6 +5295,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/acae-sunday-tournament/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "5aad20a43a94a2e1b2a9",
+    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
+    "start": "2026-12-27T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-27/",
     "source": "Skill Shot"
   },
   {
