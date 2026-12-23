@@ -1345,22 +1345,6 @@
   },
   {
     "major": false,
-    "id": "332bd35293492e0f8bdd",
-    "title": "Hounds Tooth Weekly",
-    "start": "2026-12-23T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Hounds Tooth Public House",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-23/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "ada1e7ab400357e7c8f4",
     "title": "Add-a-Ball Weekly Flip Off",
     "start": "2026-12-23T20:00:00-08:00",
@@ -1373,6 +1357,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/add-a-ball-weekly-flip-off-5/2026-12-23/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "332bd35293492e0f8bdd",
+    "title": "Hounds Tooth Weekly",
+    "start": "2026-12-23T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hounds Tooth Public House",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>8pm sign up 8:45 start $5 entry Additional $5 progressive pot splash per player after 10 players Cash payouts to top 3 players JELL-O shot included!!</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/hounds-tooth-weekly-6/2026-12-23/",
     "source": "Skill Shot"
   },
   {
@@ -1692,7 +1692,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#talk-time-english-conversation-class",
+    "url": "https://baselocal.com/wa/bothell/events/#talk-time-english-conversation-class",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1964,7 +1964,23 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#community-board-game-night",
+    "url": "https://baselocal.com/wa/bothell/events/#community-board-game-night",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "84d8941a25cd2a4b9848",
+    "title": "Thursday Night Trivia",
+    "start": "2026-12-24T18:00:00-08:00",
+    "city": "Mountlake Terrace",
+    "venue": "19th Hole",
+    "category": "Community events",
+    "score": 10,
+    "description": "Gather your friends and put your knowledge to the test with Thursday night trivia at the 19th Hole Bar & G.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#thursday-night-trivia",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2012,7 +2028,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#open-volleyball-game",
+    "url": "https://baselocal.com/wa/bothell/events/#open-volleyball-game",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2092,7 +2108,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#yin-yoga-with-soundbath",
+    "url": "https://baselocal.com/wa/bothell/events/#yin-yoga-with-soundbath",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3009,8 +3025,8 @@
   },
   {
     "major": false,
-    "id": "e2c6881f9abde7c247df",
-    "title": "Dinner with Entrepreneurs | Edmonds: Small Business, Small Town Edition",
+    "id": "08010e562574e8d0d490",
+    "title": "Dinner with Entrepreneurs: Small Business, Small Town Edition",
     "start": "2026-12-26T18:00:00-08:00",
     "city": "Edmonds",
     "venue": "Restaurant of the Week, Main Street",
@@ -3020,7 +3036,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#dinner-with-entrepreneurs-edmonds-small-business-small-town-edition",
+    "url": "https://baselocal.com/wa/bothell/events/#dinner-with-entrepreneurs-small-business-small-town-edition",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3037,6 +3053,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/bothell/events/#family-friends-and-community-holiday-gala",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e2c6881f9abde7c247df",
+    "title": "Dinner with Entrepreneurs | Edmonds: Small Business, Small Town Edition",
+    "start": "2026-12-26T18:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Restaurant of the Week, Main Street",
+    "category": "Community events",
+    "score": 10,
+    "description": "A small-group dinner brings entrepreneurs and small business owners together to share experiences, network, and make new connections over a meal at a locally owned restaurant. The gatherings are designed for six people or fewer and focus on making friends through relaxed, straightforward conversati…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#dinner-with-entrepreneurs-edmonds-small-business-small-town-edition",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3317,22 +3349,6 @@
   },
   {
     "major": false,
-    "id": "cc88e9c0e682136a5f68",
-    "title": "Sam Miller",
-    "start": "2026-12-26T20:30:00-08:00",
-    "city": "Edmonds",
-    "venue": "Edmonds Theater",
-    "category": "Comedy",
-    "score": 45,
-    "description": "Cozy Comedy presents Sam Miller, an Olympia comedian who headlines across the country and has released multiple comedy albums, including the 2025 hit Round Trip, which reached number one on iTunes Comedy. His material includes jokes about sober parenting and his experiences in jail in Yakima. Mille…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#sam-miller",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "84547336ec8343783677",
     "title": "Lucy Darling Of The Holidays",
     "start": "2026-12-26T20:30:00-08:00",
@@ -3345,6 +3361,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-of-the-holidays",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "cc88e9c0e682136a5f68",
+    "title": "Sam Miller",
+    "start": "2026-12-26T20:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Edmonds Theater",
+    "category": "Comedy",
+    "score": 45,
+    "description": "Cozy Comedy presents Sam Miller, an Olympia comedian who headlines across the country and has released multiple comedy albums, including the 2025 hit Round Trip, which reached number one on iTunes Comedy. His material includes jokes about sober parenting and his experiences in jail in Yakima. Mille…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#sam-miller",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3488,7 +3520,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#high-voltage-rocks-the-lime-the-day-after-christmas",
+    "url": "https://baselocal.com/wa/eastside/events/#high-voltage-rocks-the-lime-the-day-after-christmas",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3505,6 +3537,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#seattle-theatresports-2026",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "2001bdcd95cfa92d8e3e",
+    "title": "High Voltage",
+    "start": "2026-12-26T21:30:00-08:00",
+    "city": "Kirkland",
+    "venue": "The Lime",
+    "category": "Community events",
+    "score": 10,
+    "description": "High Voltage brings its energetic mix of classic ’70s hits, ’80s and ’90s favorites, 2000s dance rock, AC/DC, and other surprises to The Lime. The band, now in its second decade of rocking the Northwest, features Rico on drums and Duffy on guitar.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#high-voltage",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3632,7 +3680,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#declutter-your-mind-with-meditation-introspect-reflect-and-rejuvenate",
+    "url": "https://baselocal.com/wa/bothell/events/#declutter-your-mind-with-meditation-introspect-reflect-and-rejuvenate",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3681,6 +3729,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/renton/events/#conscious-connected-breathwork",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "a97f3d6abc38500b5c4d",
+    "title": "Help with Foundation Paper Piecing",
+    "start": "2026-12-27T10:30:00-08:00",
+    "city": "Snohomish",
+    "venue": "Quilting Mayhem",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy a supportive sewing session for quilters working on Foundation Paper Piecing projects. Bring a confident-beginner or more advanced project for guidance and troubleshooting from Kim, or simply settle in to sew alongside fellow FPP enthusiasts.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#help-with-foundation-paper-piecing",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3765,6 +3829,22 @@
   },
   {
     "major": false,
+    "id": "5f0562f971a2e7ff0fe0",
+    "title": "Sunday Art Cafe",
+    "start": "2026-12-27T12:00:00-08:00",
+    "city": "Woodinville",
+    "venue": "Picket Fence Art Studio",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Enjoy a relaxed, hands-on holiday art experience with seasonal projects that change each week. Create holiday paintings and crafts, personalized ornaments, bookmarks, painted candles or wine glasses, and pottery projects. No experience is needed, and supplies and creative space are provided.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#sunday-art-cafe",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "e5176c6cc72ecdde20e1",
     "title": "Triple Knock Last Sunday Tournament",
     "start": "2026-12-27T12:00:00-08:00",
@@ -3824,7 +3904,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#fitness-boxing-and-wellness-class",
+    "url": "https://baselocal.com/wa/bothell/events/#fitness-boxing-and-wellness-class",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3872,7 +3952,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#all-day-happy-hour-at-northwest-spirits-woodinville",
+    "url": "https://baselocal.com/wa/bothell/events/#all-day-happy-hour-at-northwest-spirits-woodinville",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3989,6 +4069,22 @@
   },
   {
     "major": false,
+    "id": "dd3e03b5b38adf66febe",
+    "title": "Lucy Darling",
+    "start": "2026-12-27T16:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Neptune Theatre",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with razor-sharp wit, advice, and holiday wonders. Lucy brings her signature charm and mischief to the stage, swapping her classic cocktail for eggnog as she celebrates…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-3",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "365df57e0e3486180448",
     "title": "Laugh Until You Die",
     "start": "2026-12-27T16:00:00-08:00",
@@ -4000,7 +4096,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#laugh-until-you-die",
+    "url": "https://baselocal.com/wa/bothell/events/#laugh-until-you-die",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4016,23 +4112,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#holiday-murder-mystery-comedy-experience",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "dd3e03b5b38adf66febe",
-    "title": "Lucy Darling",
-    "start": "2026-12-27T16:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Neptune Theatre",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with razor-sharp wit, advice, and holiday wonders. Lucy brings her signature charm and mischief to the stage, swapping her classic cocktail for eggnog as she celebrates…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-3",
+    "url": "https://baselocal.com/wa/bothell/events/#holiday-murder-mystery-comedy-experience",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4064,7 +4144,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#harmonic-glowing-sound-bath",
+    "url": "https://baselocal.com/wa/bothell/events/#harmonic-glowing-sound-bath",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4096,7 +4176,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/renton/events/#artists-at-the-center-golden-sun-athletic-association",
+    "url": "https://baselocal.com/wa/bothell/events/#artists-at-the-center-golden-sun-athletic-association",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4224,23 +4304,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#table-4-tonight-dinner-with-new-friends-2",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "e2a2e86117410bd9a13b",
-    "title": "Merchant Mariner",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Sunset Tavern",
-    "category": "Community events",
-    "score": 10,
-    "description": "Seattle rockers Merchant Mariner are featured at Sunset Tavern.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#merchant-mariner",
+    "url": "https://baselocal.com/wa/bothell/events/#table-4-tonight-dinner-with-new-friends-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4257,6 +4321,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#post-traumatic-stressmas-a-comedy-relief-show-december-27-7-00-pm",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e2a2e86117410bd9a13b",
+    "title": "Merchant Mariner",
+    "start": "2026-12-27T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Sunset Tavern",
+    "category": "Community events",
+    "score": 10,
+    "description": "Seattle rockers Merchant Mariner are featured at Sunset Tavern.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#merchant-mariner",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4341,22 +4421,6 @@
   },
   {
     "major": false,
-    "id": "00e2802c138fd72ba306",
-    "title": "PigPen & The Royal We",
-    "start": "2026-12-27T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "The Royal Room",
-    "category": "Community events",
-    "score": 10,
-    "description": "These performances celebrate the legacy of Wayne Horvitz’s first Seattle-based band, PigPen. Featuring Mike Stone, Briggan Krauss, and Keith Lowe, the band will perform tracks from the re-release of Live Forever: Pig-pen Live in Berlin 1994. The music is known for fresh sounds and performances that…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#pigpen-and-the-royal-we",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "cdef6fcdc582bdbd2052",
     "title": "Concert of Duke Ellington’s Sacred Music",
     "start": "2026-12-27T19:30:00-08:00",
@@ -4368,7 +4432,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#concert-of-duke-ellingtons-sacred-music",
+    "url": "https://baselocal.com/wa/bothell/events/#concert-of-duke-ellingtons-sacred-music",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4385,6 +4449,38 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#knowmads-with-karma-knows",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "af861fd0e61cf1825863",
+    "title": "The 38th Annual Concert of Duke Ellington's Sacred Music",
+    "start": "2026-12-27T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Town Hall - The Great Hall",
+    "category": "Live music",
+    "score": 45,
+    "description": "Duke Ellington’s Sacred Music blends reverent themes with a swinging jazz sound. Written late in Ellington’s career for big band, vocal and instrumental soloists, and tap dancers, the music is presented in an annual concert by Earshot Jazz, a tradition spanning more than 35 years. Michael Brockman…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#the-38th-annual-concert-of-duke-ellingtons-sacred-music",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "00e2802c138fd72ba306",
+    "title": "PigPen & The Royal We",
+    "start": "2026-12-27T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "The Royal Room",
+    "category": "Community events",
+    "score": 10,
+    "description": "These performances celebrate the legacy of Wayne Horvitz’s first Seattle-based band, PigPen. Featuring Mike Stone, Briggan Krauss, and Keith Lowe, the band will perform tracks from the re-release of Live Forever: Pig-pen Live in Berlin 1994. The music is known for fresh sounds and performances that…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#pigpen-and-the-royal-we",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4416,7 +4512,23 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#ladies-night",
+    "url": "https://baselocal.com/wa/bothell/events/#ladies-night",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "778778c92d4966b3effb",
+    "title": "Flammable",
+    "start": "2026-12-27T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Chop Suey",
+    "category": "Community events",
+    "score": 10,
+    "description": "Flammable features heavenly house music. Tickets are available at the door.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#flammable",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4480,7 +4592,39 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#issaquah-reindeer-festival",
+    "url": "https://baselocal.com/wa/bothell/events/#issaquah-reindeer-festival",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0c88532a4a6bb3507cc8",
+    "title": "Wine, Bread, Cheese and Chocolate (Seattle) Tickets",
+    "start": "2026-12-28T00:00:00-08:00",
+    "city": "Seattle",
+    "venue": "SELEUŠS Chocolates",
+    "category": "Community events",
+    "score": 10,
+    "description": "A Seattle experience featuring wine, bread, cheese, and chocolate.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#wine-bread-cheese-and-chocolate-seattle-tickets",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "28c7936f9e6ca23c1ff0",
+    "title": "Monday AM Yoga",
+    "start": "2026-12-28T08:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Youngstown Cultural Arts Center",
+    "category": "Comedy",
+    "score": 45,
+    "description": "Enjoy a morning yoga practice with mindful movement, stretching, and breathwork. The all-levels session is designed to help build strength, improve mobility, release tension, and leave you feeling refreshed and grounded. All experience levels are welcome. Please bring your own yoga mat.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#monday-am-yoga",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4533,6 +4677,38 @@
   },
   {
     "major": false,
+    "id": "0a26a98f280d623b009e",
+    "title": "Westlake Park Holiday Carousel",
+    "start": "2026-12-28T10:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Westlake Park",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "A beloved family tradition returns after a six-year hiatus with holiday carousel rides. Each ride has a suggested donation of $4 to support downtown parks, and anyone unable to donate can let the attendant know and ride. Parents accompanying children under 12 may also ride for free.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#westlake-park-holiday-carousel",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "99df34e9c281945d247c",
+    "title": "Arts & Crafts Sale",
+    "start": "2026-12-28T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Elisabeth C Miller Library",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Miller Library’s annual Arts & Crafts Sale features work from local artists, with a wider selection of artists and creations this year. Browse prints, small works, paintings, ornaments, decor, spore prints, cards, books, botanical sachets, fragrances, towels, tote bags, and stickers, and find g…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#arts-and-crafts-sale",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "f9171353c03c977f5881",
     "title": "Skate the Armory",
     "start": "2026-12-28T13:00:00-08:00",
@@ -4581,6 +4757,22 @@
   },
   {
     "major": false,
+    "id": "ee4e549687d252f4d632",
+    "title": "Arts & Crafts: Spinning Group",
+    "start": "2026-12-28T13:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Bring a drop spindle, spinning wheel, or e-spinner for a relaxed gathering with fellow spinning enthusiasts. Share fiber tips and expertise, talk about all things fiber, and enjoy time together. Registration is not required, and the program is free and open to the public.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#arts-and-crafts-spinning-group",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "199af6fb12d6da1918b0",
     "title": "OVVO Optics Designer Showcase",
     "start": "2026-12-28T14:00:00-08:00",
@@ -4625,6 +4817,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#bellevue-downtown-ice-rink-presented-by-symetra",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "2e3e76a508bf78782d25",
+    "title": "Coffee & Conversations",
+    "start": "2026-12-28T16:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle, WA",
+    "category": "Community events",
+    "score": 45,
+    "description": "A welcoming space to relax and connect with neighbors over coffee or tea and light snacks. Enjoy conversation about books, hobbies, the weather, or whatever is on your mind, browse books and magazines, or charge your devices. The program was designed for community members experiencing housing insec…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#coffee-and-conversations",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4693,6 +4901,54 @@
   },
   {
     "major": false,
+    "id": "a9637ad3d7a5d6746480",
+    "title": "RECKLESS SPIRITS Work-in-Progress Screening",
+    "start": "2026-12-28T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "West of Lenin",
+    "category": "Community events",
+    "score": 10,
+    "description": "A rough cut of the RECKLESS SPIRITS feature film will be screened to gather constructive, detailed feedback before the final edit is completed. Donors, supporters, people unfamiliar with the project, and other attendees are encouraged to share their perspectives through an anonymous feedback form.…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#reckless-spirits-work-in-progress-screening",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "c57bfbca250983e6e337",
+    "title": "Comedy! Routine Killers: Sam Miller Returns!",
+    "start": "2026-12-28T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Otter on the Rocks",
+    "category": "Comedy",
+    "score": 45,
+    "description": "Cozy Comedy’s monthly show features Pacific Northwest comedian Sam Miller, known for material about sober parenting and jail in Yakima. A finalist in the Seattle International Comedy Competition and winner of the Comedy on Trial Competition, Miller has released multiple comedy albums and performed…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#comedy-routine-killers-sam-miller-returns",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "929c00d8ae26ef8f07fa",
+    "title": "Lucy Darling Of The Holidays",
+    "start": "2026-12-28T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Neptune Theatre",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with sharp wit, playful mischief, advice, and holiday wonders. She brings her signature charm to the stage, swaps her classic cocktail for eggnog, and welcomes even tho…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#lucy-darling-of-the-holidays-2",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "673f274692b0011a18df",
     "title": "Apres-Ski Promotion",
     "start": "2026-12-28T21:00:00-08:00",
@@ -4705,6 +4961,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#apres-ski-promotion",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e5e33aa378fdba111e89",
+    "title": "LA LUZ",
+    "start": "2026-12-28T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Sea Monster Lounge",
+    "category": "Community events",
+    "score": 45,
+    "description": "A community social gathering featuring a groove session with Latin, funk, and Afrobeat music.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#la-luz",
     "source": "BaseLocal Eastside"
   },
   {
