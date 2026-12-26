@@ -1376,7 +1376,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#free-holiday-waste-collection",
+    "url": "https://baselocal.com/wa/shoreline/events/#free-holiday-waste-collection",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1632,7 +1632,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#tea-light-holders",
+    "url": "https://baselocal.com/wa/shoreline/events/#tea-light-holders",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1852,7 +1852,7 @@
     "venue": "The Kraken Bar &#038; Lounge",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>Two pinball tournaments on the same day at the Kraken! The first one begin sign ups at 5 with a 5:30 start time. The second tourney begin sign ups at 8 with a 8:30 start time. -ish! Format depends on the number of players. $5</p>\\n",
+    "description": "<p>Two pinball tournaments on the same day at the Kraken! The first one begin sign ups at 5 with a 5:30 start time. The second tourney begin sign ups at […]</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -1941,22 +1941,6 @@
   },
   {
     "major": false,
-    "id": "5aad20a43a94a2e1b2a9",
-    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Shorty&#8217;s",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "d0744aa1af40bd173af9",
     "title": "ACAE Sunday Tournament",
     "start": "2026-12-27T18:00:00-08:00",
@@ -1969,6 +1953,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/acae-sunday-tournament/2026-12-27/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "5aad20a43a94a2e1b2a9",
+    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
+    "start": "2026-12-27T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-27/",
     "source": "Skill Shot"
   },
   {
@@ -4229,6 +4229,22 @@
   },
   {
     "major": false,
+    "id": "535b0868549bcea3555c",
+    "title": "Joey Walbaum aka SOULBAUM at Seamonster with Farko, Conrad, and friends!",
+    "start": "2026-12-30T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Sea Monster Lounge",
+    "category": "Community events",
+    "score": 10,
+    "description": "Seattle singer, pianist, composer, bandleader, and producer Joey Walbaum, performing as Soulbaum, brings original music and fresh interpretations of covers to the venue where he first played as Tetrabox. Joined by Farko Dosumov on bass, Conrad Real on drums, Darian Asplund on saxophone, Brandon Eve…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#joey-walbaum-aka-soulbaum-at-seamonster-with-farko-conrad-and-friends",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "d8ea882b5282dd7fd200",
     "title": "Revenge of the Clowns",
     "start": "2026-12-30T22:30:00-08:00",
@@ -4289,6 +4305,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#new-years-eve-countdown-at-kidsquest",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5441045ee419e7daa05e",
+    "title": "Fossil Finders | It's About Time - Noon Year's Eve Party!",
+    "start": "2026-12-31T10:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Burke Museum",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore fossilized fun through five drop-in stations designed for learners of all ages. Handle fossils and casts at the touch table, make discoveries in the dig pit, create a craft to take home, and add a new stamp to your Fossil Finders Passport.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#fossil-finders-its-about-time-noon-years-eve-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4354,6 +4386,22 @@
     },
     "url": "https://sno-isle.bibliocommons.com/v2/events/6acd116929c3d600332f67d1",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "2f3e2e6ff330312cd553",
+    "title": "Green Lake Pickleball, Beginner Welcome Courts (Thursdays)",
+    "start": "2026-12-31T11:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shoreline, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Free beginner welcome courts offer beginner and intermediate players a friendly, low-pressure place to learn and play pickleball. Ambassadors can teach the basic rules, scoring, and court etiquette. No experience is needed, and everyone is welcome to drop in alone or with friends. Sessions may be c…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#green-lake-pickleball-beginner-welcome-courts-thursdays",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -4453,6 +4501,70 @@
   },
   {
     "major": false,
+    "id": "e6debae2ba761dd1148d",
+    "title": "Welcome the 2027 New Year with InterPlay!",
+    "start": "2026-12-31T15:00:00-08:00",
+    "city": "Seattle",
+    "venue": "St Paul's United Church of Christ, Seattle - Ballard",
+    "category": "Community events",
+    "score": 10,
+    "description": "Welcome the new year through a joyful InterPlay gathering focused on releasing what you would like to leave behind, appreciating the present, and exploring hopes and possibilities for the year ahead. Guided by Certified InterPlay Leader Kawika Costa, the experience uses a simple, science-based appr…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#welcome-the-2027-new-year-with-interplay",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d81cd24d0660d1b8520a",
+    "title": "New Year's Eve",
+    "start": "2026-12-31T16:00:00-08:00",
+    "city": "Lynnwood",
+    "venue": "Dave & Buster’s",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the New Year with arcade games, food, festive drinks, and entertainment at Dave & Buster’s. Choose a family-friendly celebration with arcade play, a selection of food, unlimited fountain drinks, and a ginger ale toast, or a late-night celebration featuring a live DJ, food stations, festiv…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#new-years-eve",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9277da54735b171cdca5",
+    "title": "Mizzou Tigers (7-5) vs Baylor Bears (6-6) Texas Bowl Watch Party",
+    "start": "2026-12-31T16:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Shawn O'Donnell's American Grill and Irish Pub (Fremont, Seattle)",
+    "category": "Community events",
+    "score": 10,
+    "description": "Watch Mizzou face Baylor in the Kinder’s Texas Bowl at Shawn O’Donnell’s in Fremont. The Tigers and Bears meet for the first time since Mizzou left the Big 12, and this will be their first matchup at a neutral site. Mizzou leads the all-time series 10-4 and is making its 39th bowl appearance, with…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#mizzou-tigers-7-5-vs-baylor-bears-6-6-texas-bowl-watch-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0c1a5fa242209ae676fe",
+    "title": "TGA Pickleball",
+    "start": "2026-12-31T16:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Sports",
+    "score": 45,
+    "description": "This pickleball program introduces students ages 6–12 to the sport through age-appropriate instruction in serving, strokes, volleys, footwork, and strategy. Classes pair skill-building drills with gameplay in a supportive setting, helping students develop confidence, teamwork, and sportsmanship whi…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#tga-pickleball",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "4f615e1cb4f9ce2d774c",
     "title": "Free Thursday Neighborhood Nights",
     "start": "2026-12-31T17:00:00-08:00",
@@ -4529,6 +4641,38 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#candyland-family-nye-27-5pm-8pm",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9a73f16d43c403b0f80a",
+    "title": "Ring in the New Year",
+    "start": "2026-12-31T17:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Salish Sea Brewing Co. Boathouse Taproom",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the New Year early with Who's Your Daddy at an East Coast-style celebration at Salish Sea Brewing Co. Boathouse. Enjoy live music and a New Year’s toast before heading home in time for 2027.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#ring-in-the-new-year",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "88adcf1560f6b293da1c",
+    "title": "New Year's Eve Celebration",
+    "start": "2026-12-31T17:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Molainín",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate with a five-course prix fixe dinner paired with wine and cocktails. Guests are invited to dress in their best.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#new-years-eve-celebration",
     "source": "BaseLocal Eastside"
   },
   {
