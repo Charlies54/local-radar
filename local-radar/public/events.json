@@ -1404,7 +1404,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#monday-morning-coulon-walk",
+    "url": "https://baselocal.com/wa/shoreline/events/#monday-morning-coulon-walk",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1532,7 +1532,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#ovvo-optics-designer-showcase",
+    "url": "https://baselocal.com/wa/bothell/events/#ovvo-optics-designer-showcase",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1633,6 +1633,22 @@
   },
   {
     "major": false,
+    "id": "aa50682b85fd011f53cc",
+    "title": "Karate Zoo",
+    "start": "2026-12-28T17:45:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "Children ages 3 to under 6 years and 11 months can explore karate fundamentals in an energetic, encouraging program. With help from friendly Karate Zoo characters, they practice age-appropriate skills through games, obstacle courses, and interactive challenges. Classes include a warm-up, a featured…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#karate-zoo",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "f7abcd230fccab366a41",
     "title": "Evening Mahjong Free Play",
     "start": "2026-12-28T18:00:00-08:00",
@@ -1649,6 +1665,22 @@
   },
   {
     "major": false,
+    "id": "e85c981777a19483dbda",
+    "title": "S Factor Foundations Series",
+    "start": "2026-12-28T18:45:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "This all-levels movement series combines exercise, routine, and sensuality to support feeling strong, confident, and embodied. Through breath, curves, and grounded presence, women explore ways to reconnect with their bodies, emotions, sensuality, and inner voice. No dance experience is needed, and…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#s-factor-foundations-series",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "33a0e88f3d1082087360",
     "title": "Monday Game Night",
     "start": "2026-12-28T19:00:00-08:00",
@@ -1660,7 +1692,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#monday-game-night",
+    "url": "https://baselocal.com/wa/bothell/events/#monday-game-night",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1772,7 +1804,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#lucy-darling",
+    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1820,7 +1852,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-of-the-holidays-2",
+    "url": "https://baselocal.com/wa/bothell/events/#lucy-darling-of-the-holidays-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1858,7 +1890,7 @@
   {
     "major": false,
     "id": "e5e33aa378fdba111e89",
-    "title": "LA LUZ",
+    "title": "La Luz",
     "start": "2026-12-28T22:00:00-08:00",
     "city": "Seattle",
     "venue": "Sea Monster Lounge",
@@ -2076,7 +2108,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#nike-dragon-designer-showcase",
+    "url": "https://baselocal.com/wa/bothell/events/#nike-dragon-designer-showcase",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2556,7 +2588,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-of-the-holidays-3",
+    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling-of-the-holidays",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2620,7 +2652,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#eastside-coffee-outside",
+    "url": "https://baselocal.com/wa/bothell/events/#eastside-coffee-outside",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2705,6 +2737,22 @@
   },
   {
     "major": false,
+    "id": "d0e5816dc7723f4990cf",
+    "title": "Educator Appreciation Day",
+    "start": "2026-12-30T10:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Burke Museum",
+    "category": "Community events",
+    "score": 10,
+    "description": "Educators can enjoy free admission to the Burke Museum for themselves and one guest.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#educator-appreciation-day",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "51d332b66509c0e0cccf",
     "title": "Play to Learn | Lakewood Library",
     "start": "2026-12-30T10:30:00-08:00",
@@ -2748,7 +2796,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#bilingual-toddler-story-time-hora-de-cuentos-biling-e-para-ni-os-peque-os",
+    "url": "https://baselocal.com/wa/shoreline/events/#bilingual-toddler-story-time-hora-de-cuentos-biling-e-para-ni-os-peque-os",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2844,7 +2892,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#rgreen-designer-showcase",
+    "url": "https://baselocal.com/wa/bothell/events/#rgreen-designer-showcase",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2910,6 +2958,22 @@
     },
     "url": "https://southsoundevents.com/bookbinding-and-creative-writing-calligraphy-2",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "a853e15cac30c005ac57",
+    "title": "Amazing Spikers Volleyball",
+    "start": "2026-12-30T16:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "This volleyball enrichment program welcomes students ages 6–12 at every skill level. Current and former collegiate players provide instruction in passing, setting, serving, hitting, and court movement. Structured drills and small-group games help participants build skills while practicing teamwork,…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#amazing-spikers-volleyball",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -3006,6 +3070,22 @@
     },
     "url": "https://tockify.com/volcano/detail/6815/1798680600000",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "a6a6e0ebc07177b336ed",
+    "title": "Little Vet Medical School",
+    "start": "2026-12-30T17:45:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "This hands-on STEM program introduces children ages 6 to 12 to canine veterinary medicine through interactive lessons, role-playing, and engaging activities. Students explore dog anatomy, nutrition, behavior, common illnesses, and the care veterinarians provide, while building curiosity, compassion…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#little-vet-medical-school",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -3372,7 +3452,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#charm-of-the-chevalier",
+    "url": "https://baselocal.com/wa/shoreline/events/#charm-of-the-chevalier",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3697,6 +3777,22 @@
   },
   {
     "major": false,
+    "id": "f329066c4f98ad958467",
+    "title": "WAnder Tiny Movers & Grown-Ups",
+    "start": "2026-12-31T09:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "A bonding class for toddlers aged 1½ to under 2 years and 11 months and their grown-ups. Children begin with playful yoga shapes, music, and guided movement, then have time for open play. As toddlers explore, grown-ups can take part in grounding yoga, stretching, and mindful breathwork. The class s…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#wander-tiny-movers-and-grown-ups",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "678881c86f6281a00ace",
     "title": "New Year's Eve Celebration",
     "start": "2026-12-31T10:00:00-08:00",
@@ -3777,6 +3873,22 @@
   },
   {
     "major": false,
+    "id": "867e34b45d7e3d83b082",
+    "title": "WAnder Littles",
+    "start": "2026-12-31T10:45:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "A playful movement class for children ages 2 to 5 years and their grown-ups. Explore simple yoga shapes, creative movement, and themed activities that encourage coordination, confidence, and body awareness while sharing meaningful connection.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#wander-littles",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "fed415246692046126a7",
     "title": "Marine Life Center- Holiday Hours (Early Closure)",
     "start": "2026-12-31T11:00:00-08:00",
@@ -3841,8 +3953,8 @@
   },
   {
     "major": false,
-    "id": "2f3e2e6ff330312cd553",
-    "title": "Green Lake Pickleball, Beginner Welcome Courts (Thursdays)",
+    "id": "7c2b3af867cac51e0960",
+    "title": "Green Lake Pickleball, Beginner Welcome Courts",
     "start": "2026-12-31T11:00:00-08:00",
     "city": "Seattle",
     "venue": "Shoreline, WA",
@@ -3852,7 +3964,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#green-lake-pickleball-beginner-welcome-courts-thursdays",
+    "url": "https://baselocal.com/wa/shoreline/events/#green-lake-pickleball-beginner-welcome-courts",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4097,6 +4209,22 @@
   },
   {
     "major": false,
+    "id": "cee79e8483cf6e20b89a",
+    "title": "Line Dancing",
+    "start": "2026-12-31T16:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "Learn basic line dancing steps and build up to dances set to country, pop, and rock ’n’ roll. No partner is needed, and the dancing offers exercise for both mind and body. For adults ages 18 and up.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#line-dancing",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "9277da54735b171cdca5",
     "title": "Mizzou Tigers (7-5) vs Baylor Bears (6-6) Texas Bowl Watch Party",
     "start": "2026-12-31T16:30:00-08:00",
@@ -4125,6 +4253,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#tga-pickleball",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "12f9c1e13e3f94ee10d3",
+    "title": "Turbo Turkey Improv & Acting for Kids - Ages 4-6",
+    "start": "2026-12-31T16:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Comedy",
+    "score": 45,
+    "description": "Children ages 4 to 6 can explore improv and acting through silly games, imaginative play, theater activities, and short plays based on popular children's stories. The class offers opportunities to make friends, laugh, and have fun over six weeks. Drop-in participation is available for $10, payable…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#turbo-turkey-improv-and-acting-for-kids-ages-4-6",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4164,16 +4308,16 @@
     "id": "2629f84b1b4dc33986c9",
     "title": "Ring in 2027 with dinner and live music",
     "start": "2026-12-31T17:00:00-08:00",
-    "city": "burien",
-    "venue": "Burien Eagles, 920 SW 150th Street, Burien, WA, 98166, Burien",
+    "city": "Burien",
+    "venue": "Burien Eagles",
     "category": "Festivals & seasonal events",
     "score": 45,
-    "description": "Celebrate New Year’s Eve with a five-course dinner, live music from Cover Boyz & Midnight, and a midnight balloon drop. The menu includes appetizers, Pacific Coast clam chowder, Caesar salad, surf and turf, and assorted desserts, followed by a champagne toast and chocolates. The celebration is open…\nhttps://baselocal.com/wa/tacoma/events/#ring-in-2",
+    "description": "Celebrate New Year’s Eve with a five-course dinner, live music from Cover Boyz & Midnight, and a midnight balloon drop. The menu includes appetizers, Pacific Coast clam chowder, Caesar salad, surf and turf, and assorted desserts, followed by a champagne toast and chocolates. The celebration is open…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/tacoma/events/#ring-in-2027-with-dinner-and-live-music",
-    "source": "South Sound Events public calendar"
+    "url": "https://baselocal.com/wa/shoreline/events/#ring-in-2027-with-dinner-and-live-music",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -4289,6 +4433,22 @@
   },
   {
     "major": false,
+    "id": "4aa4349a255e993c5b2c",
+    "title": "Turbo Turkey Improv & Acting for Kids - Ages 7-12",
+    "start": "2026-12-31T17:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Comedy",
+    "score": 45,
+    "description": "Children ages 7 to 12 can explore improv and acting through silly games, theater activities, and short plays based on popular children’s stories. The class encourages imagination, laughter, and making new friends. Drop-in participation is available for $10, paid at the Frances Anderson Center front…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#turbo-turkey-improv-and-acting-for-kids-ages-7-12",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "44e8477e308df4c93f9c",
     "title": "New Years Eve Kick Off Celebration",
     "start": "2026-12-31T18:00:00-08:00",
@@ -4381,6 +4541,54 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/seattle/events/#moulin-rouge-sing-along",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "1fee3afcf21f1bb61879",
+    "title": "A New York New Year's Eve",
+    "start": "2026-12-31T18:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "North City Bistro & Wine Shop",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with The Donna Ray Band, a five-course dinner, and a complimentary glass of house bubbles raised in a toast to the New York New Year. The menu includes warm bread with honey brown butter, roasted tomato bisque with mini grilled cheese, roasted pear and winter greens, Parmes…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#a-new-york-new-years-eve",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "ea7a3488a22681455596",
+    "title": "Yoga Nidra for the New Year: Deep Rest & Renewal",
+    "start": "2026-12-31T18:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Community events",
+    "score": 10,
+    "description": "Pause and restore with a gentle Yoga Nidra practice designed to support deep relaxation, a settled mind, and a sense of renewal. With guided support, you’ll rest lying down without movement or effort. Bring a mat, two or three blankets, and anything else that helps you feel cozy and supported. Part…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#yoga-nidra-for-the-new-year-deep-rest-and-renewal",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "334c6b7885dbd9c5ba05",
+    "title": "Gentle Yoga for Caregivers",
+    "start": "2026-12-31T18:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "FAC",
+    "category": "Comedy",
+    "score": 45,
+    "description": "This restorative yoga practice is designed for people in caregiving roles. Gentle stretches can help ease muscle tension and improve flexibility, while guided meditation offers tools for managing everyday stress and building resilience. Learn movements to use at work or at home, and take time to su…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#gentle-yoga-for-caregivers",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4565,6 +4773,22 @@
   },
   {
     "major": false,
+    "id": "cd6a881b67f642af177c",
+    "title": "Lucy Darling's New Year's Extravaganza",
+    "start": "2026-12-31T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Neptune Theatre",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with sharp wit, advice, mischief, and holiday wonders. She brings her signature charm to the stage, swaps her usual cocktail for eggnog, and welcomes even those on the…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darlings-new-years-extravaganza",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "41c8860f01feef5b20cd",
     "title": "Souled Out Funk",
     "start": "2026-12-31T20:00:00-08:00",
@@ -4576,7 +4800,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#souled-out-funk",
+    "url": "https://baselocal.com/wa/shoreline/events/#souled-out-funk",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4640,7 +4864,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#nite-wave",
+    "url": "https://baselocal.com/wa/shoreline/events/#nite-wave",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4720,7 +4944,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#nye-dance-extravaganza-omculture",
+    "url": "https://baselocal.com/wa/shoreline/events/#nye-dance-extravaganza-omculture",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4753,6 +4977,102 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#the-offline-lounge",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b758c380eefb414c750f",
+    "title": "Salmon Dan's NYE Bash, Special Guest John Marshall",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Salmon Bay Eagles",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the New Year with Salmon Dan’s Jam, hosted by Dan Abernethy, and special guest John Marshall. Recently named Best Jam Band for 2026 by the Washington Blues Society’s Best of the Blues Awards, the group brings slide guitar, vocals, and blues originals to the celebration. John Marshall cont…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#salmon-dans-nye-bash-special-guest-john-marshall",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "ff6c5f4ed25ce9c279fa",
+    "title": "Darrell's NYE Karaoke Countdown 2026",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "Darrell’s Tavern",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the new year with an all-night karaoke party at Darrell’s Tavern. Sing, dance, or cheer along, with a champagne toast, party favors, prizes, and more festive fun.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#darrells-nye-karaoke-countdown-2026",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "30e1a021a18b770e2743",
+    "title": "Harmonious Funk Band",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "Aurora Borealis - Borealis Event Center",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with Harmonious Funk at a masquerade-inspired party featuring hit songs from past to present. Dress up, add some sparkle, and wear a mask if you like as the band brings music for singing, dancing, and a countdown to midnight.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#harmonious-funk-band-2",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "6490c084b2ff8f4af27a",
+    "title": "Lindstrom and the Limit & Sugar Bones",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Conor Byrne Pub",
+    "category": "Community events",
+    "score": 10,
+    "description": "Sugar Bones blends funk, rock, disco, and soul, pairing infectious dance grooves with heartfelt sounds. Their music explores love, passion, and inner struggles through emotional and sometimes humorous stories inspired by life’s lessons, while drawing on Seattle’s musical heritage and raw energy.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#lindstrom-and-the-limit-and-sugar-bones",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "4e8f6e9170b0dd6d3b13",
+    "title": "The Mandragora Society Presents: New Year's Eve at Twist of Fate X Stampede",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Twist of Fate",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate across Stampede Cocktail Club and Twist of Fate with one cover for access to both venues. The evening features free champagne and hors d'oeuvres, DJs at each location, complimentary masquerade masks at the door, and color-coded entry bands for those who want to indicate they are single or…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-mandragora-society-presents-new-years-eve-at-twist-of-fate-x-stampede",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "84d0f57bfd4ae7864acb",
+    "title": "The Black Party | New Year's Eve Karaoke & Dancing at The Octopus Bar",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Octopus Bar",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve in black, whether you choose black tie, a black tee, or a masquerade mask. Karaoke gives guests a chance to sing a final song of the year, with dancing between performances. Three cocktail specials are served in a souvenir Happy NYE top hat cup, yours to keep while supplies…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-black-party-new-years-eve-karaoke-and-dancing-at-the-octopus-bar",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4832,7 +5152,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#souled-out-funk-and-the-funkafize-horns-at-mcmenamins-anderson-school-nye",
+    "url": "https://baselocal.com/wa/shoreline/events/#souled-out-funk-and-the-funkafize-horns-at-mcmenamins-anderson-school-nye",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4885,6 +5205,102 @@
   },
   {
     "major": false,
+    "id": "3fe4f030a4e91dff0ee3",
+    "title": "New Year's Eve Black and White Ball",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Lynnwood",
+    "venue": "Just Chill Pub & Grill",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the New Year with a black-and-white ball featuring a steak and lobster dinner prepared by Sam, karaoke and a DJ, and a champagne toast at midnight. Dress up, dance, enjoy drinks, and spend the evening with your favorite people.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#new-years-eve-black-and-white-ball",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "416c2d08c95019ef9099",
+    "title": "The Glitch Mob NYE with Sam Binga",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Substation",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Glitch Mob, Sam Binga, and Klippee take the stage at Substation for a packed night of music.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-glitch-mob-nye-with-sam-binga",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "80023a64ad29f9a2f2f9",
+    "title": "Acapulco Lips & Marshall Law Band & Old Coast & Packaging & Shaina Shepherd & Smokey Brights & Warren Dunes",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Tractor Tavern",
+    "category": "Community events",
+    "score": 10,
+    "description": "Featuring Acapulco Lips, Marshall Law Band, Old Coast, Packaging, Shaina Shepherd, Smokey Brights, and Warren Dunes, this lineup brings together a range of Seattle-area acts. Acapulco Lips blend psychedelic, garage, soul, and surf rock influences, with fuzzed-out guitar, lively percussion, bass, an…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#acapulco-lips-and-marshall-law-band-and-old-coast-and-packaging-and-shaina-shepherd-and-smokey-brights-and-warren-dunes",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9a9153ad94c00dfe1200",
+    "title": "Constant Lovers & Stetson Heat Seeker",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Sunset Tavern",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s with a rock and roll party featuring Constant Lovers, Anthers, and Stetson Heat Seeker. Admission is for ages 21 and older, with tickets priced at $15 in advance or $20 on the day of the show.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#constant-lovers-and-stetson-heat-seeker",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "07f9e059147170aec613",
+    "title": "The Glitch Mob & Sam Binga & Klippee",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Substation",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "The Glitch Mob, made up of Ed Ma (edIT) and Josh Mayer (Ooah), formed around a shared passion for underground rave culture. Their first three albums, Drink the Sea, Love Death Immortality, and See Without Eyes, took them to headline performances and major festivals around the world. With Ctrl Alt R…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-glitch-mob-and-sam-binga-and-klippee",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "65023294a8a77ab8a8bd",
+    "title": "The Cascade Masquerade",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Mountaineering Club",
+    "category": "Community events",
+    "score": 10,
+    "description": "This 21+ night is presented in collaboration with Restless Planet, a Seattle-based underground electronic music label and event series. DJs will play house, techno, electro, and other underground sounds. The evening also features champagne for the elevator ride, three specialty New Year’s Eve cockt…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-cascade-masquerade",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "266b0baf2cbf136b4c29",
     "title": "Ring in the New Year with Saltwater Sky and Engage at Purdy&#8217;s, Sumner",
     "start": "2026-12-31T21:00:00-08:00",
@@ -4929,6 +5345,54 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#new-years-eve-party-at-salish-lodge-and-spa-2026",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "ddbee92f00e04bd334f9",
+    "title": "NYE Dinner Cruise",
+    "start": "2026-12-31T21:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Fishermen's Terminal Dock 9",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the New Year aboard a Waterways yacht with a prosecco toast and views of the fireworks over Lake Union. Enjoy a four-course dinner prepared by the Executive Chef as part of the celebration.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#nye-dinner-cruise",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "a1708d5fe70b3c008dde",
+    "title": "The Big Ballard Ball Drop New Year's Eve Comedy Celebration",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Old Stove Brewing Co - Gardens",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Mockingbird Comedy is celebrating New Year’s Eve with a comedy party at Old Stove - Gardens in Ballard, sending 2026 off in style.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-big-ballard-ball-drop-new-years-eve-comedy-celebration",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "3509e0397106dd34a5b5",
+    "title": "Bob & John’s New Year’s Eve Beatles Bash! featuring Ari Joshua and Chava Mirel",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Mermaid Lounge",
+    "category": "Community events",
+    "score": 10,
+    "description": "Seattle music scene veterans Bob Lovelace and John Ewing bring together a band for a joyful journey through the Beatles’ legendary catalog. Joined by Chava Mirel on keys and vocals and Ari Joshua on guitar and vocals, they celebrate the harmonies, energy, and spirit of the Fab Four’s music. Lovelac…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#bob-and-johns-new-years-eve-beatles-bash-featuring-ari-joshua-and-chava-mirel",
     "source": "BaseLocal Eastside"
   },
   {
