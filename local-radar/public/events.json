@@ -536,7 +536,7 @@
     "venue": "Black Raven Brewery",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) 13+ (almost all-ages)</p>\\n",
+    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) […]</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -8958,7 +8958,7 @@
     "score": 50,
     "description": "Live music by Willy Jordan at The Spar in Tacoma.",
     "admission": {
-      "kind": "free"
+      "kind": "unknown"
     },
     "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
     "source": "Seattle Live Tonight Tacoma"

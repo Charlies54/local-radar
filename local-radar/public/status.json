@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:09:22.518488+00:00",
+  "updated_at": "2026-12-28T23:00:07.126089+00:00",
   "source_count": 29,
   "events_count": 605,
   "errors": [
@@ -125,7 +125,7 @@
     },
     {
       "name": "Skill Shot",
-      "events": 27,
+      "events": 26,
       "warnings": []
     },
     {
