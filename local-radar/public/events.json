@@ -1,1126 +1,6 @@
 [
   {
     "major": false,
-    "id": "23c9b2ff82580d729590",
-    "title": "Feeding Frenzy!",
-    "start": "2026-12-27T00:00:00-08:00",
-    "city": "gig harbor",
-    "venue": "Gig Harbor",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join Harbor WildWatch for a feeding experience! Watch hermit crabs scramble and Surf Perch race for food during our daily feed! Chat with one of our aquarists or naturalists who care for our resident Salish Sea critters. You may even get the chance to see our octopus grab a snack from their den! Feeding Frenzy is FREE with no RSVP required! If you ",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://harborwildwatch.org/events/feeding-frenzy/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "25e4e2c1651d99324585",
-    "title": "Family Fun Skate",
-    "start": "2026-12-27T00:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "Tacoma Armory",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy open skating at the Tacoma Armory, where all ages can practice their skills or spend time together while skating to music on the largest flat floor in the Pacific Northwest. No skating experience is necessary, and skate rentals for youth and adults are available for $5. A beginner-friendly ro…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#family-fun-skate",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "fe5536d563c9bf3ff06e",
-    "title": "Kids' Chunky Knit Dumpling Workshop",
-    "start": "2026-12-27T09:00:00-08:00",
-    "city": "Snohomish",
-    "venue": "Wine & Design",
-    "category": "Community events",
-    "score": 10,
-    "description": "Children ages 8 and up can enjoy a cozy, creative workshop making their own soft, squishy chunky knit dumpling plushie, complete with a little face. Instructors provide step-by-step guidance, and all supplies are included. No knitting needles or prior experience are needed. This is a kids-only, dro…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#kids-chunky-knit-dumpling-workshop",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "e277870ca123086a49a2",
-    "title": "Declutter Your Mind with Meditation",
-    "start": "2026-12-27T09:30:00-08:00",
-    "city": "Bellevue",
-    "venue": "Northwest Arts Center",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore relaxation and meditation techniques designed to help clear the mind and encourage a sense of peace. Heartfulness meditation focuses on connecting with the inner self and cultivating love, calmness, and balance through regular practice. A guided session with a Heartfulness trainer includes…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#declutter-your-mind-with-meditation",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "4e1768c08ee466c680df",
-    "title": "Arctic Animal Scavenger Hunt",
-    "start": "2026-12-27T10:00:00-08:00",
-    "city": "bonney lake",
-    "venue": "Bonney Lake, 18501 90th St E, Bonney Lake, WA 98391, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Drop in anytime to enjoy fun, self-guided activities - no schedule, no sign-up, just explore and play! Anytime Activities are self-directed programs you can enjoy at your own pace, on your own time. From scavenger hunts and puzzles to craft stations and interactive displays, these activities are designed to spark curiosity, creativity, and connecti",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://piercecounty.libnet.info/event/15979982",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "3c143dc33b340d5cfde7",
-    "title": "The Kondō Family: Storytellers in Clay",
-    "start": "2026-12-27T10:00:00-08:00",
-    "city": "seattle",
-    "venue": "Seattle Asian Art Museum, 1400 E Prospect St",
-    "category": "Community events",
-    "score": 10,
-    "description": "The Kondō Family: Storytellers in Clay brings together works by four artists across three generations of one of Japan’s most influential artistic families: Kondō Yūzō \\(1902–1985\\), his sons Kondō Yutaka \\(1932–1983\\) and Kondō Hiroshi \\(1936–2012\\), and Hiroshi’s son Kondō Takahiro \\(b. 1958\\). The exhibition traces a century of practice within th",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://www.seattleartmuseum.org/whats-on/exhibitions/the-kondo-family-storytellers-in-clay",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "4bd9c3656367f7b26960",
-    "title": "Seattle Run (Registration is mandatory / Weekly meetup / Recurrent event )",
-    "start": "2026-12-27T10:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle",
-    "category": "Community events",
-    "score": 10,
-    "description": "Take part in a friendly group run open to people of all experience levels, with a chance to get moving and meet new people. Registration is mandatory to join the group. Bringing water is encouraged.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#seattle-run-registration-is-mandatory-weekly-meetup-recurrent-event",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "b79cd99de04560c6aeb1",
-    "title": "Free Holiday Waste Collection",
-    "start": "2026-12-27T10:00:00-08:00",
-    "city": "Burien",
-    "venue": "Annex Parking Lot",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Burien residents can take part in a free holiday waste collection hosted by the City of Burien and Recology. Accepted items include unflocked trees and garland without decorations or wire, gift wrap, tissue paper, cardboard, trash, recycling, and compost. Per service type, residents may bring up to…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#free-holiday-waste-collection",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "3f3d87838d54fe5967f2",
-    "title": "Conscious Connected Breathwork",
-    "start": "2026-12-27T10:30:00-08:00",
-    "city": "Kent",
-    "venue": "Moore Than Rocks",
-    "category": "Community events",
-    "score": 10,
-    "description": "A breathwork and sound session focused on somatically releasing energy blockages, healing trauma, and renewing energy.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#conscious-connected-breathwork",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "a97f3d6abc38500b5c4d",
-    "title": "Help with Foundation Paper Piecing",
-    "start": "2026-12-27T10:30:00-08:00",
-    "city": "Snohomish",
-    "venue": "Quilting Mayhem",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy a supportive sewing session for quilters working on Foundation Paper Piecing projects. Bring a confident-beginner or more advanced project for guidance and troubleshooting from Kim, or simply settle in to sew alongside fellow FPP enthusiasts.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#help-with-foundation-paper-piecing",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "a4cc83621ae97120e878",
-    "title": "Chicka Chicka Boom Boom: The Holiday Show",
-    "start": "2026-12-27T11:00:00-08:00",
-    "city": "seattle",
-    "venue": "Seattle Children's Theatre - Charlotte Martin Theatre, 201 Thomas Street",
-    "category": "Festivals & seasonal events",
-    "score": 60,
-    "description": "The ABCs of a wonderful season Chicka Chicka Boom Boom is back at Seattle Children’s Theatre, and this time wrapped in tinsel! Chicka Chicka Boom Boom: The Holiday Show puts a holiday spin on our wildly popular production as the alphabet scrambles to decorate a giant Christmas tree. They string lights, hang ornaments, and sing, dance, and tumble in",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "4e8ab52967c3988270fb",
-    "title": "Marine Life Center: Open",
-    "start": "2026-12-27T11:00:00-08:00",
-    "city": "gig harbor",
-    "venue": "Gig Harbor",
-    "category": "Community events",
-    "score": 10,
-    "description": "Harbor WildWatch Marine Life Center Experience Gig Harbor’s newest family-friendly activity to learn about marine creatures, habitats, and ways to protect the Salish Sea. Featuring: Aquariums, Touch Tanks, Skull Collection, Interactive Displays & Immersive Kelp Forest Exhibit. FREE ADMISSION – Wednesday – Sunday 11-6pm 3207 Harborview Drive Gig Har",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://harborwildwatch.org/events/mlc-open-257/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "d8d5a4c88029bdd1b941",
-    "title": "The Studio at SAM: Printmaking",
-    "start": "2026-12-27T11:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle Art Museum",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore an open studio on the museum’s fourth floor, where you can watch artists at work, ask questions, and create alongside them in the print shop. The space also offers music, artist talks, family activities, hands-on artmaking, and a lounge for taking it all in. As artists and visitors contribu…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#the-studio-at-sam-printmaking",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "2496f00ca01da9864d96",
-    "title": "The Kareem Kandi World Orchestra at O'Malley's Irish Pub",
-    "start": "2026-12-27T11:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "O'Malley's Irish Pub",
-    "category": "Live music",
-    "score": 60,
-    "description": "Live music by The Kareem Kandi World Orchestra at O'Malley's Irish Pub in Tacoma.",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://seattlelivetonight.com/venues/omalleys-irish-pub-tacoma/",
-    "source": "Seattle Live Tonight Tacoma"
-  },
-  {
-    "major": false,
-    "id": "dee42952af54a3a6a37c",
-    "title": "Amazing Bubble Man",
-    "start": "2026-12-27T11:30:00-08:00",
-    "city": "Kirkland",
-    "venue": "Kirkland Performance Center",
-    "category": "Community events",
-    "score": 10,
-    "description": "Amazing Bubble Man takes place at Kirkland Performance Center in Kirkland, Washington. The cost is $24 to $34.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#amazing-bubble-man",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "74c0bfa0a4ba0c6dbc5e",
-    "title": "CROSSROADS BELLEVUE WELCOMES SANTA FOR HOLIDAY PHOTOS",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "bellevue",
-    "venue": "CROSSROADS BELLEVUE, 15600 NE 8th Street",
-    "category": "Festivals & seasonal events",
-    "score": 60,
-    "description": "Crossroads Bellevue, a one-of-a-kind shopping, dining, and entertainment destination in the heart of Bellevue, Washington \\(https://crossroadsbellevue.com\\), invites guests to share their wish lists and take photos with Santa in his all-new, Pacific Northwest-inspired holiday setting. Photos with jolly old St. Nick will be available during the thre",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://crossroadsbellevue.com/events",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "24da153b7d273024fcfa",
-    "title": "Winter Craft Days",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "kent",
-    "venue": "Greater Kent Historical Society and Museum, 855 E. Smith St",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Looking for a creative way to entertain the kids over winter break? Bring the whole family to the Kent Historical Museum for Winter Craft Days, running Dec. 21–23 and Dec. 26–30 from noon to 3:30 p.m. Drop in once or make a few trips throughout the week for hands-on seasonal crafting inside one of Kent’s historic landmarks. Add this family-friendly",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://visitkent.com/event/winter-craft-days-5/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "5f0562f971a2e7ff0fe0",
-    "title": "Sunday Art Cafe",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "Woodinville",
-    "venue": "Picket Fence Art Studio",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Enjoy a relaxed, hands-on holiday art experience with seasonal projects that change each week. Create holiday paintings and crafts, personalized ornaments, bookmarks, painted candles or wine glasses, and pottery projects. No experience is needed, and supplies and creative space are provided.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#sunday-art-cafe",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "f3b287cc517a45b9e443",
-    "title": "Adoptable Dog Meet & Greet",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Ravenna Brewing",
-    "category": "Community events",
-    "score": 45,
-    "description": "Meet dogs in need of loving homes at Ravenna Brewing. Dog Gone Seattle fosters and volunteers will be available to answer questions about the adoptable dogs in attendance. All ages are welcome. Same-day adoptions are not offered.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#adoptable-dog-meet-and-greet",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "ab77fc917d30a2144f47",
-    "title": "Free Spa Event",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Hand & Stone Massage and Facial Spa",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy a complimentary, personalized 10 to 15-minute mini facial and receive tailored recommendations for at-home skin care and future services. The event also features 10% off retail products, refreshments, and a thank-you bag with Dermalogica samples and a coupon for a future facial. Purchase a gi…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#free-spa-event",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "f8492f3539699e934a88",
-    "title": "Sunday Drag Brunch",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "Manuscript",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy a themed drag brunch featuring performances by the Haus of Lyfe, hosted by Thot Toddy and featuring Lavinda Lyfe, Lee Vajean, Ajenda, Godrick Kathedral, and special guest Delyla Dalyte. Manuscript Tacoma offers a limited selection of brunch items and a full bar menu. Reservations are recommen…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#sunday-drag-brunch",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "e5176c6cc72ecdde20e1",
-    "title": "Triple Knock Last Sunday Tournament",
-    "start": "2026-12-27T12:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "The Triple Knock",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Rotating format of 3x group knockout and 7x fair strike group knockout. IFPA sanctioned (Fee paid by The Triple Knock) $5 buy-in Registration at 12 Starts at 1</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/triple-knock-last-sunday-tournament-2/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "2007dd3672b59d8f2a6b",
-    "title": "Skate the Armory",
-    "start": "2026-12-27T13:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Tacoma Armory, 715 S 11th St",
-    "category": "Community events",
-    "score": 10,
-    "description": "Lace up and roll with us during Sunday Open Skating, held select Sundays each month from 1:00 p.m. – 6:00 pm. Bring your friends, family, or come solo to groove to great music on the largest flat floor in the PNW. It’s a fun, welcoming way to practice your skills or simply enjoy time together. No experience necessary. Skate rentals for youth and ad",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://www.tacomaartslive.org/events/sunday-open-skate/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "92e918c47e845a3b990e",
-    "title": "Fitness Boxing & Wellness Class",
-    "start": "2026-12-27T13:00:00-08:00",
-    "city": "Woodinville",
-    "venue": "Blinnergy",
-    "category": "Community events",
-    "score": 10,
-    "description": "Take part in free fitness, non-contact boxing, and self-defense classes. Beginners are welcome. All ages 14 and older may participate, with parent or guardian permission required for minors. Priority is given to Woodinville residents and youth ages 14–24, and family members are welcome to participa…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#fitness-boxing-and-wellness-class",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "7a3e70319c11745aad1e",
-    "title": "Paint and Sip",
-    "start": "2026-12-27T13:00:00-08:00",
-    "city": "Bellevue",
-    "venue": "Tapster Bellevue",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy an in-person paint party with step-by-step guidance from a professional artist as you create a painting to take home. No experience is necessary, and painting supplies, a canvas, an apron, and instruction are included. Drinks are available at the venue.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#paint-and-sip",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "df68aeac257963f64a62",
-    "title": "Sunday Day Dancing",
-    "start": "2026-12-27T13:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle Line Dance",
-    "category": "Community events",
-    "score": 10,
-    "description": "A social line dance for all levels includes one brief beginner-level dance lesson. Participants can submit up to three song requests in order of preference, though requests are not guaranteed. Songs on the playlist can be upvoted, and those with the most votes will be prioritized. The playlist may…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#sunday-day-dancing",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "8db3b2e2ae69a0db135c",
-    "title": "WEEKLIES: Grand Archive",
-    "start": "2026-12-27T13:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Tabletop Village",
-    "category": "Community events",
-    "score": 10,
-    "description": "Grand Archive combines anime-inspired artwork with Western card game design, innovative gameplay, and a distinctive resource system. Players choose an element and one of more than a dozen champions, then build a deck featuring allies, spells, and weapons. Weekly events offer competitive and casual…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#weeklies-grand-archive",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "e0837bcac048b8e77fba",
-    "title": "Winter Break Arts & Crafts: Pet Painting",
-    "start": "2026-12-27T13:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle, WA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Paint a portrait of a real shelter pet using provided paints, brushes, and a pre-sketched canvas. The artwork can help bring attention to animals and encourage adoption. Registration is required. The program is free and open to the public, with support from PawsWithCause and the Seattle Public Libr…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#winter-break-arts-and-crafts-pet-painting",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "65c2ed22dc6bde22bdb9",
-    "title": "Hallmarked",
-    "start": "2026-12-27T14:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Tacoma Little Theatre, 210 N I St",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "HALLMARKED Directed by Chris Serface & Cassie Jo Fastabend Musically Directed by Debra Leach Choreographed by Heather Arneson December 4 – 27, 2026 20 PERFORMANCES TOTAL Wednesdays - Saturdays at 7:30pm Saturdays & Sundays at 2:00pm \\(No matinee on Saturday, December 5th\\) SPECIAL ADDED MATINEE, CHRISTMAS EVE AT 2:00PM Pay What You Can: Thursday, D",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacomalittletheatre.com/shows/hallmarked/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "f314483652c074d5c443",
-    "title": "All Day Happy Hour at Northwest Spirits Woodinville",
-    "start": "2026-12-27T14:00:00-08:00",
-    "city": "Woodinville",
-    "venue": "Northwest Spirits",
-    "category": "Community events",
-    "score": 10,
-    "description": "Spend a relaxed Sunday at Northwest Spirits Woodinville with discounts on select handcrafted cocktails, including the Sour Watermelon 75, Blackberry Sage Mule, and Mint Julep, plus savings on all mocktails. Von’s 1000Spirits next door offers a Happy Hour food menu, with orders delivered to your tab…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#all-day-happy-hour-at-northwest-spirits-woodinville",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "05d8b519771f0757fac5",
-    "title": "Nightmare Before Christmas Drag Brunch",
-    "start": "2026-12-27T14:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Emerald City Comedy Club",
-    "category": "Festivals & seasonal events",
-    "score": 60,
-    "description": "Celebrate the holiday season with a Nightmare Before Christmas-themed drag brunch featuring fabulous queens, festive performances, spooky holiday magic, and a touch of Oogie Boogie mischief. The show includes Jack’s Christmas takeover and Sally’s holiday dreams, hosted by Irene The Alien from RuPau…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#nightmare-before-christmas-drag-brunch",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "24908360dc2c597d7c7a",
-    "title": "Black Queer Kwanzaa: Kujichagulia",
-    "start": "2026-12-27T14:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Northwest Worklofts (Commons)",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Pacific Northwest Black Pride and the STEP Program present Seattle’s inaugural Black Queer Kwanzaa celebration of Kujichagulia, or self-determination. The gathering features live music, spoken word, local Black queer artists, food, and community fellowship. All identities and faiths are welcome, an…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#black-queer-kwanzaa-kujichagulia",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "beb10bd8271f8227e74a",
-    "title": "Tea Light Holders",
-    "start": "2026-12-27T14:00:00-08:00",
-    "city": "Burien",
-    "venue": "Discover Burien Makerspace",
-    "category": "Community events",
-    "score": 10,
-    "description": "Make a wooden tea light holder in the woodshop at The Box. Wendy guides participants through cutting, drilling, sanding, and finishing, and each holder is ready to light or give as a gift when completed. The cost is $25 for non-members and $20 for members.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#tea-light-holders",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "a6d72185496d613e503b",
-    "title": "Sound Bath",
-    "start": "2026-12-27T15:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle Art Museum",
-    "category": "Community events",
-    "score": 45,
-    "description": "Experience a restorative sound bath led by community partners A Space Inside. Crystal singing bowls create an immersive space for reflection, revitalization, and connection, with an opportunity to step away from everyday noise and tune inward. The program is designed to be accessible to all. Please…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#sound-bath",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "65b51f710293cbfd2083",
-    "title": "Artists at the Center: Tlalokan",
-    "start": "2026-12-27T15:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle Center",
-    "category": "Live music",
-    "score": 45,
-    "description": "Tlalokan shares Anahuac culture through Danza Azteca-Chichimeca and live music performed on traditional instruments. The presentation features dancers Victor Ramirez, Angy Sanchez, Kristy Garcia, Jorge Gonzales, Yuliana Chaparro, Karla Garcia, Rolando A., Joanna Mapula, and Marcela Jimenez, with La…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#artists-at-the-center-tlalokan",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "8c4401fac4fcb753b8bd",
-    "title": "GPA 4th Sunday Max Matchplay",
-    "start": "2026-12-27T15:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Georgetown Pizza &#038; Arcade",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Max Matchplay qualifying. Top qualifiers move on to Matchplay finals. $10 buy in. 3:30pm signups. 4:00pm start All Ages</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/gpa-4th-sunday-max-matchplay/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "d09e36aa4755289ab4e7",
-    "title": "Sweet Kingdom",
-    "start": "2026-12-27T16:00:00-08:00",
-    "city": "Bellevue",
-    "venue": "Lota's Art Studio",
-    "category": "Festivals & seasonal events",
-    "score": 60,
-    "description": "Children ages 7 and older can help restore a holiday celebration through an interactive adventure across three imaginative worlds. In the Frozen Kingdom, they will take part in winter-themed art, indoor snowball games, team challenges, and clue-filled activities. In the Dessert Lab, they can sample…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#sweet-kingdom",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "234f94e1e688600d398e",
-    "title": "Seattle Torrent vs. Minnesota Frost",
-    "start": "2026-12-27T16:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Climate Pledge Arena",
-    "category": "Community events",
-    "score": 10,
-    "description": "Seattle Torrent faces Minnesota Frost at Climate Pledge Arena. Visitors can consult the arena guide for information about bag policies and prohibited items.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#seattle-torrent-vs-minnesota-frost",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "365df57e0e3486180448",
-    "title": "Laugh Until You Die",
-    "start": "2026-12-27T16:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Meeples Games",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Meeples Games and Cozy Comedy present a holiday-season murder mystery comedy experience hosted by comedians Marcus Moreno and Travis Sherer. Up to 40 players take part, and anyone in the audience could be the pretend killer. A brief tutorial and guidance throughout help participants follow along. M…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#laugh-until-you-die",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "66948057b54ab2f461fa",
-    "title": "Holiday Murder Mystery Comedy Experience",
-    "start": "2026-12-27T16:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Meeples Games",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Experience a holiday-season blend of murder mystery and comedy.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#holiday-murder-mystery-comedy-experience",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "dd3e03b5b38adf66febe",
-    "title": "Lucy Darling",
-    "start": "2026-12-27T16:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Neptune Theatre",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with razor-sharp wit, advice, and holiday wonders. Lucy brings her signature charm and mischief to the stage, swapping her classic cocktail for eggnog as she celebrates…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "352af4a3f0685cab7a85",
-    "title": "Seattle Thunderbirds vs Spokane Chiefs",
-    "start": "2026-12-27T16:05:00-08:00",
-    "city": "Kent",
-    "venue": "accesso Showare Center",
-    "category": "Community events",
-    "score": 10,
-    "description": "The hometown Seattle Thunderbirds face their in-state rivals, the Spokane Chiefs, at accesso ShoWare Center.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#seattle-thunderbirds-vs-spokane-chiefs",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "8061189fd7e538aa79ca",
-    "title": "Harmonic Glowing: Sound Bath",
-    "start": "2026-12-27T16:30:00-08:00",
-    "city": "Kirkland",
-    "venue": "Studio East Theater",
-    "category": "Community events",
-    "score": 10,
-    "description": "The December Reflection sound bath offers an option for date night, a girls’ night out, a group outing, or solo relaxation in Kirkland.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#harmonic-glowing-sound-bath",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "0ce0456e14b469b4b63e",
-    "title": "Artists at the Center: Golden Sun Athletic Association",
-    "start": "2026-12-27T17:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle Center",
-    "category": "Community events",
-    "score": 10,
-    "description": "Golden Sun Athletic Association is featured through Artists at the Center, a collaboration between the Seattle Office of Arts & Culture and Seattle Center that showcases emerging and established artists. The program offers artists opportunities to share their work with new audiences and supports eq…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#artists-at-the-center-golden-sun-athletic-association",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "57bd93063a63e75ee5c5",
-    "title": "Dylan Hayes",
-    "start": "2026-12-27T17:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Sea Monster Lounge",
-    "category": "Community events",
-    "score": 10,
-    "description": "Dylan Hayes takes to the organ for a special farewell performance and gathering at Sea Monster Lounge before moving to New York. The evening offers a chance to enjoy the music, raise a glass, and wish him well on his next chapter.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#dylan-hayes",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "2d1b7c1d69396e9cdd93",
-    "title": "PÁME VOL. 002 - BEFORE WE BEGIN AGAIN",
-    "start": "2026-12-27T17:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Pono Ranch",
-    "category": "Community events",
-    "score": 10,
-    "description": "PÁME’s second edition brings art and nightlife together in a cultural gathering featuring a curated exhibition by local artists, an interactive open photoshoot for photographers and models of all experience levels, and music and entertainment. The event offers opportunities to meet people, discover…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#p-me-vol-002-before-we-begin-again",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "8f8883411742429d36b9",
-    "title": "Still Drunk Sundays Double Header",
-    "start": "2026-12-27T17:00:00-08:00",
-    "city": "Seattle",
-    "venue": "The Kraken Bar &#038; Lounge",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Two pinball tournaments on the same day at the Kraken! The first one begin sign ups at 5 with a 5:30 start time. The second tourney begin sign ups at 8 with a 8:30 start time. -ish! Format depends on the number of players. $5</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/still-drunk-sundays-double-header/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "bac02709262352dd0d92",
-    "title": "The Love Grubs",
-    "start": "2026-12-27T17:40:00-08:00",
-    "city": "Seattle",
-    "venue": "Orient Express",
-    "category": "Community events",
-    "score": 10,
-    "description": "Elise Dahlberg and Brian Hassler form The Love Grubs, a musical duo whose original songs blend contemporary folk, rock, and pop. Their heartfelt compositions feature keyboard, guitar, and vocal harmonies, brought together with a distinctive musical synergy.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#the-love-grubs",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "94bffb3dd282a7d528b6",
-    "title": "Family-Friendly Video Games Trivia",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "lakewood",
-    "venue": "Puget Sound Pizza, 12924 Pacific Hwy SW, Lakewood",
-    "category": "Gaming & technology",
-    "score": 45,
-    "description": "Put video game knowledge to the test in four rounds of family-friendly trivia at Puget Sound Pizza’s Lakewood location. Each round offers prizes, with something fun and nerdy for first place and an in-house baked cookie for second and third place.\nhttps://baselocal.com/wa/tacoma/events/#family-friendly-video-games-trivia",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/tacoma/events/#family-friendly-video-games-trivia",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "b80b9b78d66d254cb855",
-    "title": "Puget Sound Pizza Lakewood: Family-Friendly Food & Drink Trivia",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "lakewood",
-    "venue": "Puget Sound Pizza, 12924 Pacific Hwy SW, Lakewood, WA 98499, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Every Sunday from 6pm-8pm at our Lakewood location! + Fun prizes 🎁 4 rounds 1st prize each round = something cool & nerdy. 2nd & 3rd Place (Each Round) = 1 of our delicious in-house baked cookies. LAKEWOOD 12924 Pacific Hwy SW Lakewood, WA 98499\nhttps://tockify.com/volcano/detail/5470/1798423200000",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tockify.com/volcano/detail/5470/1798423200000",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "12e7497e5dd75cf8d061",
-    "title": "When I Get The Lowers and more",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "Spanish Ballroom",
-    "category": "Community events",
-    "score": 10,
-    "description": "When I Get The Lowers draws on a broad range of musical influences, from the early ’90s Seattle sound to metal and classic rock, while focusing on creating original music. Tacoma friends Winmor bring their music to the stage, and Pacific Northwest duo MaRaK offers a distinctive sound shaped by the…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#when-i-get-the-lowers-and-more",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "7dc11f639a741b4e4a0c",
-    "title": "Snow White",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "Edmonds",
-    "venue": "Edmonds Center for the Arts",
-    "category": "Community events",
-    "score": 10,
-    "description": "Grand Kyiv Ballet presents the Brothers Grimm tale of Snow White and the Seven Dwarfs through classical ballet, with colorful costumes, music by Bogdan Pavlovsky, and expressive choreography. Humor and heartfelt storytelling bring this timeless story to life for audiences of all ages.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#snow-white",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "d0744aa1af40bd173af9",
-    "title": "ACAE Sunday Tournament",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "Edmonds",
-    "venue": "Another Castle Arcade Edmonds",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Every Sunday 6pm $5 3 strike knockout All-Ages</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/acae-sunday-tournament/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "5aad20a43a94a2e1b2a9",
-    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
-    "start": "2026-12-27T18:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Shorty&#8217;s",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "df11c3bd158c111e2852",
-    "title": "Table 4 Tonight: Dinner with New Friends",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Redmond",
-    "venue": "Restaurant of the Week, Cleveland Street",
-    "category": "Community events",
-    "score": 45,
-    "description": "A relaxed dinner brings together a small group of strangers in Redmond to share food and get to know one another. The series aims to help people build community and ease loneliness while supporting locally owned restaurants. After registering, participants receive an introduction and a brief questi…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#table-4-tonight-dinner-with-new-friends",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "affd54aac45139fd2f79",
-    "title": "Post-Traumatic Stressmas: A Comedy Relief Show December 27 | 7:00 PM",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Laughs Comedy Club",
-    "category": "Comedy",
-    "score": 45,
-    "description": "This comedy show is for guests 18 and older. Each person is required to purchase a minimum of two items from the dinner and drinks menu.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#post-traumatic-stressmas-a-comedy-relief-show-december-27-7-00-pm",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "e2a2e86117410bd9a13b",
-    "title": "Merchant Mariner",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Sunset Tavern",
-    "category": "Community events",
-    "score": 10,
-    "description": "Seattle rockers Merchant Mariner are featured at Sunset Tavern.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#merchant-mariner",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "15b44a9c6a8116d16b86",
-    "title": "Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "Dawson&#8217;s Bar &#038; Grill",
-    "category": "Live music",
-    "score": 50,
-    "description": "<p>Dawsons Sunday Night Jam, Host Billy Shew and friends, Tacoma 7-10 pm</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://southsoundblues.org/event/dawsons-sunday-night-jam-host-billy-shew-and-friends-tacoma-19/",
-    "source": "South Sound Blues Association"
-  },
-  {
-    "major": false,
-    "id": "54d0079558d9e5dd503c",
-    "title": "Sunday Blues at the Spar, Blues Redemption, Tacoma",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "The Spar",
-    "category": "Live music",
-    "score": 50,
-    "description": "<p>Sunday Blues at the Spar with Blues Redemption</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-13/",
-    "source": "South Sound Blues Association"
-  },
-  {
-    "major": false,
-    "id": "61f61aeae65573c9bd2c",
-    "title": "Billy Shew at Dawson's Bar & Grill",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "Dawson's Bar & Grill",
-    "category": "Live music",
-    "score": 50,
-    "description": "Live open mic/jam by Billy Shew at Dawson's Bar & Grill in Tacoma.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://seattlelivetonight.com/venues/dawsons-tacoma/",
-    "source": "Seattle Live Tonight Tacoma"
-  },
-  {
-    "major": false,
-    "id": "8a5866ccfe64afcd2c75",
-    "title": "Blues Redemption at The Spar",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "The Spar",
-    "category": "Live music",
-    "score": 50,
-    "description": "Live jazz and blues by Blues Redemption at The Spar in Tacoma.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
-    "source": "Seattle Live Tonight Tacoma"
-  },
-  {
-    "major": false,
-    "id": "05e0c88ece4d924beeb3",
-    "title": "Airport Tavern Sunday Knockout",
-    "start": "2026-12-27T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "Airport Tavern",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Airport Weekly: 2nd & 4th Sunday. 3x knockout. $5 buy-in Non-IFPA Registration at 7. Starts at 7:30. $25 pot splash with 10 players. $50 with 20.</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/airport-tavern-weekly-4/2026-12-27/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "00e2802c138fd72ba306",
-    "title": "PigPen & The Royal We",
-    "start": "2026-12-27T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "The Royal Room",
-    "category": "Community events",
-    "score": 10,
-    "description": "These performances celebrate the legacy of Wayne Horvitz’s first Seattle-based band, PigPen. Featuring Mike Stone, Briggan Krauss, and Keith Lowe, the band will perform tracks from the re-release of Live Forever: Pig-pen Live in Berlin 1994. The music is known for fresh sounds and performances that…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#pigpen-and-the-royal-we",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "cdef6fcdc582bdbd2052",
-    "title": "Concert of Duke Ellington’s Sacred Music",
-    "start": "2026-12-27T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Town Hall Seattle",
-    "category": "Live music",
-    "score": 45,
-    "description": "Duke Ellington’s Sacred Music brings together reverent jazz compositions with a lively swing, performed by big band, vocal and instrumental soloists, gospel choir, and tap dancers. Michael Brockman leads an all-star Seattle big band featuring trumpeters Jay Thomas and Michael Van Bebber, pianist Ra…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#concert-of-duke-ellingtons-sacred-music",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "67f8daf9e58bdb180878",
-    "title": "KNOWMADS and more",
-    "start": "2026-12-27T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Nectar Lounge",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy a hip hop show featuring KNOWMADS with Karma Knows at Nectar Lounge.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#knowmads-and-more",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "af861fd0e61cf1825863",
-    "title": "The 38th Annual Concert of Duke Ellington's Sacred Music",
-    "start": "2026-12-27T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Town Hall - The Great Hall",
-    "category": "Live music",
-    "score": 45,
-    "description": "Duke Ellington’s Sacred Music blends reverent themes with a swinging jazz sound. Written late in Ellington’s career for big band, vocal and instrumental soloists, and tap dancers, the music is presented in an annual concert by Earshot Jazz, a tradition spanning more than 35 years. Michael Brockman…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#the-38th-annual-concert-of-duke-ellingtons-sacred-music",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "53125f176ca8daeb66a6",
-    "title": "Candlelight: Christmas Carols on Strings",
-    "start": "2026-12-27T20:30:00-08:00",
-    "city": "Seattle",
-    "venue": "The National Nordic Museum",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "The National Nordic Museum is hosting a Candlelight concert featuring Christmas carols performed on strings in Seattle.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#candlelight-christmas-carols-on-strings",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "eb85b8a6962743bb1859",
-    "title": "Ladies Night",
-    "start": "2026-12-27T21:00:00-08:00",
-    "city": "Kirkland",
-    "venue": "The Lime",
-    "category": "Community events",
-    "score": 10,
-    "description": "The Herding Cats perform party favorites spanning generations, with their own distinctive takes on hit songs from the 1960s to today. Ask a server or bartender about Ladies Night specials and discounted drinks.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#ladies-night",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "6959befaf3d387353e08",
-    "title": "Fluffy Cuff Karaoke",
-    "start": "2026-12-27T21:00:00-08:00",
-    "city": "Seattle",
-    "venue": "The Cuff Complex",
-    "category": "Community events",
-    "score": 10,
-    "description": "Hosted by Goo, this weekly karaoke night features lively energy, drinks, and crowd sing-alongs at the Main Bar. Whether you’re a seasoned performer or want to sing your favorite throwback anthems with friends, the stage is open.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#fluffy-cuff-karaoke",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "778778c92d4966b3effb",
-    "title": "Flammable",
-    "start": "2026-12-27T22:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Chop Suey",
-    "category": "Community events",
-    "score": 10,
-    "description": "Flammable features heavenly house music. Tickets are available at the door.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#flammable",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "eb25ef6b5cc45234d98e",
     "title": "Bricks 4 Kidz - LEGO Camp",
     "start": "2026-12-28T00:00:00-08:00",
@@ -1228,7 +108,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#monday-am-yoga",
+    "url": "https://baselocal.com/wa/bothell/events/#monday-am-yoga",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1345,6 +225,22 @@
   },
   {
     "major": false,
+    "id": "760d0f211329039e0b9e",
+    "title": "Arctic Animal Scavenger Hunt",
+    "start": "2026-12-28T10:00:00-08:00",
+    "city": "bonney lake",
+    "venue": "Bonney Lake, 18501 90th St E, Bonney Lake, WA 98391, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Drop in anytime to enjoy fun, self-guided activities - no schedule, no sign-up, just explore and play! Anytime Activities are self-directed programs you can enjoy at your own pace, on your own time. From scavenger hunts and puzzles to craft stations and interactive displays, these activities are designed to spark curiosity, creativity, and connecti",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/15979983",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "452e659f94e0d41fff03",
     "title": "Family Drop-In Winter Crafts",
     "start": "2026-12-28T10:00:00-08:00",
@@ -1454,6 +350,22 @@
     },
     "url": "https://baselocal.com/wa/bothell/events/#camp-wonder-winter-art-camp",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f9171353c03c977f5881",
+    "title": "Skate the Armory",
+    "start": "2026-12-28T13:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Tacoma Armory, 715 S 11th St",
+    "category": "Community events",
+    "score": 10,
+    "description": "Lace up and roll with us during Sunday Open Skating, held select Sundays each month from 1:00 p.m. – 6:00 pm. Bring your friends, family, or come solo to groove to great music on the largest flat floor in the PNW. It’s a fun, welcoming way to practice your skills or simply enjoy time together. No experience necessary. Skate rentals for youth and ad",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.tacomaartslive.org/events/sunday-open-skate/",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -1624,7 +536,7 @@
     "venue": "Black Raven Brewery",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) […]</p>\\n",
+    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) 13+ (almost all-ages)</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -1660,7 +572,23 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/renton/events/#evening-mahjong-free-play",
+    "url": "https://baselocal.com/wa/bothell/events/#evening-mahjong-free-play",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "8b1bf7968a55ecccf2f0",
+    "title": "Community Yoga Class",
+    "start": "2026-12-28T18:30:00-08:00",
+    "city": "Kirkland",
+    "venue": "Lendemain Clubhouse",
+    "category": "Community events",
+    "score": 45,
+    "description": "This slow-flow Vinyasa yoga class is open to all levels and offers a chance to stretch, relax, and recharge.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#community-yoga-class",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1777,22 +705,6 @@
   },
   {
     "major": false,
-    "id": "a2f19c2dd858470c951f",
-    "title": "Quizfix at The Skylark Every Monday",
-    "start": "2026-12-28T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Cafe Skylark",
-    "category": "Community events",
-    "score": 10,
-    "description": "Test your knowledge in a six-round trivia night featuring audio, picture and video questions, themed rounds, and a wild-card round. Teams can have up to six people. Prizes include Skylark gift certificates for first and second place, plus a pitcher of beer for the team finishing next to last. The f…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#quizfix-at-the-skylark-every-monday",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "9fdf24f8b4dff0c229ae",
     "title": "Lucy Darling",
     "start": "2026-12-28T20:00:00-08:00",
@@ -1832,27 +744,11 @@
     "venue": "Unicorn",
     "category": "Community events",
     "score": 10,
-    "description": "KARAOKE EVERY MONDAY!!!",
+    "description": "Enjoy karaoke every Monday.",
     "admission": {
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#karaoke-every-monday",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "929c00d8ae26ef8f07fa",
-    "title": "Lucy Darling Of The Holidays",
-    "start": "2026-12-28T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Neptune Theatre",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with sharp wit, playful mischief, advice, and holiday wonders. She brings her signature charm to the stage, swaps her classic cocktail for eggnog, and welcomes even tho…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#lucy-darling-of-the-holidays-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1937,6 +833,22 @@
   },
   {
     "major": false,
+    "id": "11b4e5a2d1b2953fa9a2",
+    "title": "Family Story Time",
+    "start": "2026-12-29T10:15:00-08:00",
+    "city": "Seattle",
+    "venue": "Unicorn",
+    "category": "Community events",
+    "score": 45,
+    "description": "Children ages 0–5 and their families can enjoy stories, songs, and engaging learning activities that support literacy, language, and learning while helping families build community. Families of all ages are welcome, though the program is intended for young children and their caregivers. Registratio…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#family-story-time",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "307992f364176508c782",
     "title": "Story Time for Toddlers",
     "start": "2026-12-29T10:15:00-08:00",
@@ -1950,22 +862,6 @@
     },
     "url": "https://piercecounty.libnet.info/event/17172968",
     "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "11b4e5a2d1b2953fa9a2",
-    "title": "Family Story Time",
-    "start": "2026-12-29T10:15:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle, WA",
-    "category": "Community events",
-    "score": 45,
-    "description": "Children ages 0–5 and their families can enjoy stories, songs, and engaging learning activities that support literacy, language, and learning while helping families build community. Families of all ages are welcome, though the program is intended for young children and their caregivers. Registratio…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#family-story-time",
-    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -2033,6 +929,22 @@
   },
   {
     "major": false,
+    "id": "dae1e4af0222b67aca79",
+    "title": "Winter Craft Days",
+    "start": "2026-12-29T12:00:00-08:00",
+    "city": "kent",
+    "venue": "Greater Kent Historical Society and Museum, 855 E. Smith St",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Looking for a creative way to entertain the kids over winter break? Bring the whole family to the Kent Historical Museum for Winter Craft Days, running Dec. 21–23 and Dec. 26–30 from noon to 3:30 p.m. Drop in once or make a few trips throughout the week for hands-on seasonal crafting inside one of Kent’s historic landmarks. Add this family-friendly",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://visitkent.com/event/winter-craft-days-7/",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "18802b65779cf4b68c0d",
     "title": "Baby Story Time",
     "start": "2026-12-29T12:30:00-08:00",
@@ -2081,6 +993,22 @@
   },
   {
     "major": false,
+    "id": "ce4426e08785886a3c5a",
+    "title": "Skate the Armory",
+    "start": "2026-12-29T13:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Tacoma Armory, 715 S 11th St",
+    "category": "Community events",
+    "score": 10,
+    "description": "Lace up and roll with us during Sunday Open Skating, held select Sundays each month from 1:00 p.m. – 6:00 pm. Bring your friends, family, or come solo to groove to great music on the largest flat floor in the PNW. It’s a fun, welcoming way to practice your skills or simply enjoy time together. No experience necessary. Skate rentals for youth and ad",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.tacomaartslive.org/events/sunday-open-skate/",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "608c392e0b5063fd4e0d",
     "title": "Winter Break Make Days (Day 3)",
     "start": "2026-12-29T13:00:00-08:00",
@@ -2094,6 +1022,22 @@
     },
     "url": "https://baselocal.com/wa/renton/events/#winter-break-make-days-day-3",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "36ca598197be4bb78f04",
+    "title": "Chicka Chicka Boom Boom: The Holiday Show",
+    "start": "2026-12-29T14:00:00-08:00",
+    "city": "seattle",
+    "venue": "Seattle Children's Theatre - Charlotte Martin Theatre, 201 Thomas Street",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "The ABCs of a wonderful season Chicka Chicka Boom Boom is back at Seattle Children’s Theatre, and this time wrapped in tinsel! Chicka Chicka Boom Boom: The Holiday Show puts a holiday spin on our wildly popular production as the alphabet scrambles to decorate a giant Christmas tree. They string lights, hang ornaments, and sing, dance, and tumble in",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -2300,7 +1244,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#matcha-and-mingle",
+    "url": "https://baselocal.com/wa/bothell/events/#matcha-and-mingle",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2385,22 +1329,6 @@
   },
   {
     "major": false,
-    "id": "dfe54c32c1a4ff18fa70",
-    "title": "MILLER TIME (A Tribute to the Steve Miller Band) with Canadian Bakin",
-    "start": "2026-12-29T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Nectar Lounge",
-    "category": "Community events",
-    "score": 10,
-    "description": "A rock and tribute show featuring MILLER TIME, performing music in tribute to the Steve Miller Band, with Canadian Bakin’ playing hits from the Great White North.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#miller-time-a-tribute-to-the-steve-miller-band-with-canadian-bakin",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "8fe85d93efdb18336606",
     "title": "EVENT: Magic - Star Trek Prerelease",
     "start": "2026-12-29T19:00:00-08:00",
@@ -2429,6 +1357,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/renton/events/#pride-tuesdays",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "dfe54c32c1a4ff18fa70",
+    "title": "MILLER TIME (A Tribute to the Steve Miller Band) with Canadian Bakin",
+    "start": "2026-12-29T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Nectar Lounge",
+    "category": "Community events",
+    "score": 10,
+    "description": "A rock and tribute show featuring MILLER TIME, performing music in tribute to the Steve Miller Band, with Canadian Bakin’ playing hits from the Great White North.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#miller-time-a-tribute-to-the-steve-miller-band-with-canadian-bakin",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2497,22 +1441,6 @@
   },
   {
     "major": false,
-    "id": "83bf0d507e3aaf7ec057",
-    "title": "Aidan Gold & Friends: Musical Game Night!",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Chapel Performance Space at Good Shepherd Center",
-    "category": "Comedy",
-    "score": 45,
-    "description": "Composer, percussionist, and educator Aidan Gold presents an evening of musical games, improvisation, and participatory performance. These “ludic pieces” use game mechanics such as responding to others’ choices, changing sheet music, musical charades, and placing notes strategically. The program mo…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#aidan-gold-and-friends-musical-game-night",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "3f5ee14536fc3372f6d9",
     "title": "Trivia Night",
     "start": "2026-12-29T19:30:00-08:00",
@@ -2525,6 +1453,22 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#trivia-night",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "83bf0d507e3aaf7ec057",
+    "title": "Aidan Gold & Friends: Musical Game Night!",
+    "start": "2026-12-29T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Chapel Performance Space at Good Shepherd Center",
+    "category": "Comedy",
+    "score": 45,
+    "description": "Composer, percussionist, and educator Aidan Gold presents an evening of musical games, improvisation, and participatory performance. These “ludic pieces” use game mechanics such as responding to others’ choices, changing sheet music, musical charades, and placing notes strategically. The program mo…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#aidan-gold-and-friends-musical-game-night",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2641,6 +1585,22 @@
   },
   {
     "major": false,
+    "id": "92231f6b7c704f55a37d",
+    "title": "Feeding Frenzy!",
+    "start": "2026-12-30T00:00:00-08:00",
+    "city": "gig harbor",
+    "venue": "Gig Harbor",
+    "category": "Community events",
+    "score": 10,
+    "description": "Join Harbor WildWatch for a feeding experience! Watch hermit crabs scramble and Surf Perch race for food during our daily feed! Chat with one of our aquarists or naturalists who care for our resident Salish Sea critters. You may even get the chance to see our octopus grab a snack from their den! Feeding Frenzy is FREE with no RSVP required! If you ",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://harborwildwatch.org/events/feeding-frenzy/",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "13243d3656f8cf53e612",
     "title": "Eastside Coffee Outside",
     "start": "2026-12-30T07:00:00-08:00",
@@ -2661,7 +1621,7 @@
     "title": "Sensory-Friendly Hours",
     "start": "2026-12-30T08:00:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Pacific Science Center",
     "category": "Community events",
     "score": 10,
     "description": "Sensory-Friendly Hours at Pacific Science Center offer learners of all ages with sensory sensitivities a calmer, more accessible environment. Adjusted lighting and sound help create a welcoming and engaging experience.",
@@ -2798,6 +1758,22 @@
     },
     "url": "https://baselocal.com/wa/shoreline/events/#bilingual-toddler-story-time-hora-de-cuentos-biling-e-para-ni-os-peque-os",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "6cf57f3097eb544bdd3f",
+    "title": "Marine Life Center: Open",
+    "start": "2026-12-30T11:00:00-08:00",
+    "city": "gig harbor",
+    "venue": "Gig Harbor",
+    "category": "Community events",
+    "score": 10,
+    "description": "Harbor WildWatch Marine Life Center Experience Gig Harbor’s newest family-friendly activity to learn about marine creatures, habitats, and ways to protect the Salish Sea. Featuring: Aquariums, Touch Tanks, Skull Collection, Interactive Displays & Immersive Kelp Forest Exhibit. FREE ADMISSION – Wednesday – Sunday 11-6pm 3207 Harborview Drive Gig Har",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://harborwildwatch.org/events/mlc-open-257/",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -3089,6 +2065,22 @@
   },
   {
     "major": false,
+    "id": "f42faca35be4a4b66a03",
+    "title": "Bags of Hope",
+    "start": "2026-12-30T18:00:00-08:00",
+    "city": "puyallup",
+    "venue": "Skoolie Foundation, 5520 112th St E, Puyallup",
+    "category": "Community events",
+    "score": 60,
+    "description": "Skoolie Foundation brings community members together to prepare and distribute Bags of Hope, care packages containing food, water, and everyday essentials for families, veterans, individuals, and neighbors experiencing food insecurity. Volunteers help pack bags, organize food and supplies, prepare…\nhttps://baselocal.com/wa/tacoma/events/#bags-of-ho",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#bags-of-hope",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "140bb96d0de15db7df84",
     "title": "Family Storytime",
     "start": "2026-12-30T18:00:00-08:00",
@@ -3217,6 +2209,22 @@
   },
   {
     "major": false,
+    "id": "eac36ae16642a9912fe7",
+    "title": "New Year's Painting Class",
+    "start": "2026-12-30T18:30:00-08:00",
+    "city": "Snohomish",
+    "venue": "Sound to Summit Brewing",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the New Year with a guided painting experience in a relaxed, friendly atmosphere. Step-by-step instruction makes the activity accessible to beginners and experienced artists alike, and all painting supplies are provided. Create a festive artwork celebrating new beginnings, whether you com…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#new-years-painting-class",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "12fa77852c3da9c420b4",
     "title": "Another Castle&#8217;s Amazing Race Tournament",
     "start": "2026-12-30T18:30:00-08:00",
@@ -3261,22 +2269,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/renton/events/#mad-crafty",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "113c2e5bcd7aa449772f",
-    "title": "ANDY COE BAND (2 nights!)",
-    "start": "2026-12-30T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Hidden Hall",
-    "category": "Community events",
-    "score": 10,
-    "description": "Andy Coe Band performs at Hidden Hall.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#andy-coe-band-2-nights",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3357,6 +2349,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#bingo-obscura",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "113c2e5bcd7aa449772f",
+    "title": "ANDY COE BAND (2 nights!)",
+    "start": "2026-12-30T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hidden Hall",
+    "category": "Community events",
+    "score": 10,
+    "description": "Andy Coe Band performs at Hidden Hall.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#andy-coe-band-2-nights",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3729,34 +2737,18 @@
   },
   {
     "major": false,
-    "id": "bb47dc8ac05c87de44ce",
-    "title": "New Year's Eve Viewing Cruise - All Ages | Departing South Lake Union",
-    "start": "2026-12-31T00:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Agc Marina",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy a relaxed, family-friendly evening on the water with views of the Seattle skyline and the annual fireworks show around the Space Needle. Each ticket includes a choice of hot cocoa or hot apple cider, and selfie station opportunities are available. An onboard bar offers additional alcoholic an…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#new-years-eve-viewing-cruise-all-ages-departing-south-lake-union-2",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "c656d80e7dc19dfaabbc",
     "title": "Release - Part One of New Year's Yoga",
     "start": "2026-12-31T09:30:00-08:00",
     "city": "Redmond",
-    "venue": "Eastside, WA",
+    "venue": "Bothell, WA",
     "category": "Community events",
     "score": 10,
     "description": "This yoga workshop offers a chance to pause and reflect on the year that is ending. Through grounding yoga, breathwork, meditation, and guided reflection, participants explore letting go of old patterns, expectations, and stories that no longer need to be carried forward. The practice makes room fo…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#release-part-one-of-new-years-yoga",
+    "url": "https://baselocal.com/wa/bothell/events/#release-part-one-of-new-years-yoga",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3861,14 +2853,14 @@
     "title": "Tai Chi for Stability",
     "start": "2026-12-31T10:30:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Renton, WA",
     "category": "Comedy",
     "score": 45,
     "description": "Learn gentle Tai Chi-inspired movements from a practitioner with 20 years of experience. The movements are designed to support stability and mobility, build core strength, and improve balance. No equipment is needed. The program is free and open to the public.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#tai-chi-for-stability",
+    "url": "https://baselocal.com/wa/renton/events/#tai-chi-for-stability",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3941,7 +2933,7 @@
     "title": "Daybreak Community and Land Tending",
     "start": "2026-12-31T11:00:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Unicorn",
     "category": "Community events",
     "score": 45,
     "description": "Green Seattle Partnership sponsors a restoration work party at Daybreak Star. The activity is open to all. Check the event information for details about what to bring and where to meet.",
@@ -4004,16 +2996,16 @@
     "id": "2c7d9ab22404ad934d97",
     "title": "Vintroverts' New Year's Eve",
     "start": "2026-12-31T12:00:00-08:00",
-    "city": "renton",
-    "venue": "Drum Roll Wine, 911 S 3rd St, Renton",
+    "city": "Renton",
+    "venue": "Drum Roll Wine",
     "category": "Festivals & seasonal events",
     "score": 45,
-    "description": "Celebrate New Year’s Eve at this annual, low-key gathering. Come as you are for a relaxed celebration with no fuss. Attendance is free, and no reservation is required.\nhttps://baselocal.com/wa/tacoma/events/#vintroverts-new-years-eve",
+    "description": "Celebrate New Year’s Eve at this annual, low-key gathering. Come as you are for a relaxed celebration with no fuss. Attendance is free, and no reservation is required.",
     "admission": {
-      "kind": "unknown"
+      "kind": "free"
     },
-    "url": "https://baselocal.com/wa/tacoma/events/#vintroverts-new-years-eve",
-    "source": "South Sound Events public calendar"
+    "url": "https://baselocal.com/wa/renton/events/#vintroverts-new-years-eve",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -4028,7 +3020,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#candyland-family-nye-27",
+    "url": "https://baselocal.com/wa/renton/events/#candyland-family-nye-27",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4069,14 +3061,14 @@
     "title": "Fuel the Community with Rainier Valley Food Bank",
     "start": "2026-12-31T13:30:00-08:00",
     "city": "Seattle",
-    "venue": "ULMS Resource Center",
+    "venue": "Renton, WA",
     "category": "Community events",
     "score": 45,
     "description": "Urban League of Metropolitan Seattle and Rainier Valley Food Bank are collaborating to provide health insurance enrollment assistance, health navigation, and food distribution at the ULMS Resource Center. A survey is available to help identify community needs and inform applications for funding to…",
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#fuel-the-community-with-rainier-valley-food-bank",
+    "url": "https://baselocal.com/wa/renton/events/#fuel-the-community-with-rainier-valley-food-bank",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4092,7 +3084,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#white-winterland-new-years-eve-celebration",
+    "url": "https://baselocal.com/wa/bothell/events/#white-winterland-new-years-eve-celebration",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4124,7 +3116,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#talk-time-english-conversation-class",
+    "url": "https://baselocal.com/wa/renton/events/#talk-time-english-conversation-class",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4140,7 +3132,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#nye-night-market",
+    "url": "https://baselocal.com/wa/renton/events/#nye-night-market",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4225,22 +3217,6 @@
   },
   {
     "major": false,
-    "id": "9277da54735b171cdca5",
-    "title": "Mizzou Tigers (7-5) vs Baylor Bears (6-6) Texas Bowl Watch Party",
-    "start": "2026-12-31T16:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Shawn O'Donnell's American Grill and Irish Pub (Fremont, Seattle)",
-    "category": "Community events",
-    "score": 10,
-    "description": "Watch Mizzou face Baylor in the Kinder’s Texas Bowl at Shawn O’Donnell’s in Fremont. The Tigers and Bears meet for the first time since Mizzou left the Big 12, and this will be their first matchup at a neutral site. Mizzou leads the all-time series 10-4 and is making its 39th bowl appearance, with…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#mizzou-tigers-7-5-vs-baylor-bears-6-6-texas-bowl-watch-party",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "0c1a5fa242209ae676fe",
     "title": "TGA Pickleball",
     "start": "2026-12-31T16:30:00-08:00",
@@ -4269,6 +3245,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#turbo-turkey-improv-and-acting-for-kids-ages-4-6",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9277da54735b171cdca5",
+    "title": "Mizzou Tigers (7-5) vs Baylor Bears (6-6) Texas Bowl Watch Party",
+    "start": "2026-12-31T16:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Shawn O'Donnell's American Grill and Irish Pub (Fremont, Seattle)",
+    "category": "Community events",
+    "score": 10,
+    "description": "Watch Mizzou face Baylor in the Kinder’s Texas Bowl at Shawn O’Donnell’s in Fremont. The Tigers and Bears meet for the first time since Mizzou left the Big 12, and this will be their first matchup at a neutral site. Mizzou leads the all-time series 10-4 and is making its 39th bowl appearance, with…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#mizzou-tigers-7-5-vs-baylor-bears-6-6-texas-bowl-watch-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4332,7 +3324,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#atlantis-nye",
+    "url": "https://baselocal.com/wa/bothell/events/#atlantis-nye",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4341,14 +3333,14 @@
     "title": "Unlimited STREET FOOD (Chaat & Snacks) BUFFET",
     "start": "2026-12-31T17:00:00-08:00",
     "city": "Bellevue",
-    "venue": "Eastside, WA",
+    "venue": "Renton, WA",
     "category": "Community events",
     "score": 10,
     "description": "Enjoy an unlimited selection of snacks, chaat, and tiffins, including Mysore bonda, stuffed mirchi bajji, muntha masala, pani poori, vegetable pakora, medu vada, sooji upma, aloo tikki chaat, papdi chaat, and a small masala tea. The buffet costs $16, with a $10 price for children ages 5 to 12 and f…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#unlimited-street-food-chaat-and-snacks-buffet",
+    "url": "https://baselocal.com/wa/renton/events/#unlimited-street-food-chaat-and-snacks-buffet",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4364,7 +3356,23 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#candyland-family-nye-27-5pm-8pm",
+    "url": "https://baselocal.com/wa/renton/events/#candyland-family-nye-27-5pm-8pm",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "7bf9c485e4f4208430fd",
+    "title": "Ring in 2027 with dinner and live music at Burien Eagles on New Year’s Eve",
+    "start": "2026-12-31T17:00:00-08:00",
+    "city": "Burien",
+    "venue": "Burien Eagles",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate New Year’s Eve with a five-course dinner, live music from Cover Boyz & Midnight, and a midnight balloon drop. The menu includes appetizers, Pacific Coast clam chowder, Caesar salad, surf and turf, and assorted desserts, followed by a champagne toast and chocolates. The celebration is open…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#ring-in-2027-with-dinner-and-live-music-at-burien-eagles-on-new-years-eve",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4380,7 +3388,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#not-so-silent-night-nye-parade",
+    "url": "https://baselocal.com/wa/renton/events/#not-so-silent-night-nye-parade",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4396,23 +3404,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#after-hours-new-years-fishes-2",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "9a73f16d43c403b0f80a",
-    "title": "Ring in the New Year",
-    "start": "2026-12-31T17:30:00-08:00",
-    "city": "Edmonds",
-    "venue": "Salish Sea Brewing Co. Boathouse Taproom",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Celebrate the New Year early with Who's Your Daddy at an East Coast-style celebration at Salish Sea Brewing Co. Boathouse. Enjoy live music and a New Year’s toast before heading home in time for 2027.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#ring-in-the-new-year",
+    "url": "https://baselocal.com/wa/renton/events/#after-hours-new-years-fishes-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4445,6 +3437,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#turbo-turkey-improv-and-acting-for-kids-ages-7-12",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9a73f16d43c403b0f80a",
+    "title": "Ring in the New Year",
+    "start": "2026-12-31T17:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Salish Sea Brewing Co. Boathouse Taproom",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the New Year early with Who's Your Daddy at an East Coast-style celebration at Salish Sea Brewing Co. Boathouse. Enjoy live music and a New Year’s toast before heading home in time for 2027.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#ring-in-the-new-year",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4497,22 +3505,6 @@
   },
   {
     "major": false,
-    "id": "3829c91651a3e1099d13",
-    "title": "Seattle New Years Eve Bar Crawl 2027",
-    "start": "2026-12-31T18:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Ozzie's",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Celebrate the New Year with a lively bar-to-bar adventure through Seattle. The crawl features drink specials, waived cover fees at participating bars, a digital map to help navigate the stops, and live DJs at select venues. A champagne toast and an after-party are also part of the celebration. Part…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#seattle-new-years-eve-bar-crawl-2027",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "ee4b2c3fc5cf844e369b",
     "title": "Crawl 'Til The Ball Falls: Seattle NYE Bar Crawl 2027",
     "start": "2026-12-31T18:00:00-08:00",
@@ -4545,6 +3537,38 @@
   },
   {
     "major": false,
+    "id": "4f20adb3baff2f11b2d7",
+    "title": "🎳 New Year’s Eve Family VIBE at West Seattle Bowl! 🎉",
+    "start": "2026-12-31T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Renton, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with family bowling on glowing VIBE lanes, festive party favors, and a meal to share. Each lane package includes two hours of bowling, shoe rentals, a choice of a 16-inch one-topping pizza or six beef sliders with tots or fries, and a pitcher of soda or juice boxes. Package…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#new-years-eve-family-vibe-at-west-seattle-bowl",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "776f2bddb2529455afdb",
+    "title": "Burning Boat Festival will return to Des Moines Marina on New Year’s Eve",
+    "start": "2026-12-31T18:00:00-08:00",
+    "city": "Des Moines",
+    "venue": "Des Moines Marina",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "At the Des Moines Marina, visitors can write down a hope for 2027 or something they are ready to leave behind and place the note inside a model wooden boat built by Maritime High School. The boat will be set ablaze as part of the festival. Activities include fire pits, s’mores, hot cocoa, food truc…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#burning-boat-festival-will-return-to-des-moines-marina-on-new-years-eve",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "1fee3afcf21f1bb61879",
     "title": "A New York New Year's Eve",
     "start": "2026-12-31T18:00:00-08:00",
@@ -4557,6 +3581,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#a-new-york-new-years-eve",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "1c9a2e0ced38a31bb706",
+    "title": "New Year’s Eve",
+    "start": "2026-12-31T18:00:00-08:00",
+    "city": "Renton",
+    "venue": "Vino at the Landing",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the turn of the year at Vino with live music from Kurt Lindsay and a special menu of holiday dishes, including grilled prawns, halibut, beef short rib, salads, and desserts. A New Year’s Eve wine flight features selected wines, with an exclusive bottle list also available. Dressing up is…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#new-years-eve-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4593,6 +3633,22 @@
   },
   {
     "major": false,
+    "id": "b997cba1e99ce88d95c6",
+    "title": "New Year's Eve Bash",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "gig harbor",
+    "venue": "Ocean5, 5268 Point Fosdick Drive Northwest, Gig Harbor, WA 98335, Gig Harbor",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Ocean5’s New Year’s Eve celebration offers two ways to mark the occasion, with both experiences open to guests 21 and older. Upstairs, a dinner buffet accompanies an interactive dueling piano performance featuring sing-alongs and comedy. Downstairs, The Locals play rock and pop favorites from the ’…\nhttps://baselocal.com/wa/tacoma/events/#new-years",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#new-years-eve-bash",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "a58301321c9e3d3e62a3",
     "title": "Jeopardy! Bar League: Bellevue",
     "start": "2026-12-31T19:00:00-08:00",
@@ -4604,7 +3660,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#jeopardy-bar-league-bellevue",
+    "url": "https://baselocal.com/wa/renton/events/#jeopardy-bar-league-bellevue",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4641,6 +3697,22 @@
   },
   {
     "major": false,
+    "id": "534bb7d59a3fe628e94c",
+    "title": "Lushy NYE 2027 Triple Door Musicquarium 7-10PM",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Triple Door",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve early with Lushy at The Triple Door Musicquarium. There is no cover, and guests are encouraged to dress up.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#lushy-nye-2027-triple-door-musicquarium-7-10pm",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "fa35db71438807b714a0",
     "title": "Eric Blu and the Soul Revue",
     "start": "2026-12-31T19:00:00-08:00",
@@ -4669,6 +3741,70 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#new-years-eve-with-the-long-winters",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "dcd50f69c3c7dd92118f",
+    "title": "Bindaas NYE Party",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "Renton",
+    "venue": "Bindaas Indian Restaurant Sports Bar & Dukaan",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the New Year with a grand buffet, live DJ and dancing, live singing, an open bar, and a photo booth. The evening includes a midnight countdown and toast, with dinner followed by music on the dance floor.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#bindaas-nye-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5b56c7e11b9a2199adf0",
+    "title": "New Years Eve with Justified",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Royal Room",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the transition into the New Year with Justified’s music and dancing at the Royal Room. The evening also features an early performance by the Barton Horufi Trio. The full kitchen and bar menus will be available, including some new items. Each ticket includes a choice of one item from the s…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#new-years-eve-with-justified",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5c8966cb2c81f4e5b5f4",
+    "title": "Walking Papers - New Years Eve, Record Release Show",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "Des Moines",
+    "venue": "The Des Moines Theater",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the opening of The Des Moines Theater and welcome the New Year with Walking Papers as they mark the release of Live On Riverside Drive.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#walking-papers-new-years-eve-record-release-show",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "67c3aba3f743cc8d3950",
+    "title": "NYE Party",
+    "start": "2026-12-31T19:00:00-08:00",
+    "city": "Everett",
+    "venue": "Chinnie's Kitchen",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve at Chinnie’s Kitchen with a party for guests ages 21 and up. Everyone is welcome.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#nye-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4720,7 +3856,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#esoes-new-years-eve-dec-31st-2026-ballroom-meets-salsa-and-bachata",
+    "url": "https://baselocal.com/wa/bothell/events/#esoes-new-years-eve-dec-31st-2026-ballroom-meets-salsa-and-bachata",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4789,6 +3925,22 @@
   },
   {
     "major": false,
+    "id": "56ff65f356eda00fc341",
+    "title": "Fireball New Year's Eve 2027",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Steel Creek, 1114 Broadway, Tacoma, WA 98402, Tacoma",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate New Year’s Eve at Steel Creek with dancing, dinner, drinks, complimentary mechanical bull rides, and Fireball drink specials. The celebration includes a free dance lesson, VIP packages, and a midnight countdown with a Fireball Cinnamon Whisky shot included with each ticket.\nhttps://baselocal.com/wa/tacoma/events/#fireball-new-years-eve-20",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#fireball-new-years-eve-2027",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "41c8860f01feef5b20cd",
     "title": "Souled Out Funk",
     "start": "2026-12-31T20:00:00-08:00",
@@ -4849,22 +4001,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#chris-higgins-2",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "4cb18d3fa8970229790a",
-    "title": "Nite Wave",
-    "start": "2026-12-31T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Nectar Lounge",
-    "category": "Community events",
-    "score": 10,
-    "description": "Celebrate the New Year with a retro party featuring Nite Wave performing 80s New Wave favorites by Duran Duran, The Cure, INXS, Prince, and more. DJ Indica Jones keeps the dance floor moving, with an 80s-themed countdown to midnight. This event is for ages 21 and over.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#nite-wave",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4933,22 +4069,6 @@
   },
   {
     "major": false,
-    "id": "d2ecdd8048a5cfa8a6d7",
-    "title": "NYE Dance Extravaganza @ OmCulture",
-    "start": "2026-12-31T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "OmCulture",
-    "category": "Community events",
-    "score": 10,
-    "description": "An in-person dance event at OmCulture marking New Year’s Eve.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#nye-dance-extravaganza-omculture",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "4f88c21cdd74f41c9353",
     "title": "The Social Queer's 2nd NYE",
     "start": "2026-12-31T20:00:00-08:00",
@@ -4977,6 +4097,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#the-offline-lounge",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "c143c050d63a17b9fcef",
+    "title": "Timewarp NYE 2027: Robo SnowPocalypse",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Time Warp",
+    "category": "Community events",
+    "score": 10,
+    "description": "A party with DJs, a champagne toast, and a chance to dress in silver for the robot overlords.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#timewarp-nye-2027-robo-snowpocalypse",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5029,6 +4165,22 @@
   },
   {
     "major": false,
+    "id": "4cb18d3fa8970229790a",
+    "title": "Nite Wave",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Nectar Lounge",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the New Year with a retro party featuring Nite Wave performing 80s New Wave favorites by Duran Duran, The Cure, INXS, Prince, and more. DJ Indica Jones keeps the dance floor moving, with an 80s-themed countdown to midnight. This event is for ages 21 and over.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#nite-wave",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "6490c084b2ff8f4af27a",
     "title": "Lindstrom and the Limit & Sugar Bones",
     "start": "2026-12-31T20:00:00-08:00",
@@ -5077,6 +4229,22 @@
   },
   {
     "major": false,
+    "id": "d2ecdd8048a5cfa8a6d7",
+    "title": "NYE Dance Extravaganza @ OmCulture",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "OmCulture",
+    "category": "Community events",
+    "score": 10,
+    "description": "An in-person dance event at OmCulture marking New Year’s Eve.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#nye-dance-extravaganza-omculture",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "4043e54a8510fac6cd24",
     "title": "Periscope Collective at The SandBar & Grill",
     "start": "2026-12-31T20:00:00-08:00",
@@ -5084,7 +4252,7 @@
     "venue": "The SandBar & Grill",
     "category": "Live music",
     "score": 50,
-    "description": "Live music by Periscope Collective at The SandBar & Grill in Tacoma.",
+    "description": "Live rock by Periscope Collective at The SandBar & Grill in Tacoma.",
     "admission": {
       "kind": "unknown"
     },
@@ -5174,7 +4342,7 @@
   {
     "major": false,
     "id": "15cb05d6c3483bf5bdd0",
-    "title": "THE MIRROR BALL: A Disco Glam NYE Celebration",
+    "title": "The Mirror Ball: A Disco Glam NYE Celebration",
     "start": "2026-12-31T21:00:00-08:00",
     "city": "Bellevue",
     "venue": "W Bellevue",
@@ -5201,6 +4369,326 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#glamour-masquerade-nye-with-dj-anjna-bollywood-and-south-indian",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "3abe1e7f1a3a19a1d8a6",
+    "title": "CLAKSAARB",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Mercer Island",
+    "venue": "ASA Gathering",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the new year with music by CLAKSAARB, craft cocktails, and the feel of an ultimate house party.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#claksaarb",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9ab8b26bd14c5fbbf8db",
+    "title": "An Evening Between Eras: New Year’s Eve Party",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the transition between eras with a New Year’s Eve gathering at The Nest Rooftop Bar. The evening honors memories made at The Nest while looking toward a new chapter. Guests can enjoy a welcome drink, complimentary coat check, passed bites curated by Executive Chef Chris Ingmire, and music…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#an-evening-between-eras-new-years-eve-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "2a66c900066cfdb6f056",
+    "title": "The Official Neumos & Barboza NYE Party!",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Neumos",
+    "category": "Community events",
+    "score": 10,
+    "description": "Neumos and Barboza present a New Year’s Eve party featuring a balloon drop at midnight. This event is for guests aged 21 and over, and valid ID is required for entry.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#the-official-neumos-and-barboza-nye-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e3bf9adff4681f94030c",
+    "title": "Caliente Countdown",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "PIVOT Dance Emporium",
+    "category": "Outdoor activities & hiking",
+    "score": 45,
+    "description": "Celebrate New Year’s Eve with a salsa and bachata celebration hosted by Seattle Outdoor Dancing at PIVOT Dance Emporium. DJs Lady Dee and DJ Bembe will keep the music going, and dancers of all experience levels are welcome, from seasoned dancers to those stepping onto the floor for the first time.…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#caliente-countdown",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "4fdca9e1bba743a7731a",
+    "title": "VIP New Year's Eve Party",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "W Seattle",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with music across two floors, top DJs, a four-hour prepaid bar, party favors, and a posh countdown at W Seattle.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#vip-new-years-eve-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "fd9b72a5db3acf887d0a",
+    "title": "Markus Schulz",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Q Night Club",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Markus Schulz is an influential electronic music artist whose sound ranges across progressive house, trance, techno, and deeper club styles. With a catalog spanning albums, club anthems, remixes, and collaborations, he has performed at clubs, festivals, and arenas around the world. As the force beh…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#markus-schulz",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f53814c707ce27b4c353",
+    "title": "Storm Large",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle Symphony",
+    "category": "Community events",
+    "score": 10,
+    "description": "Storm Large is a genre-fluid singer with a bold vocal style.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#storm-large",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "2efa6df4788bddbbf7e7",
+    "title": "Slander Insomniac Presents SLANDER SEATTLE NYE",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Lumen Field",
+    "category": "Live music",
+    "score": 45,
+    "description": "Insomniac Presents SLANDER for a New Year’s Eve show at WAMU Theater. The event is for guests 18 and older with valid ID. Optional Amplified Access offers expedited entry, an exclusive viewing space, a dedicated bar, and other concert amenities. Amplified Lounges are also available for groups of 8…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#slander-insomniac-presents-slander-seattle-nye",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "60d57c1c0f805f4d55ca",
+    "title": "2027 Posh W Seattle New Year's Eve Party",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "W Seattle",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "A Posh affair featuring music across two floors, top DJs, a four-hour prepaid bar, party favors, and a posh countdown.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#2027-posh-w-seattle-new-years-eve-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "ab1413ee641c34b01a3f",
+    "title": "Bollywood NYE Party- Level Up 2027 at Ora (21+)",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Ora Nightclub",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with DJ Kazan and Sync Sultan spinning Bollywood, Bhangra, and Top 40 remixes. This 21+ event requires valid ID.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#bollywood-nye-party-level-up-2027-at-ora-21",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "163cced14ff2e8471186",
+    "title": "NEW YEAR'S EVE BOLLYWOOD PARTY | DJ Prashant | Seattle",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "El Corazón",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate with a lively mix of Bollywood, Punjabi, American, and global club hits, including fresh tracks, classics, and DJ Prashant’s mashups and remixes. The party also features Arrjun Singh on the dhol, special dance performances, a midnight countdown, and champagne. Party attire is encouraged,…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#new-years-eve-bollywood-party-dj-prashant-seattle",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b4822930d7625712d25a",
+    "title": "BOLLYWOOD NYE 2027- DJ SATS & GUEST DJ's | SEATTLE",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Origen Seattle",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate New Year’s Eve with DJ Sats and guest DJs at a Bollywood-inspired party featuring Bollywood, Bhangra, Tollywood, and party anthems. The celebration includes a cinematic countdown, a champagne toast at midnight, premium bars, LED glow sticks, and professional photography and videography. T…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#bollywood-nye-2027-dj-sats-and-guest-djs-seattle",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "8d3c3937bba92ded09a0",
+    "title": "Midnight at Studio54",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Collective",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with the energy of 1970s New York, featuring all-inclusive food and beverages, DJ music, dancing, glam-inspired activities, interactive experiences, and other surprises. Guests are encouraged to dress to impress with disco glamour, bold looks, and sequins. This event is for…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#midnight-at-studio54",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d84e6716376fbed11c26",
+    "title": "NYE 2027 AT SARAJEVO NIGHTCLUB SEATTLE",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Sarajevo Nightclub",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate New Year’s Eve at Sarajevo Nightclub in Seattle with a lively dance floor and music by NOTE, ITSTR3NT, and JUNE. The celebration includes a midnight countdown to welcome 2027. Online entry is half off, and early arrival is recommended. The event is 21+ with valid ID.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#nye-2027-at-sarajevo-nightclub-seattle",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "a10f013b39e8766c084e",
+    "title": "EL ULTIMO PERREO NYE 2027",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the last Perreo of 2026 at Cultura Seattle. Ladies receive free admission for a limited period.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#el-ultimo-perreo-nye-2027",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "cd6f037ed8b964f08d4b",
+    "title": "BOLLYWOOD NYE 2027 | DJ SATS | ORIGEN SEATTLE",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Origen Seattle",
+    "category": "Community events",
+    "score": 10,
+    "description": "Dance all night to Bollywood and Tollywood beats spun by DJ Sats at this New Year’s Eve party.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#bollywood-nye-2027-dj-sats-origen-seattle",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "37b573fb8cafbd9bff02",
+    "title": "NYE Karaoke Dance Party",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Hopvine Pub",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate New Year’s Eve at Hopvine Pub with karaoke, dancing, and drinks. Sing favorite songs, enjoy the dance floor, and mark the countdown with a champagne toast at midnight. The celebration is for guests 21 and older, and festive attire is encouraged.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#nye-karaoke-dance-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "ee1ae21ed8ade1f41793",
+    "title": "4THELOVERS",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Provisions",
+    "category": "Community events",
+    "score": 10,
+    "description": "4THELOVERS brings a Seattle R&B experience to Provisions, with DJs Mills and Matondo playing fan favorites, B-sides, and newer music from the genre. The event is 21+ and requires tickets for entry. Capacity is limited.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#4thelovers",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5daabf003cd76a0d6b8d",
+    "title": "Midnight Disco: New Year's Eve @ Stoup Capitol Hill",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Stoup Brewing - Capitol Hill",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the New Year with a disco dance party featuring house, disco, and groovy beats from Seattle DJs Max Mauer and Ronnie Dobbs. Enjoy Stoup brews, a midnight toast, and a countdown to 2027. There is no cover charge or fancy dress code.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#midnight-disco-new-years-eve-stoup-capitol-hill",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "a6408423ad37a72791ce",
+    "title": "NYE Party- Level Up 2027 ft. Dimibo at Ora (21+)",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Ora Nightclub",
+    "category": "Community events",
+    "score": 10,
+    "description": "A New Year’s Eve party featuring Dimibo alongside guest DJs WEB b2b Gotek, Datdamnboy b2b Punchtape, and Aritian. Classically trained on piano and an avid drummer, Dimibo is known for immersive sets that draw on trance and psytrance. His work as part of Abraxis helped bring together psytrance, melo…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#nye-party-level-up-2027-ft-dimibo-at-ora-21",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5333,6 +4821,22 @@
   },
   {
     "major": false,
+    "id": "a299dd657c24b0a67293",
+    "title": "Heather Jones & The Groove Masters at Dawson's Bar & Grill",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Dawson's Bar & Grill",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Heather Jones & The Groove Masters at Dawson's Bar & Grill in Tacoma.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://seattlelivetonight.com/venues/dawsons-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
     "id": "563b5a2286974aeb7a91",
     "title": "New Year's Eve Party at Salish Lodge & Spa 2026",
     "start": "2026-12-31T21:30:00-08:00",
@@ -5349,6 +4853,54 @@
   },
   {
     "major": false,
+    "id": "5e3479399e60f24b329c",
+    "title": "NYE",
+    "start": "2026-12-31T21:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Executive Pacific Hotel",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with Dis Chord in downtown Seattle, with food, music, and a complimentary champagne toast at midnight.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#nye",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "0748c87121ace0d258fa",
+    "title": "The Last Act of 2026- New Year's Eve At Hotel Sorrento",
+    "start": "2026-12-31T21:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Hotel Sorrento",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "A glittering vintage circus atmosphere sets the scene across Top of the Town and the Penthouse at Hotel Sorrento, seven floors above the city. Hosted by Crystyl Jewyl Box, the celebration features entertainment, Champagne, and late-night revelry.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#the-last-act-of-2026-new-years-eve-at-hotel-sorrento",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e693148d5a9db4237c78",
+    "title": "Argosy 21+ New Year's Eve Cruises from Elliot Bay & Lake Union",
+    "start": "2026-12-31T21:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Pier 55",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the new year aboard one of three 21+ cruises, with live DJ music, a complimentary photo booth, and a midnight toast on each voyage. Choose a cruise through Elliott Bay aboard the Spirit of Seattle or Salish Explorer, or sail Lake Union aboard the Lady Mary. Dress to impress and take in vi…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#argosy-21-new-years-eve-cruises-from-elliot-bay-and-lake-union",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "ddbee92f00e04bd334f9",
     "title": "NYE Dinner Cruise",
     "start": "2026-12-31T21:30:00-08:00",
@@ -5361,6 +4913,86 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#nye-dinner-cruise",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "7339e00d68aa9ef9ad2c",
+    "title": "Xtreme Theatresports New Year’s Eve Party",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Unexpected Productions",
+    "category": "Comedy",
+    "score": 60,
+    "description": "Xtreme Theatresports brings a lively improv comedy countdown to Unexpected Productions in Seattle.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#xtreme-theatresports-new-years-eve-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d8cbc61868bf2e05c34e",
+    "title": "NYE PARTY 2027",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Good Bar",
+    "category": "Community events",
+    "score": 10,
+    "description": "Laidback Allure and Kosi are teaming up for an evening of music and cocktails at Good Bar. Kosi and additional DJs will play an open-format mix of hip hop, R&B, dancehall, and afrobeats. Guests are asked to wear all-black attire, and every ticket includes a complimentary glass of champagne to raise…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#nye-party-2027",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "323dab79d53c506cd5de",
+    "title": "Keep It Brut (NYE 2027)",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Good Bar",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the close of 2026 with good music, great cocktails, and a room full of people.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#keep-it-brut-nye-2027",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f49624d45e2e62e0dd54",
+    "title": "Countdown to Midnight NYE Party at Charlotte Restaurant & Lounge",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Lotte Hotel Seattle",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Continue the New Year’s Eve celebration after dinner at Charlotte Restaurant & Lounge, located at Lotte Hotel Seattle. The party welcomes the New Year high above the city.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#countdown-to-midnight-nye-party-at-charlotte-restaurant-and-lounge",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5ce8eeac78759e4155e4",
+    "title": "New Year's Eve at CUT CLUB",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "CUT CLUB",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the new year at CUT CLUB, a steak, oyster and chop house from chef Ethan Stowell. Tables are available for groups of four or six, and each table includes a bottle of champagne. A DJ will spin beneath the disco balls while heavy appetizers, including wagyu sliders, steak skewers, crudo, pr…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#new-years-eve-at-cut-club",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5509,6 +5141,22 @@
   },
   {
     "major": false,
+    "id": "d877c085e799b32a9409",
+    "title": "Space BAR Event and Run/Walk First!",
+    "start": "2027-01-01T10:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Space Bar Wellness",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate Space B.A.R. Wellness’s third anniversary with access to a nonalcoholic mocktail, one raffle ticket, saunas, plunges, and hot tubs for $35. Those who would like to start with a run or walk can check in with owner Andrew before heading out. Regular participants may lead the group on a fami…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#space-bar-event-and-run-walk-first",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "fb0ab0b1cd68f42b4d50",
     "title": "Trotting Into 2027",
     "start": "2027-01-01T11:00:00-08:00",
@@ -5521,6 +5169,38 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/eastside/events/#trotting-into-2027",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "05b002146caa11b5ed77",
+    "title": "Meet Me in the Kitchen: New Year's Day Open House",
+    "start": "2027-01-01T11:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "World In a Dish",
+    "category": "Community events",
+    "score": 45,
+    "description": "Kick off the new year by spending time in the kitchen, sharing good vibes with friends old and new.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#meet-me-in-the-kitchen-new-years-day-open-house",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "88cadcd64c8c75cecaa1",
+    "title": "First Footering Aboot!",
+    "start": "2027-01-01T13:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Settle Inn 1733",
+    "category": "Community events",
+    "score": 10,
+    "description": "Adrian sings Scottish songs in a welcoming pub setting, with beer, gin, and warm hospitality.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#first-footering-aboot-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5573,6 +5253,22 @@
   },
   {
     "major": false,
+    "id": "77a7dca8dc6786dfef01",
+    "title": "First Friday Flash Tattoos, Books, & Vision Boarding",
+    "start": "2027-01-01T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Old Stove Gardens",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy a bookish gathering featuring a mobile bookstore with curated new and used books, surprise “Blind Date with a Book” selections, and book-themed merchandise. Local tattoo artists will offer bookish flash tattoos, and free or donation-based craft supplies will be available for creating a vision…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#first-friday-flash-tattoos-books-and-vision-boarding",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "36bad0ec4e3c12a1bd9c",
     "title": "Espresso 201: Latte Art Workshop with Seattle Coffee Gear",
     "start": "2027-01-01T17:30:00-08:00",
@@ -5585,6 +5281,38 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#espresso-201-latte-art-workshop-with-seattle-coffee-gear",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "1d83fe31b145a9bc2d44",
+    "title": "New Year's Day Latin Dance Celebration Social",
+    "start": "2027-01-01T18:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Edison Square, 5415 South Tacoma Way, Tacoma, WA 98409, Tacoma",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the new year with Latin rhythms, a beginner dance lesson, and social dancing at Edison Square. Hosted by Tatiana, the celebration includes a 30-minute introductory lesson followed by three hours of salsa and bachata dancing, along with bar service and drink specials. All ages and dance le…\nhttps://baselocal.com/wa/tacoma/events/#new-years",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#new-years-day-latin-dance-celebration-social",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "962c283e2d179ab6cc18",
+    "title": "WEEKLIES: Pokemon TCG Standard Tournament",
+    "start": "2027-01-01T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Tabletop Village",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Pokémon Trading Card Game Standard Tournament is listed at Tabletop Village in Seattle.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#weeklies-pokemon-tcg-standard-tournament",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5669,8 +5397,8 @@
   },
   {
     "major": false,
-    "id": "b9e67711f3d59a2d995f",
-    "title": "Funk-a-licious 2027 Dance Party with Blue Velvet Groove",
+    "id": "7ab211fb4a81ac6c69c8",
+    "title": "Blue Velvet Groove",
     "start": "2027-01-01T21:30:00-08:00",
     "city": "Kirkland",
     "venue": "The Lime",
@@ -5680,7 +5408,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#funk-a-licious-2027-dance-party-with-blue-velvet-groove",
+    "url": "https://baselocal.com/wa/eastside/events/#blue-velvet-groove",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5817,14 +5545,14 @@
     "title": "Yoga with Vince",
     "start": "2027-01-02T09:00:00-08:00",
     "city": "Bellevue",
-    "venue": "Eastside, WA",
+    "venue": "Aldersgate United Methodist Church",
     "category": "Community events",
     "score": 10,
     "description": "Explore an accessible approach to yoga with instruction in the tradition of B.K.S. Iyengar, emphasizing precise alignment and key body actions. Step-by-step guidance is layered to suit each student’s experience and abilities, from complete beginners to advanced practitioners. Vince Fratello has bee…",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#yoga-with-vince-2",
+    "url": "https://baselocal.com/wa/eastside/events/#yoga-with-vince",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5925,8 +5653,8 @@
   },
   {
     "major": false,
-    "id": "33752a2840a6c293c032",
-    "title": "Blue Mouse Theatre, Tacoma: Free Family Movie – Teenage Mutant Ninja Turtles - Mutant Mayhem",
+    "id": "989516f6bbdd14a8f136",
+    "title": "Family Movie: Teenage Mutant Ninja Turtles: Mutant Mayhem",
     "start": "2027-01-02T11:00:00-08:00",
     "city": "tacoma",
     "venue": "Blue Mouse Theatre, 2611 N Proctor St, Tacoma, WA 98407, USA",
@@ -6021,6 +5749,22 @@
   },
   {
     "major": false,
+    "id": "3c8313619ac84445c373",
+    "title": "Motions & Patterns: A Children's Planetarium Show!",
+    "start": "2027-01-02T13:00:00-08:00",
+    "city": "lakewood",
+    "venue": "Tacoma, WA, 9401 Farwest Dr SW, Lakewood",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore how the Sun, Moon, and stars move across the sky, why daylight changes with the seasons, and how cultures around the world use stars to tell stories. This live, interactive planetarium presentation includes creating and taking home a constellation and traveling around the world to see diffe…\nhttps://baselocal.com/wa/tacoma/events/#motions-a",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#motions-and-patterns-a-childrens-planetarium-show",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "9a3e0eba51797bcff52f",
     "title": "Motions & Patterns: A Children’s Planetarium Show",
     "start": "2027-01-02T13:00:00-08:00",
@@ -6033,6 +5777,22 @@
       "kind": "unknown"
     },
     "url": "https://piercecollegedome.ludus.com/index.php?sections=events&amp;ludus_mid=101942",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "aaa875f79ed526c3f848",
+    "title": "Prominent Chess Club",
+    "start": "2027-01-02T13:00:00-08:00",
+    "city": "puyallup",
+    "venue": "Puyallup Public Library, 324 S Meridian, Puyallup",
+    "category": "Sports",
+    "score": 45,
+    "description": "Prominent Chess Club welcomes players of all ages and skill levels to enjoy chess, strategy, and community. Play friendly matches, meet fellow chess enthusiasts, sharpen your skills, and learn from others in a welcoming setting that encourages sportsmanship and meaningful connections.\nhttps://baselocal.com/wa/tacoma/events/#prominent-chess-club",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#prominent-chess-club",
     "source": "South Sound Events public calendar"
   },
   {
@@ -6085,8 +5845,8 @@
   },
   {
     "major": false,
-    "id": "1718b66c46cc08c610a5",
-    "title": "Gong Bath Meditation: Immersive Sound Journey",
+    "id": "a1fcb3ebca6f571ca6e2",
+    "title": "Gong Bath Meditation",
     "start": "2027-01-02T16:00:00-08:00",
     "city": "Bothell",
     "venue": "Zen Heart Center",
@@ -6096,7 +5856,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#gong-bath-meditation-immersive-sound-journey",
+    "url": "https://baselocal.com/wa/eastside/events/#gong-bath-meditation",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6137,7 +5897,7 @@
     "title": "BNH Deluxe",
     "start": "2027-01-02T19:00:00-08:00",
     "city": "Bellevue",
-    "venue": "Eastside, WA",
+    "venue": "The Deluxe",
     "category": "Community events",
     "score": 10,
     "description": "BNH Deluxe is the professional name of John Stephen RePass, an American singer, rapper, songwriter, producer, and multi-instrumentalist.",
@@ -6359,6 +6119,38 @@
   },
   {
     "major": false,
+    "id": "17c30793a483e1e5f257",
+    "title": "Puget Sound Pizza Lakewood: Family-Friendly Food & Drink Trivia",
+    "start": "2027-01-03T18:00:00-08:00",
+    "city": "lakewood",
+    "venue": "Puget Sound Pizza, 12924 Pacific Hwy SW, Lakewood, WA 98499, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Every Sunday from 6pm-8pm at our Lakewood location! + Fun prizes 🎁 4 rounds 1st prize each round = something cool & nerdy. 2nd & 3rd Place (Each Round) = 1 of our delicious in-house baked cookies. LAKEWOOD 12924 Pacific Hwy SW Lakewood, WA 98499\nhttps://tockify.com/volcano/detail/5470/1799028000000",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://tockify.com/volcano/detail/5470/1799028000000",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "763fb8c04230ab3ea023",
+    "title": "2026 Holiday Bulk Smash",
+    "start": "2027-01-03T18:00:00-08:00",
+    "city": "Issaquah",
+    "venue": "Bricks & Minifigs Issaquah",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate the holidays with a hands-on LEGO bulk event featuring tables of clean loose pieces, partial sets, and some partly built or near-complete sets from various themes. Each ticket includes after-hours store access for up to two adults and their children, plus a 1-gallon bucket to fill with LE…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#2026-holiday-bulk-smash",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "cbae52f00789c2a1a9dd",
     "title": "Salsa/Bachata",
     "start": "2027-01-03T19:00:00-08:00",
@@ -6423,8 +6215,8 @@
   },
   {
     "major": false,
-    "id": "9485458a8d816c875a1f",
-    "title": "The Herding Cats host Ladies Night!",
+    "id": "6f994cbbdccb76b7c6a6",
+    "title": "Ladies Night",
     "start": "2027-01-03T21:00:00-08:00",
     "city": "Kirkland",
     "venue": "The Lime",
@@ -6434,7 +6226,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#the-herding-cats-host-ladies-night",
+    "url": "https://baselocal.com/wa/eastside/events/#ladies-night-2",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6996,6 +6788,22 @@
     },
     "url": "https://skill-shot.com/event/nwpc-tech-tuesday/2027-01-05/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "3d0c33d90219327f02a0",
+    "title": "Seattle| Прем’єра фільму «Два Різдва, одна Леся»",
+    "start": "2027-01-05T18:50:00-08:00",
+    "city": "Bellevue",
+    "venue": "Cinemark Lincoln Square Cinemas and IMAX",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Fourteen years ago, Lesya chose Oleg over a career as a television star, but she still wonders what might have happened if she had left. Now she runs a handbag shop at a bazaar and has a family life in Bila Tserkva. On Christmas Eve, a mysterious man dressed as Santa gives her a ticket to an altern…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#seattle",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -7625,6 +7433,22 @@
   },
   {
     "major": false,
+    "id": "829643937be93e7d73ff",
+    "title": "Oil Painting Workshop with Yelena Lamm - Florals in Oil",
+    "start": "2027-01-08T10:00:00-08:00",
+    "city": "Woodinville",
+    "venue": "Picket Fence Art Studio",
+    "category": "Community events",
+    "score": 10,
+    "description": "Award-winning artist Yelena Lamm leads a hands-on oil painting workshop dedicated to florals. Through a live demonstration and guided practice, participants paint flowers from life while exploring alla prima techniques, stronger composition, and ways to create cohesive color harmony and confident v…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#oil-painting-workshop-with-yelena-lamm-florals-in-oil",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "e90b020418cb5f5aac23",
     "title": "Story Time for Babies",
     "start": "2027-01-08T10:15:00-08:00",
@@ -7776,7 +7600,7 @@
     "venue": "Prohibition Cellars (Tacoma)",
     "category": "Live music",
     "score": 50,
-    "description": "Live music by James Coates at Prohibition Cellars (Tacoma) in Tacoma.",
+    "description": "Live singer songwriter by James Coates at Prohibition Cellars (Tacoma) in Tacoma.",
     "admission": {
       "kind": "unknown"
     },
@@ -8815,22 +8639,6 @@
   },
   {
     "major": false,
-    "id": "d83a15e507493416e494",
-    "title": "The Moon Spots, Gavin Guss Band, The Rallies at The Valley",
-    "start": "2027-01-15T19:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "The Valley",
-    "category": "Live music",
-    "score": 50,
-    "description": "Live music by The Moon Spots, Gavin Guss Band, The Rallies at The Valley in Tacoma.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://seattlelivetonight.com/venues/the-valley-tacoma/",
-    "source": "Seattle Live Tonight Tacoma"
-  },
-  {
-    "major": false,
     "id": "2106a2d5368e4fa954a6",
     "title": "Johnny Atomic &#038; the Silver Tongued Devils at the Salmon Bay Eagles, Seattle",
     "start": "2027-01-15T20:00:00-08:00",
@@ -8847,6 +8655,24 @@
   },
   {
     "major": false,
+    "id": "d83a15e507493416e494",
+    "title": "The Moon Spots, Gavin Guss Band, The Rallies at The Valley",
+    "start": "2027-01-15T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Valley",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by The Moon Spots, Gavin Guss Band, The Rallies at The Valley in Tacoma.",
+    "admission": {
+      "kind": "paid",
+      "amount": 10.0,
+      "mixed": false
+    },
+    "url": "https://seattlelivetonight.com/venues/the-valley-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
     "id": "93f9e20864898f199795",
     "title": "Serpentfoot at The New Frontier Lounge",
     "start": "2027-01-15T20:00:00-08:00",
@@ -8854,7 +8680,7 @@
     "venue": "The New Frontier Lounge",
     "category": "Live music",
     "score": 50,
-    "description": "Live music by Serpentfoot at The New Frontier Lounge in Tacoma.",
+    "description": "Live psychedelic rock by Serpentfoot at The New Frontier Lounge in Tacoma.",
     "admission": {
       "kind": "paid",
       "amount": 15.0,
@@ -9791,6 +9617,70 @@
       "kind": "unknown"
     },
     "url": "https://southsoundblues.org/event/ssba-blues-showcase-featuring-the-james-lee-murray-band-sumner/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "df28e3d9b1bda4bcb341",
+    "title": "Art Exploration",
+    "start": "2027-01-27T16:00:00-08:00",
+    "city": "orting",
+    "venue": "Orting Multipurpose Center",
+    "category": "Gaming & technology",
+    "score": 45,
+    "description": "Ages: Elementary (6-12), Family, Tweens (9-12). Hands-on fun with science, technology, engineering, art, and math - designed just for kids!\nhttps://piercecounty.libnet.info/event/17676974",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/17676974",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "428027415e71f8e4a65a",
+    "title": "Random Fandom",
+    "start": "2027-01-27T16:00:00-08:00",
+    "city": "gig harbor",
+    "venue": "Gig Harbor, Gig Harbor",
+    "category": "Gaming & technology",
+    "score": 45,
+    "description": "Ages: Elementary (6-12), Family, Tweens (9-12). Celebrate your favorite books, movies, video games, and TV shows with trivia, crafts, and activities. January: Pokémon February: Geronimo Stilton March: Warriors April: Baby-Sitter's Club\nhttps://piercecounty.libnet.info/event/17886739",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/17886739",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "491c62fa6911f736c3d0",
+    "title": "Straw Launchers!",
+    "start": "2027-01-27T16:00:00-08:00",
+    "city": "edgewood",
+    "venue": "Milton/Edgewood, Milton",
+    "category": "Gaming & technology",
+    "score": 45,
+    "description": "Ages: Elementary (6-12), Family, Tweens (9-12). Hands-on fun with science, technology, engineering, art, and math - designed just for kids!\nhttps://piercecounty.libnet.info/event/17912711",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/17912711",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "9a692cb43ff1e38a8a30",
+    "title": "Funky Jazz at the Spar, Tacoma",
+    "start": "2027-01-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Funky Jazz at the Spar, Tacoma</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-16/",
     "source": "South Sound Blues Association"
   },
   {
