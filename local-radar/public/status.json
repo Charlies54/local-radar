@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T15:09:27.809450+00:00",
+  "updated_at": "2026-12-30T22:58:14.280775+00:00",
   "source_count": 29,
-  "events_count": 629,
+  "events_count": 637,
   "errors": [
     "City of Bellevue calendar: HTTPSConnectionPool(host='bellevuewa.gov', port=443): Read timed out. (read timeout=15)",
     "The Spar live music: 403 Client Error: Forbidden for url: https://thespartavern.com/live-music",
@@ -61,7 +61,7 @@
     },
     {
       "name": "BaseLocal Eastside",
-      "events": 518,
+      "events": 539,
       "warnings": []
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "name": "Skill Shot",
-      "events": 68,
+      "events": 23,
       "warnings": []
     },
     {

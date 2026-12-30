@@ -396,7 +396,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#arts-and-crafts-eco-art-through-the-seasons-winter",
+    "url": "https://baselocal.com/wa/renton/events/#arts-and-crafts-eco-art-through-the-seasons-winter",
     "source": "BaseLocal Eastside"
   },
   {
@@ -760,7 +760,7 @@
     "venue": "Another Castle Arcade Edmonds",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>Sign ups at 6:30 starts at 7:00, $5 entry. The first player knocked out gets free entry for next week\\'s tournament. Every player signed up and ACAE adds $1 to […]</p>\\n",
+    "description": "<p>Sign ups at 6:30 starts at 7:00, $5 entry. The first player knocked out gets free entry for next week\\'s tournament. Every player signed up and ACAE adds $1 to the prize pool because more players means more money. Plus three games are on free play all day? All-Ages</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -968,7 +968,7 @@
     "venue": "Shorty&#8217;s",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>New: Shorty’s Clown Town Throw Down Championship Series 2026! No more IFPA points. Instead, the $1 player fee from every tournament will fund an end-of-year prize pot! Series ranking throughout […]</p>\\n",
+    "description": "<p>New: Shorty’s Clown Town Throw Down Championship Series 2026! No more IFPA points. Instead, the $1 player fee from every tournament will fund an end-of-year prize pot! Series ranking throughout the year will qualify players toward an end of year championship playoffs. More details in series TBD. Group matchplay format (subject to change). $5 ent",
     "admission": {
       "kind": "unknown"
     },
@@ -984,7 +984,7 @@
     "venue": "The Triple Knock",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food […]</p>\\n",
+    "description": "<p>Weekly 3x knockout open to all players 21 and up. Head to head matches. $5 buy-in. Registration at 7. Starts at 7:30 There\\'s no kitchen, but you can bring food in.</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -1240,7 +1240,7 @@
     "venue": "Shorty&#8217;s",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up […]</p>\\n",
+    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up time; just be there before the start time and ask for Gus. Starts at 10:30 2-strike Top 2 payout $5 entry</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -1477,14 +1477,14 @@
     "title": "Tai Chi for Stability",
     "start": "2026-12-31T10:30:00-08:00",
     "city": "Seattle",
-    "venue": "Seattle, WA",
+    "venue": "Renton, WA",
     "category": "Comedy",
     "score": 45,
     "description": "Learn gentle Tai Chi-inspired movements from a practitioner with 20 years of experience. The movements are designed to support stability and mobility, build core strength, and improve balance. No equipment is needed. The program is free and open to the public.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#tai-chi-for-stability",
+    "url": "https://baselocal.com/wa/renton/events/#tai-chi-for-stability",
     "source": "BaseLocal Eastside"
   },
   {
@@ -1580,7 +1580,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#daybreak-community-and-land-tending",
+    "url": "https://baselocal.com/wa/renton/events/#daybreak-community-and-land-tending",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2417,8 +2417,8 @@
   },
   {
     "major": false,
-    "id": "5c8966cb2c81f4e5b5f4",
-    "title": "Walking Papers - New Years Eve, Record Release Show",
+    "id": "d56293b1450f63160ae4",
+    "title": "Walking Papers - New Year's Eve Record Release Show",
     "start": "2026-12-31T19:00:00-08:00",
     "city": "Des Moines",
     "venue": "The Des Moines Theater",
@@ -2517,8 +2517,8 @@
   },
   {
     "major": false,
-    "id": "b8b17437148849c3e113",
-    "title": "New Year's Laughing and Singing Eve!",
+    "id": "10548df7629c9463e184",
+    "title": "New Year's Eve",
     "start": "2026-12-31T19:30:00-08:00",
     "city": "Redmond",
     "venue": "SecondStory Repertory",
@@ -2528,7 +2528,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#new-years-laughing-and-singing-eve",
+    "url": "https://baselocal.com/wa/eastside/events/#new-years-eve",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2561,6 +2561,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/bothell/events/#laser-new-years-eve",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b8b17437148849c3e113",
+    "title": "New Year's Laughing and Singing Eve!",
+    "start": "2026-12-31T19:30:00-08:00",
+    "city": "Redmond",
+    "venue": "SecondStory Repertory",
+    "category": "Comedy",
+    "score": 60,
+    "description": "Celebrate the New Year with comedy, familiar improv games, and improvised music inspired by audience suggestions. The show is rated PG-13, though younger guests may attend.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#new-years-laughing-and-singing-eve",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2773,6 +2789,22 @@
   },
   {
     "major": false,
+    "id": "dd197f740b2310de6d4d",
+    "title": "Tacoma Prom NYE",
+    "start": "2026-12-31T20:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Avelon Ballroom",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve with a nostalgic prom-inspired party featuring music, bites, an open bar, a photo booth, dancing, a balloon drop, and a champagne toast. Y2K fashion and throwback hits set the scene, with a prom court crowned during the evening. Tarot and palm readings will also be availabl…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#tacoma-prom-nye",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "ff6c5f4ed25ce9c279fa",
     "title": "Darrell's NYE Karaoke Countdown 2026",
     "start": "2026-12-31T20:00:00-08:00",
@@ -2981,10 +3013,10 @@
   },
   {
     "major": false,
-    "id": "7f3c1a819dcafd7de121",
+    "id": "0d7f34d62b665d1f92bb",
     "title": "Early Birds' East Coast NYE @ Rhubarb",
     "start": "2026-12-31T21:00:00-08:00",
-    "city": "sumner",
+    "city": "tacoma",
     "venue": "Tacoma, WA, 16202 64th St E, Sumner",
     "category": "Community events",
     "score": 10,
@@ -3184,7 +3216,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#slander-insomniac-presents-slander-seattle-nye",
+    "url": "https://baselocal.com/wa/renton/events/#slander-insomniac-presents-slander-seattle-nye",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3621,8 +3653,8 @@
   },
   {
     "major": false,
-    "id": "563b5a2286974aeb7a91",
-    "title": "New Year's Eve Party at Salish Lodge & Spa 2026",
+    "id": "2f7ba555893c4274a592",
+    "title": "New Year's Eve Party",
     "start": "2026-12-31T21:30:00-08:00",
     "city": "Snoqualmie",
     "venue": "Salish Lodge & Spa",
@@ -3632,7 +3664,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#new-years-eve-party-at-salish-lodge-and-spa-2026",
+    "url": "https://baselocal.com/wa/eastside/events/#new-years-eve-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3664,7 +3696,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#the-last-act-of-2026-new-years-eve",
+    "url": "https://baselocal.com/wa/renton/events/#the-last-act-of-2026-new-years-eve",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3989,8 +4021,8 @@
   },
   {
     "major": false,
-    "id": "25a42f7be2879c5089e8",
-    "title": "Gut Check Tournament @ Shoreware Center Kent",
+    "id": "c955224215a28ba29db7",
+    "title": "Gut Check Tournament",
     "start": "2027-01-01T09:00:00-08:00",
     "city": "Kent",
     "venue": "ShoWare Center",
@@ -4000,7 +4032,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#gut-check-tournament-shoreware-center-kent",
+    "url": "https://baselocal.com/wa/renton/events/#gut-check-tournament",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4277,6 +4309,22 @@
   },
   {
     "major": false,
+    "id": "2ba4775ea8b1d9a3782f",
+    "title": "Espresso 201: Latte Art Workshop",
+    "start": "2027-01-01T17:30:00-08:00",
+    "city": "Kirkland",
+    "venue": "Seattle Coffee Gear | Kirkland Urban",
+    "category": "Community events",
+    "score": 10,
+    "description": "Build on your home barista skills in this hands-on latte art workshop for those who already know how to pull espresso shots and steam milk. Practice milk-pouring control and develop the muscle memory to create classic free-pour designs, including a monk’s head, heart, tulip, and rosetta. Staff will…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#espresso-201-latte-art-workshop",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "36bad0ec4e3c12a1bd9c",
     "title": "Espresso 201: Latte Art Workshop with Seattle Coffee Gear",
     "start": "2027-01-01T17:30:00-08:00",
@@ -4485,8 +4533,8 @@
   },
   {
     "major": false,
-    "id": "924830e5d60ce89deb65",
-    "title": "Fridays at LaVida: Salsa & Bachata Social + Classes",
+    "id": "9ae5567c76ed539e2705",
+    "title": "Fridays: Salsa & Bachata Social + Classes",
     "start": "2027-01-01T20:00:00-08:00",
     "city": "Kirkland",
     "venue": "LaVida Dance Studio",
@@ -4496,7 +4544,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#fridays-at-lavida-salsa-and-bachata-social-classes",
+    "url": "https://baselocal.com/wa/eastside/events/#fridays-salsa-and-bachata-social-classes",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4533,6 +4581,22 @@
   },
   {
     "major": false,
+    "id": "924830e5d60ce89deb65",
+    "title": "Fridays at LaVida: Salsa & Bachata Social + Classes",
+    "start": "2027-01-01T20:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "LaVida Dance Studio",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy Bachata and Salsa classes for absolute beginners, advanced beginners, and intermediate dancers, with multiple levels taught at the same time in separate rooms. No partner is needed, and all levels are welcome. The evening continues with a social dance party. Choose from options for the full n…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#fridays-at-lavida-salsa-and-bachata-social-classes",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "1cfbc1da3ac74fc9ce75",
     "title": "Candi Pop!",
     "start": "2027-01-01T21:00:00-08:00",
@@ -4560,7 +4624,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#swayze-80s-dance-party",
+    "url": "https://baselocal.com/wa/renton/events/#swayze-80s-dance-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5196,7 +5260,7 @@
     "venue": "The Sanctuary of the Silver Ball",
     "category": "Gaming & technology",
     "score": 60,
-    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball […]</p>\\n",
+    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball machines alongside our members! Go the NWPC website for more info about the Collective and their different events: https://nwpinballcoll",
     "admission": {
       "kind": "unknown"
     },
@@ -5381,6 +5445,22 @@
   },
   {
     "major": false,
+    "id": "7c5efcf90562ac44582a",
+    "title": "January Opening Reception for 'Take Me Away'!",
+    "start": "2027-01-02T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Alki Arts, West Seattle",
+    "category": "Sports",
+    "score": 45,
+    "description": "Explore paintings by Nina O’Neil, Claudia Meyer-Newman, and Genna Draper, whose work evokes otherworldly beauty and transports viewers to a different place and mood. The opening reception includes light refreshments and an opportunity to talk with the artists about their inspiration and creative pr…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#january-opening-reception-for-take-me-away",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "2bc1256a446bc5b54739",
     "title": "Bring the New Year",
     "start": "2027-01-02T18:00:00-08:00",
@@ -5441,6 +5521,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#bnh-deluxe-bel-red-concert",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "7603e1f55bf6f17cb0ec",
+    "title": "Poly Speed Dating",
+    "start": "2027-01-02T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Gallery Erato",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore better dating habits and connect with others at a poly speed dating event hosted in partnership with Gallery Erato. The event offers an opportunity to meet people outside of dating apps.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#poly-speed-dating",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5538,7 +5634,39 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#ludovic-zamor-liszt-transcriptions",
+    "url": "https://baselocal.com/wa/renton/events/#ludovic-zamor-liszt-transcriptions",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "2ab7c0f546068b04aa2c",
+    "title": "3rd Annual Trio Album Tribute",
+    "start": "2027-01-02T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "The Royal Room",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy local artists paying tribute to Dolly Parton, Emmylou Harris, and Linda Ronstadt’s original TRIO album, celebrated for its heartfelt harmonies and memorable songs. The performance may also feature unreleased tracks from the album sessions.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#3rd-annual-trio-album-tribute",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "189a0d81b0e8a6c8681a",
+    "title": "The Indicted // GRRRizzly // The Disorderlies // FLEAMALE at Slim's Last Chance",
+    "start": "2027-01-02T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Renton, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Indicted, GRRRizzly, The Disorderlies, and FLEAMALE bring a rockin’ good time to Slim’s Last Chance.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#the-indicted-grrrizzly-the-disorderlies-fleamale-at-slims-last-chance",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5604,6 +5732,22 @@
     },
     "url": "https://tockify.com/volcano/detail/7511/1798992000000/1",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "e22756b6940b29c97f9f",
+    "title": "Sunday Miles & Smiles",
+    "start": "2027-01-03T09:00:00-08:00",
+    "city": "Kent",
+    "venue": "Van Doren's Landing Park",
+    "category": "Community events",
+    "score": 45,
+    "description": "Rain City Tri Sisters offers a free weekly women’s community walk or run in South King County. Choose your own pace and distance, with all fitness and experience levels welcome and no pressure to keep up. The gathering also includes post-run stretching, coffee, and conversation.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#sunday-miles-and-smiles",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -5703,22 +5847,6 @@
   },
   {
     "major": false,
-    "id": "3416b125e90e048035bd",
-    "title": "Airport Tavern Matchplay Tournament",
-    "start": "2027-01-03T17:30:00-08:00",
-    "city": "Tacoma",
-    "venue": "Airport Tavern",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Airport Tavern Matchplay Tournament: 1st and 3rd Sunday. IFPA. Tavern pays fee. $10. Registration at 5:15. Starts at 6. 5 rounds matchplay qualifying. Single elimination bracket final</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/airport-tavern-matchplay-tournament-2/2027-01-03/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
     "id": "17c30793a483e1e5f257",
     "title": "Puget Sound Pizza Lakewood: Family-Friendly Food & Drink Trivia",
     "start": "2027-01-03T18:00:00-08:00",
@@ -5763,22 +5891,6 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/acae-sunday-tournament/2027-01-03/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "0274031627a745decaa5",
-    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
-    "start": "2027-01-03T18:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Shorty&#8217;s",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2027-01-03/",
     "source": "Skill Shot"
   },
   {
@@ -5943,8 +6055,8 @@
   },
   {
     "major": false,
-    "id": "17dcbe685eb27131d99c",
-    "title": "Let’s Roam Scavenger Hunt: Beautiful Views of Bellevue",
+    "id": "a84c508ad8143b38d929",
+    "title": "Scavenger Hunt",
     "start": "2027-01-04T00:00:00-08:00",
     "city": "Bellevue",
     "venue": "Bellevue Arts Museum, 510 Bellevue Way NE, Bellevue, 98004, Seattle",
@@ -5954,7 +6066,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#lets-roam-scavenger-hunt-beautiful-views-of-bellevue",
+    "url": "https://baselocal.com/wa/eastside/events/#scavenger-hunt",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6052,22 +6164,6 @@
     },
     "url": "https://baselocal.com/wa/eastside/events/#audition-101-workshop-find-your-spotlight-1st-5th-grade",
     "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "23ff1c3ee09e86db6f3f",
-    "title": "Multiball Mondays",
-    "start": "2027-01-04T17:30:00-08:00",
-    "city": "Woodinville",
-    "venue": "Black Raven Brewery",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Weekly Tournament with rotating formats. A Pingolf series begins on Jan 19th 5:30 Sign ups 6 pm start $5 buy in (for 3 strike format) $10 Buy in (other formats/pingolf) 13+ (almost all-ages)</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/multiball-mondays-2/2027-01-04/",
-    "source": "Skill Shot"
   },
   {
     "major": false,
@@ -6567,8 +6663,8 @@
   },
   {
     "major": false,
-    "id": "3d0c33d90219327f02a0",
-    "title": "Seattle| Прем’єра фільму «Два Різдва, одна Леся»",
+    "id": "f497b96f9d1088fec1cf",
+    "title": "Прем’єра фільму «Два Різдва, одна Леся»",
     "start": "2027-01-05T18:50:00-08:00",
     "city": "Bellevue",
     "venue": "Cinemark Lincoln Square Cinemas and IMAX",
@@ -6578,7 +6674,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#seattle",
+    "url": "https://baselocal.com/wa/eastside/events/#event",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6807,8 +6903,8 @@
   },
   {
     "major": false,
-    "id": "ff61ce030b9d554f55e0",
-    "title": "Drop-in casual meetup at Soul Food Coffeehouse",
+    "id": "7cb9fc293e4ecc6d0701",
+    "title": "Drop-in Casual Meetup",
     "start": "2027-01-06T12:00:00-08:00",
     "city": "Redmond",
     "venue": "SoulFood CoffeeHouse and Fair Trade Emporium",
@@ -6818,7 +6914,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#drop-in-casual-meetup-at-soul-food-coffeehouse",
+    "url": "https://baselocal.com/wa/eastside/events/#drop-in-casual-meetup",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6871,8 +6967,8 @@
   },
   {
     "major": false,
-    "id": "bdddca33936fdce27754",
-    "title": "\"Winter Calm\" In Person Paint And Sip Event Wednesday 7:00 p.m. at Tapster Bellevue",
+    "id": "653ff2d8fc2bdb90eceb",
+    "title": "“Winter Calm” In Person Paint and Sip Event",
     "start": "2027-01-06T19:00:00-08:00",
     "city": "Bellevue",
     "venue": "Tapster Bellevue",
@@ -6882,7 +6978,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#winter-calm-in-person-paint-and-sip-event-wednesday-7-00-p-m-at-tapster-bellevue",
+    "url": "https://baselocal.com/wa/eastside/events/#winter-calm-in-person-paint-and-sip-event",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6941,7 +7037,7 @@
     "title": "Bellydance Classes in Bellevue - All levels",
     "start": "2027-01-06T19:40:00-08:00",
     "city": "Bellevue",
-    "venue": "Eastside, WA",
+    "venue": "NIKA Dance Academy",
     "category": "Community events",
     "score": 10,
     "description": "Explore Middle Eastern dance through a bellydance class for all levels, from beginners to experienced dancers. Learn dance combinations while developing flexibility, coordination, and confidence through movement. Each month features a new combination, with a class video created at the end of the mo…",
@@ -7689,6 +7785,38 @@
   },
   {
     "major": false,
+    "id": "7cf14ebbb97adec69f27",
+    "title": "Westie Eastside on Friday Nights - Erich Kramer",
+    "start": "2027-01-08T19:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Hope United Methodist Church",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy an evening of West Coast Swing with Erich Kramer, with an absolute beginner’s lesson available for those starting out. Choose the lesson or workshop, the dance, or a combination of the workshop and dance. Beginners receive a discount, and masks are optional. The venue is used without any reli…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#westie-eastside-on-friday-nights-erich-kramer",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "03a32106c599dff048aa",
+    "title": "Tomo Nakayama",
+    "start": "2027-01-08T19:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Vision Music Live",
+    "category": "Community events",
+    "score": 10,
+    "description": "Tomo Nakayama’s music moves between intimate indie folk, exuberant synth pop, and cinematic soundtracks.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#tomo-nakayama",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "ac622c70c1b146f10d78",
     "title": "Ana Popovic at Apex Everett",
     "start": "2027-01-08T19:00:00-08:00",
@@ -7702,6 +7830,22 @@
     },
     "url": "https://southsoundblues.org/event/ana-popovic-at-apex-everett/",
     "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "e51a50da49177011d676",
+    "title": "Music BINGO | Dave & Buster's - Bellevue WA - FRI 8p @LeaderboardGames",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Dave & Buster's",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy a Music Bingo game night featuring a mix of song clips. Mark the matching squares on your bingo card as the host plays each song, with prizes for winners and chances to sing and dance along. Play on your phone, with one bingo card per person. Attendance is free.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#music-bingo-dave-and-busters-bellevue-wa-fri-8p-leaderboardgames",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -8026,22 +8170,6 @@
     },
     "url": "https://piercecounty.libnet.info/event/17494868",
     "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "0d6541da3e8ad4830c25",
-    "title": "Howdy Pardner Co-op Pinball Tournament",
-    "start": "2027-01-09T18:30:00-08:00",
-    "city": "Seattle",
-    "venue": "The Sanctuary of the Silver Ball",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>2nd Saturdays at the Northwest Pinball Collective: Teams of 3 or more are created to balance skill levels for the best competition, and on each machine their scores are added together. If you haven\\'t played this format there\\'s really nothing like it. Meet some new people, hype each other up, and maybe learn something new […]</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/howdy-pardner-co-op-pinball-tournament/2027-01-09/",
-    "source": "Skill Shot"
   },
   {
     "major": false,
