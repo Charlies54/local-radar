@@ -1,9 +1,9 @@
 [
   {
     "major": false,
-    "id": "8aca9b1ea0f08a079858",
+    "id": "6664c2955593be1d9a85",
     "title": "Drop-in Winter Crafts",
-    "start": "2026-12-29T00:00:00-08:00",
+    "start": "2026-12-30T00:00:00-08:00",
     "city": "tacoma",
     "venue": "Parkland/Spanaway, 13718 Pacific Ave S, Tacoma, WA 98444, USA",
     "category": "Community events",
@@ -12,888 +12,24 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://piercecounty.libnet.info/event/18126360",
+    "url": "https://piercecounty.libnet.info/event/18126361",
     "source": "South Sound Events public calendar"
   },
   {
     "major": false,
-    "id": "3bf1d7668a4e2f6af82b",
-    "title": "Doggy Slatmill Fun Run",
-    "start": "2026-12-29T09:00:00-08:00",
-    "city": "Redmond",
-    "venue": "Pickles Playland",
+    "id": "04135e0f823866ce6da1",
+    "title": "Words and Pictures: Graphic Storytelling Workshop with Chickaloonies!",
+    "start": "2026-12-30T00:00:00-08:00",
+    "city": "bellevue",
+    "venue": "Bellevue Downtown Association, 100 100th Ave NE",
     "category": "Community events",
     "score": 10,
-    "description": "Dogs of all sizes, ages, and activity levels are welcome to take part in a slatmill fun run. Dogs do not need to attend daycare to participate.",
+    "description": "Express your inner storyteller in this exciting interactive presentation with the creators of the all-ages graphic novel—CHICKALOONIES! Participants will learn how to create stories, make art and learn valuable tools designed to help you convert your voice in your way. For ages 8\\+, all skill levels. Families are encouraged to attend together. Spac",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/bothell/events/#doggy-slatmill-fun-run",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "8d84b1d755611182e304",
-    "title": "Somatic Strength Flow | Shielded Roots Yoga (Tuesdays @ 9 AM)",
-    "start": "2026-12-29T09:00:00-08:00",
-    "city": "Snohomish",
-    "venue": "Shielded Roots Jiu Jitsu",
-    "category": "Community events",
-    "score": 10,
-    "description": "This vinyasa-style class focuses on functional strength and conditioning, building core stability and active muscle engagement for the mats. Led by Jenny Lynn, RYT-500 and founder of Aloha Somatics, the class works with the body’s push-and-pull mechanics to support grappling and resilience in daily…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#somatic-strength-flow-shielded-roots-yoga-tuesdays-9-am",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "36ca598197be4bb78f04",
-    "title": "Chicka Chicka Boom Boom: The Holiday Show",
-    "start": "2026-12-29T10:00:00-08:00",
-    "city": "seattle",
-    "venue": "Seattle Children's Theatre - Charlotte Martin Theatre, 201 Thomas Street",
-    "category": "Festivals & seasonal events",
-    "score": 60,
-    "description": "The ABCs of a wonderful season Chicka Chicka Boom Boom is back at Seattle Children’s Theatre, and this time wrapped in tinsel! Chicka Chicka Boom Boom: The Holiday Show puts a holiday spin on our wildly popular production as the alphabet scrambles to decorate a giant Christmas tree. They string lights, hang ornaments, and sing, dance, and tumble in",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+    "url": "https://www.visitbellevue.com/event/words-and-pictures%3a-graphic-storytelling-workshop-with-chickaloonies!/13422/",
     "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "6cf17e668627e40d43e1",
-    "title": "Ridgecrest Neighborhood Walk",
-    "start": "2026-12-29T10:00:00-08:00",
-    "city": "Shoreline",
-    "venue": "Ridgecrest Elementary School",
-    "category": "Community events",
-    "score": 60,
-    "description": "Enjoy a free, volunteer-led neighborhood walk through nearby parkland and the business district, continuing south to Paramount School Park and returning by way of Hamlin Park. The 3.5-mile route is rated moderate and includes two short, steep hills, with 216 feet of elevation gain. Shoreline commun…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#ridgecrest-neighborhood-walk",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "11b4e5a2d1b2953fa9a2",
-    "title": "Family Story Time",
-    "start": "2026-12-29T10:15:00-08:00",
-    "city": "Seattle",
-    "venue": "Unicorn",
-    "category": "Community events",
-    "score": 45,
-    "description": "Children ages 0–5 and their families can enjoy stories, songs, and engaging learning activities that support literacy, language, and learning while helping families build community. Families of all ages are welcome, though the program is intended for young children and their caregivers. Registratio…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#family-story-time",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "307992f364176508c782",
-    "title": "Story Time for Toddlers",
-    "start": "2026-12-29T10:15:00-08:00",
-    "city": "gig harbor",
-    "venue": "Gig Harbor, 4424 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Wiggles welcome! Join us for stories, songs and fun designed for toddlers. Get ready to move, wiggle and play! This lively story time features short stories, music and movement activities tailored to the energy and curiosity of toddlers. AGE GROUP: | Toddlers (18 months-2 years) https://calendar.piercecountylibrary.org/events?a=Toddlers+%2818+month",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://piercecounty.libnet.info/event/17172968",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "bdc57cf75e67d3c1312e",
-    "title": "Arctic Animal Scavenger Hunt",
-    "start": "2026-12-29T11:00:00-08:00",
-    "city": "bonney lake",
-    "venue": "Bonney Lake, 18501 90th St E, Bonney Lake, WA 98391, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Drop in anytime to enjoy fun, self-guided activities - no schedule, no sign-up, just explore and play! Anytime Activities are self-directed programs you can enjoy at your own pace, on your own time. From scavenger hunts and puzzles to craft stations and interactive displays, these activities are designed to spark curiosity, creativity, and connecti",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://piercecounty.libnet.info/event/15979984",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "5084cc0e9a22ae1b8974",
-    "title": "Northern Lights",
-    "start": "2026-12-29T11:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Camp Burton",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore the beauty of the Northern Lights in a creative, hands-on art workshop offered in English and Spanish. Participants will make colorful Aurora Borealis-inspired artwork using pastels, glitter, and mixed media techniques while learning about this natural display of light. The program is free…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#northern-lights",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "b02041dddd065a1f7d39",
-    "title": "Cozy Winter Storytime",
-    "start": "2026-12-29T11:00:00-08:00",
-    "city": "Snohomish",
-    "venue": "The Enchanted Forest Bookshop",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy winter stories and activities for all ages in a cozy setting. Pajamas, blankets, stuffed animals, and hot cocoa are welcome.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#cozy-winter-storytime",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "9c731abf90e10cc865f3",
-    "title": "Story Time for Preschoolers",
-    "start": "2026-12-29T11:15:00-08:00",
-    "city": "gig harbor",
-    "venue": "Gig Harbor, 4424 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy stories, songs and activities to spark your preschooler’s love of reading. Enjoy fun and engaging stories, songs and early learning activities that help preschoolers build school readiness skills and a lifelong love of reading. AGE GROUP: | Toddlers (18 months-2 years) https://calendar.piercecountylibrary.org/events?a=Toddlers+%2818+months-2+",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://piercecounty.libnet.info/event/17172997",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "cf7abbd137d41d61ddb2",
-    "title": "Silly Goose Scavenger Hunt",
-    "start": "2026-12-29T12:00:00-08:00",
-    "city": "tacoma",
-    "venue": "All Branches, Tacoma",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join us at any branch during open hours between December 1st - 31st for a fun scavenger hunt where 13 silly geese have forgotten to fly south and are hanging around our library! Find all the images, turn the completed scavenger hunt in at the desk, and earn a small prize!\nhttps://tacoma.bibliocommons.com/events/6afcb51b04009d0033892896",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacoma.bibliocommons.com/events/6afcb51b04009d0033892896",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "dae1e4af0222b67aca79",
-    "title": "Winter Craft Days",
-    "start": "2026-12-29T12:00:00-08:00",
-    "city": "kent",
-    "venue": "Greater Kent Historical Society and Museum, 855 E. Smith St",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Looking for a creative way to entertain the kids over winter break? Bring the whole family to the Kent Historical Museum for Winter Craft Days, running Dec. 21–23 and Dec. 26–30 from noon to 3:30 p.m. Drop in once or make a few trips throughout the week for hands-on seasonal crafting inside one of Kent’s historic landmarks. Add this family-friendly",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://visitkent.com/event/winter-craft-days-7/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "18802b65779cf4b68c0d",
-    "title": "Baby Story Time",
-    "start": "2026-12-29T12:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Renton, WA",
-    "category": "Community events",
-    "score": 45,
-    "description": "Babies ages 0–18 months, their caregivers, and families can enjoy stories, songs, and engaging educational activities together. The program supports early learning, literacy, and language development while offering families a chance to build community. Families of all ages are welcome, and the prog…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#baby-story-time",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "2da9698b20dd0212bf8b",
-    "title": "Baby Storytime",
-    "start": "2026-12-29T13:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Fern Hill Branch, Tacoma",
-    "category": "Community events",
-    "score": 10,
-    "description": "Fun for you and your baby with songs, rhymes, stories and movement. For babies and their caregivers. Recommended for ages birth – 18 months. Want to continue the fun at home? View these fun Storytime song and book recommendations here. Baby storytime is approximately 20 minutes long, followed by play time and an opportunity for grownups to connect ",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacoma.bibliocommons.com/events/6ad3fa21035faf0033dd5ffd",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "986b739a2a8df07e7f72",
-    "title": "Fern Hill Library, Tacoma: Baby Storytime",
-    "start": "2026-12-29T13:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Fern Hill Library, 765 S 84th St, Tacoma, WA 98408, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Fun for you and your baby with songs, rhymes, stories and movement. For babies and their caregivers. Recommended for ages birth – 18 months. Want to continue the fun at home? View these fun Storytime song and book recommendations here https://www.tacomalibrary.org/kids/storytime-rhymes-songs/ . Baby storytime is approximately 20 minutes long, follo",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tockify.com/volcano/detail/4000/1798578000000/24",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "ce4426e08785886a3c5a",
-    "title": "Skate the Armory",
-    "start": "2026-12-29T13:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Tacoma Armory, 715 S 11th St",
-    "category": "Community events",
-    "score": 10,
-    "description": "Lace up and roll with us during Sunday Open Skating, held select Sundays each month from 1:00 p.m. – 6:00 pm. Bring your friends, family, or come solo to groove to great music on the largest flat floor in the PNW. It’s a fun, welcoming way to practice your skills or simply enjoy time together. No experience necessary. Skate rentals for youth and ad",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://www.tacomaartslive.org/events/sunday-open-skate/",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "608c392e0b5063fd4e0d",
-    "title": "Winter Break Make Days (Day 3)",
-    "start": "2026-12-29T13:00:00-08:00",
-    "city": "Burien",
-    "venue": "Discover Burien Makerspace",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy an afternoon of making during winter break, with a different project each day using the laser, 3D printers, sewing, and electronics benches. Sign up for one day or all four. All materials are included. For ages 8 to 14, with a maximum of 10 participants per day. The cost is $55 per child per…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#winter-break-make-days-day-3",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "c20b9c3bf0e4dababb25",
-    "title": "Somatic Release & Yin Yoga",
-    "start": "2026-12-29T13:00:00-08:00",
-    "city": "Snohomish",
-    "venue": "Shielded Roots Jiu Jitsu",
-    "category": "Community events",
-    "score": 10,
-    "description": "Enjoy a gentle mid-week reset through intuitive movement, somatic release, joint decompression, and long-held Yin postures. Led by Jenny Lynn, founder of Aloha Somatics and an RYT-500, the session includes her trained service dog Mowgli, who rests on a designated cot off the mats. Bring a dense yog…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#somatic-release-and-yin-yoga",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "5d478ac5c28e917656f2",
-    "title": "Nike + Dragon Designer Showcase",
-    "start": "2026-12-29T14:00:00-08:00",
-    "city": "Kirkland",
-    "venue": "Urban Eyes",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore Nike and Dragon eyewear at Urban Eyes, including performance sunglasses, sport frames, and snow goggles. The team will offer personal fitting and styling assistance.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#nike-dragon-designer-showcase",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "dd55af65007c32072570",
-    "title": "Renton Highlands Writing Group",
-    "start": "2026-12-29T14:00:00-08:00",
-    "city": "Renton",
-    "venue": "Renton Highlands Library",
-    "category": "Community events",
-    "score": 10,
-    "description": "Bring paper and a pen or a laptop to write responses to prompts in this weekly drop-in writing group. Registration is not required.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#renton-highlands-writing-group",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "3509cee5d2d16d0d66bb",
-    "title": "NOAH",
-    "start": "2026-12-29T14:00:00-08:00",
-    "city": "Puyallup",
-    "venue": "Skoolie Foundation",
-    "category": "Community events",
-    "score": 45,
-    "description": "Volunteers are needed for the NOAH Project, which transforms retired school buses into mobile heating and cooling stations for people experiencing homelessness or housing insecurity. The renovated buses are designed to offer a climate-controlled, safe space with cots, solar power, backup generators…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#noah",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "0d680a160970ee08f197",
-    "title": "Beginning Sand Casting Rings - Level 1",
-    "start": "2026-12-29T15:00:00-08:00",
-    "city": "Seattle",
-    "venue": "NW Rockhounds",
-    "category": "Community events",
-    "score": 10,
-    "description": "Led by Micah Hollinger, this beginner-friendly class introduces the equipment, safety practices, materials, and techniques used in sand casting. Participants will shape wax, prepare a sand mold, melt and pour silver, and finish a basic sterling silver ring. No previous experience is needed, and the…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#beginning-sand-casting-rings-level-1",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "de28d9f8ca38e6260ddc",
-    "title": "Silent Reading Party for Kids",
-    "start": "2026-12-29T15:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Renton, WA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Kids ages 5–12 can bring a book to read quietly for an hour and, if they wish, chat with other book lovers. Registration is not required, and the program is free and open to the public.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#silent-reading-party-for-kids",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "76059b72715ddfa1994c",
-    "title": "Kids Make & Build",
-    "start": "2026-12-29T15:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Renton, WA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Children ages 5–12 can bring their creativity and imagination to the library for building, crafting, and creating. All materials are provided, and the program is free and open to the public.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#kids-make-and-build",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "4d3808f43b619d516ed0",
-    "title": "Playdate Fundraiser",
-    "start": "2026-12-29T16:00:00-08:00",
-    "city": "Monroe",
-    "venue": "Jump, Rattle & Roll",
-    "category": "Community events",
-    "score": 10,
-    "description": "Children can bounce, slide, and play for two hours at this playdate fundraiser. Tickets are $12 per child and include one adult, with additional adults costing $3 each. MomCo Woodinville receives 20% of ticket sales to help pay childcare workers who care for children during the group’s twice-monthl…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#playdate-fundraiser",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "48c70d02cd599f620041",
-    "title": "Green Lake Pickleball, Beginner Welcome Courts (Tuesdays)",
-    "start": "2026-12-29T17:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Green Lake East Courts",
-    "category": "Community events",
-    "score": 10,
-    "description": "Green Lake Pickleball offers free Beginner Welcome Courts for beginner and intermediate players to learn and play in a friendly, low-pressure setting. Pickleball Ambassadors can help with basic rules, scoring, and court etiquette. No experience is needed, and players are welcome to drop in on their…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#green-lake-pickleball-beginner-welcome-courts-tuesdays",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "b5682b31d47acf38e86a",
-    "title": "Family Storytime",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Fern Hill Branch, Tacoma",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join us for stories, songs, and other fun learning activities designed to develop language, literacy and social skills in an environment the whole family can enjoy. Storytime is followed by play time and an opportunity for grownups to connect and chat. Want to continue the fun at home? View these fun Storytime song and book recommendations here.\nht",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacoma.bibliocommons.com/events/6ad3fa94035faf0033dd6018",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "81792a54f8bdab560532",
-    "title": "Fern Hill Library, Tacoma: Family Storytime",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Fern Hill Library, 765 S 84th St, Tacoma, WA 98408, USA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join us for stories, songs, and other fun learning activities designed to develop language, literacy and social skills in an environment the whole family can enjoy. Storytime is followed by play time and an opportunity for grownups to connect and chat. Want to continue the fun at home? View these fun Storytime song and book recommendations here htt",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tockify.com/volcano/detail/4009/1798596000000/17",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "e15c417097318e58b0c3",
-    "title": "Your Family Folklore",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "federal way",
-    "venue": "Federal Way 320th Library, 848 S 320th St, Federal Way",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore how family history, memories, local lore, or memorable relatives can inspire larger-than-life characters and stories in fiction. A question-and-answer session will follow the workshop. Sponsored by the Friends of the Federal Way Libraries. For ages 11 and up.\nhttps://baselocal.com/wa/tacoma/events/#your-family-folklore",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/tacoma/events/#your-family-folklore",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "e854086910be94995767",
-    "title": "Trivia Tuesdays",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "Bellevue",
-    "venue": "The Redd Dog (The Redd Dog Bellevue)",
-    "category": "Community events",
-    "score": 10,
-    "description": "Gather a team of four for a battle of wits against other trivia teams, with prizes for the winners. Topics vary each week.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#trivia-tuesdays",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "bace84093a6f29e0bf92",
-    "title": "Purrlates",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Seattle Meowtropolitan",
-    "category": "Community events",
-    "score": 10,
-    "description": "Purrlates is a playful, low-impact Pilates class at a cat café, featuring core-strengthening exercises, balance work, stretching, and mindful movement as resident cats wander and play nearby. The class is designed to support strength, posture, and body awareness in a welcoming setting. No Pilates e…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#purrlates",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "9403c7a1ba8a66a7d1ab",
-    "title": "Stress & Anxiety Relief: Guided Meditation",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "Kent",
-    "venue": "Renton, WA",
-    "category": "Community events",
-    "score": 10,
-    "description": "This guided meditation session offers a simple self-reflection practice for people experiencing stress or anxiety, helping them set aside worries and mental clutter. Beginners are welcome, and no prior experience is needed. The session includes 30 minutes of guided meditation, a brief talk about th…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#stress-and-anxiety-relief-guided-meditation",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "f1cd97cd433f9cfd1f16",
-    "title": "Kacey Evans at El Gaucho Tacoma",
-    "start": "2026-12-29T18:00:00-08:00",
-    "city": "Tacoma",
-    "venue": "El Gaucho Tacoma",
-    "category": "Live music",
-    "score": 50,
-    "description": "Live jazz and blues by Kacey Evans at El Gaucho Tacoma in Tacoma.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://seattlelivetonight.com/venues/el-gaucho-tacoma/",
-    "source": "Seattle Live Tonight Tacoma"
-  },
-  {
-    "major": false,
-    "id": "9857f17cb2020a6161b0",
-    "title": "Matcha & Mingle",
-    "start": "2026-12-29T18:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Vale Matcha & Coffee",
-    "category": "Community events",
-    "score": 10,
-    "description": "Decorate a picture frame and create a keepsake for favorite memories of the year. The experience includes a frame to take home, art and crafting supplies, two drinks of your choice, and light bites. All skill levels are welcome, whether you come with friends, a date, or enjoy some creative time on…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#matcha-and-mingle",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "4961321693d6adf21c0e",
-    "title": "Tuesday Beginner League Night",
-    "start": "2026-12-29T18:30:00-08:00",
-    "city": "Edmonds",
-    "venue": "WhirlyBall Seattle",
-    "category": "Sports",
-    "score": 45,
-    "description": "Beginner League Night offers a friendly introduction to Whirlyball, a five-on-five game that blends lacrosse and basketball in bumper cars. Come on your own or bring a team, and learn how to play. First-time players receive a complimentary 30-minute game and a slice of pizza. Additional games are $…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#tuesday-beginner-league-night",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "96882b4825a2d32d9a02",
-    "title": "Yoga Nidra for the New Year",
-    "start": "2026-12-29T18:30:00-08:00",
-    "city": "Edmonds",
-    "venue": "Meadowdale Clubhouse",
-    "category": "Community events",
-    "score": 10,
-    "description": "Make space for deep rest and renewal with a gently guided Yoga Nidra practice. Resting comfortably between waking and sleep, you can allow your body to relax, your mind to settle, and your nervous system to reset without movement or effort. Bring a mat, two or three blankets, and anything else that…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#yoga-nidra-for-the-new-year",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "22b034d84d3e03053b11",
-    "title": "EWU Night with the Seattle Kraken",
-    "start": "2026-12-29T18:40:00-08:00",
-    "city": "Seattle",
-    "venue": "Climate Pledge Arena",
-    "category": "Community events",
-    "score": 10,
-    "description": "Celebrate EWU while cheering on the Seattle Kraken as they face the Philadelphia Flyers. Each ticket purchased through the EWU offer includes a limited-edition Kraken and EWU long-sleeve T-shirt, and $5 from every ticket supports the EWU Alumni Association.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#ewu-night-with-the-seattle-kraken",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "ab2d6874f18952a05226",
-    "title": "Adult Lacrockey",
-    "start": "2026-12-29T18:45:00-08:00",
-    "city": "Seattle",
-    "venue": "Shoreline, WA",
-    "category": "Sports",
-    "score": 45,
-    "description": "Take part in drop-in play that blends hockey and lacrosse.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#adult-lacrockey",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "4a5b8f587dde11d523db",
-    "title": "Pajama Storytime",
-    "start": "2026-12-29T19:00:00-08:00",
-    "city": "tacoma",
-    "venue": "Tacoma",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join us for an evening of stories, activities, and songs in a LIVE storytime on Zoom for families and children of all ages on Tuesdays at 7:00 pm. Please note: Online registration is required. Please provide an adult's email address when registering. Tacoma Public Library is committed to fostering an inclusive, supportive, and respectful environmen",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacoma.bibliocommons.com/events/6b064f01c225ba002c103ff9",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "8fe85d93efdb18336606",
-    "title": "EVENT: Magic - Star Trek Prerelease",
-    "start": "2026-12-29T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Tabletop Village",
-    "category": "Community events",
-    "score": 10,
-    "description": "Experience the Star Trek-themed Magic: The Gathering set before its official release. Players receive a prerelease pack with six Star Trek Play Boosters, a foil rare or mythic rare, and a spindown life counter to build a deck and play against other participants. The set features characters, starshi…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#event-magic-star-trek-prerelease",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "3558b7ba999ee99cc747",
-    "title": "Pride Tuesdays",
-    "start": "2026-12-29T19:00:00-08:00",
-    "city": "Renton",
-    "venue": "Darren's Studio",
-    "category": "Community events",
-    "score": 45,
-    "description": "Tuesdays bring community gatherings and changing themes, including drag queen karaoke and furry night. Organizations interested in hosting a Tuesday can contact RentonLGBT@gmail.com to coordinate.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#pride-tuesdays",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "dfe54c32c1a4ff18fa70",
-    "title": "MILLER TIME (A Tribute to the Steve Miller Band) with Canadian Bakin",
-    "start": "2026-12-29T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Nectar Lounge",
-    "category": "Community events",
-    "score": 10,
-    "description": "A rock and tribute show featuring MILLER TIME, performing music in tribute to the Steve Miller Band, with Canadian Bakin’ playing hits from the Great White North.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#miller-time-a-tribute-to-the-steve-miller-band-with-canadian-bakin",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "2ac23e46a3f493cca60f",
-    "title": "8-Bit Tuesday Night Weekly",
-    "start": "2026-12-29T19:00:00-08:00",
-    "city": "Renton",
-    "venue": "8 Bit Arcade bar",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Every Tuesday night at the 8-Bit. 3 Strike format unless the tournament director is feeling \"spicy\" Sign ups at 7 Start time at 7:30 Look for updates on Facebook: https://www.facebook.com/8bitarcaderenton</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/8-bit-tuesday-night-weekly-4/2026-12-29/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "ec7e85a6da92ed0a0bc6",
-    "title": "Seattle Thunderbirds vs Edmonton Oil Kings",
-    "start": "2026-12-29T19:05:00-08:00",
-    "city": "Kent",
-    "venue": "accesso Showare Center",
-    "category": "Sports",
-    "score": 45,
-    "description": "The Seattle Thunderbirds take on Alberta’s Edmonton Oil Kings for a lively night of fast-paced hockey at the accesso ShoWare Center.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#seattle-thunderbirds-vs-edmonton-oil-kings",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "0182445168e8a79270a3",
-    "title": "Head in the Clouds Trivia",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Hopvine Pub",
-    "category": "Community events",
-    "score": 45,
-    "description": "Put your trivia knowledge to the test at a weekly night of questions and friendly competition. Teams can enjoy food and drinks in a relaxed, welcoming neighborhood atmosphere shared by regulars, newcomers, and trivia fans. This event is for ages 21 and over.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#head-in-the-clouds-trivia",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "7249bb8b66bea7a7d5e8",
-    "title": "Carlos Dias",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "The Royal Room",
-    "category": "Live music",
-    "score": 45,
-    "description": "Brazilian artist Carlos Dias shares a live music and storytelling performance tracing connections between American jazz and Brazilian music through his personal journey. Featuring voice, guitar, berimbau, pandeiro, and audience interaction, the performance moves among jazz, bossa nova, samba, and o…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#carlos-dias",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "3f5ee14536fc3372f6d9",
-    "title": "Trivia Night",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Lynnwood",
-    "venue": "Dave & Buster's",
-    "category": "Sports",
-    "score": 45,
-    "description": "Take part in an interactive trivia game featuring a competitive mix of questions, including image and music rounds. A live host guides the game, while players use their phones to submit answers and track their standing on the leaderboard. Topics include pop culture, sports, history, science, and mo…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#trivia-night",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "83bf0d507e3aaf7ec057",
-    "title": "Aidan Gold & Friends: Musical Game Night!",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Chapel Performance Space at Good Shepherd Center",
-    "category": "Comedy",
-    "score": 45,
-    "description": "Composer, percussionist, and educator Aidan Gold presents an evening of musical games, improvisation, and participatory performance. These “ludic pieces” use game mechanics such as responding to others’ choices, changing sheet music, musical charades, and placing notes strategically. The program mo…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#aidan-gold-and-friends-musical-game-night",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "720a8d8097c7b4f86937",
-    "title": "Dylan Hughes",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "SeaMonster Lounge",
-    "category": "Community events",
-    "score": 10,
-    "description": "Celebrate Dylan’s 41st birthday with a band described as the best in the land.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#dylan-hughes",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "a022a88102f6673aad52",
-    "title": "Shift Change Tourney",
-    "start": "2026-12-29T19:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Gary&#8217;s Place",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Tuesday at Gary’s Place (West Seattle Arcade) Sign ups at 7:30 Matches start at 8:15 $5 buy in Pot splash 3 strike knockout</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/shift-change-tourney-2/2026-12-29/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "3faa1b3214befeee7ee4",
-    "title": "Lucy Darling",
-    "start": "2026-12-29T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Neptune Theatre",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Carisa Hendrix stars as Lucy Darling, an award-winning performer and charming socialite, in a whimsical winter variety show filled with sharp wit, advice, mischief, and holiday wonders. Trading her classic cocktail for eggnog, Lucy brings her signature charm to the stage, with a special companion a…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#lucy-darling",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "7a081f7656d64b435439",
-    "title": "Drag Queen Bingo! NOW w/ Miss Texas 1988!",
-    "start": "2026-12-29T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Unicorn",
-    "category": "Gaming & technology",
-    "score": 45,
-    "description": "Play free bingo hosted by Miss Texas 1988, with Izzy Access and Fraya Love. The event also features a vintage arcade, audience participation, prizes, games, drinks, and drag queens.",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#drag-queen-bingo-now-w-miss-texas-1988",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "d24ffde726f45d9a1655",
-    "title": "Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien",
-    "start": "2026-12-29T20:00:00-08:00",
-    "city": "Burien",
-    "venue": "Elmer&#8217;s Bar &#038; Grill",
-    "category": "Live music",
-    "score": 50,
-    "description": "<p>Cory Wilds Band Jam Night every Tuesday at Elmer’s Bar and Grill, Burien,  8-11:30 pm</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://southsoundblues.org/event/cory-wilds-band-jam-night-every-tuesday-at-elmers-bar-and-grill-burien-12/",
-    "source": "South Sound Blues Association"
-  },
-  {
-    "major": false,
-    "id": "f7a5eb91c0b1b7b87cc3",
-    "title": "Jupi-Tourney!",
-    "start": "2026-12-29T20:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Jupiter",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>Three Strikes format Sign ups starting at 8:30pm with a 8:45pm start! $5 IFPA points! Hosted by Dwayne!</p>\\n",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://skill-shot.com/event/jupi-tourney-11/2026-12-29/",
-    "source": "Skill Shot"
-  },
-  {
-    "major": false,
-    "id": "53a7761ead362db18603",
-    "title": "Improv Unexpected at Jules Maes in Georgetown",
-    "start": "2026-12-29T21:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Unexpected Productions",
-    "category": "Comedy",
-    "score": 45,
-    "description": "Unexpected Productions brings an improv performance to Georgetown, with cast members creating humorous stories, playful scenes, and songs on the spot from audience suggestions. The event is for guests 21 and older with valid ID. Sales are non-refundable, but purchases will be honored if the event i…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/seattle/events/#improv-unexpected-at-jules-maes-in-georgetown",
-    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -958,6 +94,22 @@
     },
     "url": "https://baselocal.com/wa/renton/events/#wednesday-cheapsk8",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b0fce3f224990c4718fe",
+    "title": "Arctic Animal Scavenger Hunt",
+    "start": "2026-12-30T10:00:00-08:00",
+    "city": "bonney lake",
+    "venue": "Bonney Lake, 18501 90th St E, Bonney Lake, WA 98391, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Drop in anytime to enjoy fun, self-guided activities - no schedule, no sign-up, just explore and play! Anytime Activities are self-directed programs you can enjoy at your own pace, on your own time. From scavenger hunts and puzzles to craft stations and interactive displays, these activities are designed to spark curiosity, creativity, and connecti",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/15979985",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -1086,6 +238,22 @@
     },
     "url": "https://baselocal.com/wa/shoreline/events/#bilingual-toddler-story-time-hora-de-cuentos-biling-e-para-ni-os-peque-os",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5ab57168dd6addd9ede6",
+    "title": "Chicka Chicka Boom Boom: The Holiday Show",
+    "start": "2026-12-30T11:00:00-08:00",
+    "city": "seattle",
+    "venue": "Seattle Children's Theatre - Charlotte Martin Theatre, 201 Thomas Street",
+    "category": "Festivals & seasonal events",
+    "score": 60,
+    "description": "The ABCs of a wonderful season Chicka Chicka Boom Boom is back at Seattle Children’s Theatre, and this time wrapped in tinsel! Chicka Chicka Boom Boom: The Holiday Show puts a holiday spin on our wildly popular production as the alphabet scrambles to decorate a giant Christmas tree. They string lights, hang ornaments, and sing, dance, and tumble in",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -2072,12 +1240,28 @@
     "venue": "Shorty&#8217;s",
     "category": "Gaming & technology",
     "score": 50,
-    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up time; just be there before the start time and ask for Gus. Starts at 10:30 2-strike Top 2 payout $5 entry</p>\\n",
+    "description": "<p>The second tournament of the night at Shorty\\'s - you don\\'t have to play in the earlier tournament to enter the Revenge tourney. Note: there is no specific sign up […]</p>\\n",
     "admission": {
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/revenge-of-the-clowns/2026-12-30/",
     "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "445251ccfd992091b8ef",
+    "title": "Drop-in Winter Crafts",
+    "start": "2026-12-31T00:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Parkland/Spanaway, 13718 Pacific Ave S, Tacoma, WA 98444, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Drop in anytime to enjoy fun, self-guided activities - no schedule, no sign-up, just explore and play! Anytime Activities are self-directed programs you can enjoy at your own pace, on your own time. Stop in during winter break to enjoy activities designed to spark curiosity, creativity, and connection - no registration or staff assistance required.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/18126362",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -2225,22 +1409,6 @@
   },
   {
     "major": false,
-    "id": "4e702ba6b845a8c35f17",
-    "title": "New Year's Eve 9-Pin No-Tap Tournament at West Seattle Bowl!",
-    "start": "2026-12-31T10:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Renton, WA",
-    "category": "Community events",
-    "score": 10,
-    "description": "Celebrate the end of the year with a 9-Pin No-Tap bowling tournament. Bowl five games, with the lowest game dropped. The entry fee is $75 per person, and participation is limited to 72 bowlers. The prize fund is $3,200 if all 72 spots are filled. Handicap is 90% of 240, and Bloody Mary and mimosa s…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#new-years-eve-9-pin-no-tap-tournament-at-west-seattle-bowl",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "5441045ee419e7daa05e",
     "title": "Fossil Finders | It's About Time - Noon Year's Eve Party!",
     "start": "2026-12-31T10:00:00-08:00",
@@ -2253,6 +1421,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#fossil-finders-its-about-time-noon-years-eve-party",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "4e702ba6b845a8c35f17",
+    "title": "New Year's Eve 9-Pin No-Tap Tournament at West Seattle Bowl!",
+    "start": "2026-12-31T10:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Renton, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the end of the year with a 9-Pin No-Tap bowling tournament. Bowl five games, with the lowest game dropped. The entry fee is $75 per person, and participation is limited to 72 bowlers. The prize fund is $3,200 if all 72 spots are filled. Handicap is 90% of 240, and Bloody Mary and mimosa s…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#new-years-eve-9-pin-no-tap-tournament-at-west-seattle-bowl",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2318,6 +1502,22 @@
     },
     "url": "https://baselocal.com/wa/shoreline/events/#wander-littles",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "a69a17c62b6d68d2faca",
+    "title": "Arctic Animal Scavenger Hunt",
+    "start": "2026-12-31T11:00:00-08:00",
+    "city": "bonney lake",
+    "venue": "Bonney Lake, 18501 90th St E, Bonney Lake, WA 98391, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Drop in anytime to enjoy fun, self-guided activities - no schedule, no sign-up, just explore and play! Anytime Activities are self-directed programs you can enjoy at your own pace, on your own time. From scavenger hunts and puzzles to craft stations and interactive displays, these activities are designed to spark curiosity, creativity, and connecti",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/15979986",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -2593,18 +1793,18 @@
   },
   {
     "major": false,
-    "id": "9944b54e43c127ef259b",
-    "title": "New Year's Eve at Dave & Buster's - Tickets",
+    "id": "f214a4522c50222ce01f",
+    "title": "New Year's Eve",
     "start": "2026-12-31T16:00:00-08:00",
     "city": "auburn",
     "venue": "Dave & Buster's Auburn, 1101 Outlet Collection Dr, Auburn",
     "category": "Gaming & technology",
     "score": 45,
-    "description": "Celebrate New Year’s Eve with arcade games, great food, and family fun, or enjoy a late-night countdown to 2027 at Dave & Buster’s in Auburn.\nhttps://baselocal.com/wa/tacoma/events/#new-years-eve-at-dave-and-busters-tickets",
+    "description": "Celebrate New Year’s Eve with arcade games, great food, and family fun, or enjoy a late-night countdown to 2027 at Dave & Buster’s in Auburn.\nhttps://baselocal.com/wa/tacoma/events/#new-years-eve",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/tacoma/events/#new-years-eve-at-dave-and-busters-tickets",
+    "url": "https://baselocal.com/wa/tacoma/events/#new-years-eve",
     "source": "South Sound Events public calendar"
   },
   {
@@ -2881,6 +2081,22 @@
   },
   {
     "major": false,
+    "id": "cabbc577b91da17df3b9",
+    "title": "Burning Boat Festival",
+    "start": "2026-12-31T18:00:00-08:00",
+    "city": "Des Moines",
+    "venue": "Des Moines Marina",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "At the Des Moines Marina, visitors can write down a hope for 2027 or something they are ready to leave behind and place the note inside a model wooden boat built by Maritime High School. The boat will be set ablaze as part of the festival. Activities include fire pits, s’mores, hot cocoa, food truc…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#burning-boat-festival",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "44e8477e308df4c93f9c",
     "title": "New Years Eve Kick Off Celebration",
     "start": "2026-12-31T18:00:00-08:00",
@@ -2961,8 +2177,8 @@
   },
   {
     "major": false,
-    "id": "ee4b2c3fc5cf844e369b",
-    "title": "Crawl 'Til The Ball Falls: Seattle NYE Bar Crawl 2027",
+    "id": "199597a6a339c6b8558e",
+    "title": "Crawl 'Til the Ball Falls",
     "start": "2026-12-31T18:00:00-08:00",
     "city": "Seattle",
     "venue": "SPIN Seattle",
@@ -2972,7 +2188,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#crawl-til-the-ball-falls-seattle-nye-bar-crawl-2027",
+    "url": "https://baselocal.com/wa/seattle/events/#crawl-til-the-ball-falls",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2989,22 +2205,6 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/seattle/events/#moulin-rouge-sing-along",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "cabbc577b91da17df3b9",
-    "title": "Burning Boat Festival",
-    "start": "2026-12-31T18:00:00-08:00",
-    "city": "Des Moines",
-    "venue": "Des Moines Marina",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "At the Des Moines Marina, visitors can write down a hope for 2027 or something they are ready to leave behind and place the note inside a model wooden boat built by Maritime High School. The boat will be set ablaze as part of the festival. Activities include fire pits, s’mores, hot cocoa, food truc…",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#burning-boat-festival",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3153,8 +2353,8 @@
   },
   {
     "major": false,
-    "id": "534bb7d59a3fe628e94c",
-    "title": "Lushy NYE 2027 Triple Door Musicquarium 7-10PM",
+    "id": "4d01b8bcc0c0f41b98cf",
+    "title": "Lushy NYE 2027",
     "start": "2026-12-31T19:00:00-08:00",
     "city": "Seattle",
     "venue": "The Triple Door",
@@ -3164,7 +2364,7 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#lushy-nye-2027-triple-door-musicquarium-7-10pm",
+    "url": "https://baselocal.com/wa/seattle/events/#lushy-nye-2027",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3781,6 +2981,22 @@
   },
   {
     "major": false,
+    "id": "7f3c1a819dcafd7de121",
+    "title": "Early Birds' East Coast NYE @ Rhubarb",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "sumner",
+    "venue": "Tacoma, WA, 16202 64th St E, Sumner",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate New Year’s Eve on East Coast time at Rhubarb, with a Times Square ball drop at 9 p.m. and an early finish. It’s geared toward families with kids and early birds who can’t stay up until midnight. Bubbly will be provided for both children and adults.\nhttps://baselocal.com/wa/tacoma/events/#early-birds-east-coast-nye-rhubarb",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#early-birds-east-coast-nye-rhubarb",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "d5c2363561ce5256c150",
     "title": "Souled Out Funk & The Funkafize Horns at McMenamin’s Anderson School NYE",
     "start": "2026-12-31T21:00:00-08:00",
@@ -4005,6 +3221,22 @@
   },
   {
     "major": false,
+    "id": "232a719725a691562749",
+    "title": "CROSSFADER NYE at MONKEY LOFT",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Monkey Loft",
+    "category": "Community events",
+    "score": 10,
+    "description": "Crossfader brings together house, disco, techno, hip-hop, breakbeats, drum'n'bass, and jungle at Monkey Loft.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#crossfader-nye-at-monkey-loft",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "163cced14ff2e8471186",
     "title": "NEW YEAR'S EVE BOLLYWOOD PARTY | DJ Prashant | Seattle",
     "start": "2026-12-31T21:00:00-08:00",
@@ -4193,22 +3425,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/renton/events/#new-years-eve-all-you-can-bowl-party",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "232a719725a691562749",
-    "title": "CROSSFADER NYE at MONKEY LOFT",
-    "start": "2026-12-31T21:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Monkey Loft",
-    "category": "Community events",
-    "score": 10,
-    "description": "Crossfader brings together house, disco, techno, hip-hop, breakbeats, drum'n'bass, and jungle at Monkey Loft.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#crossfader-nye-at-monkey-loft",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4437,8 +3653,8 @@
   },
   {
     "major": false,
-    "id": "0748c87121ace0d258fa",
-    "title": "The Last Act of 2026- New Year's Eve At Hotel Sorrento",
+    "id": "c2a02a528d8c5983f826",
+    "title": "The Last Act of 2026 – New Year's Eve",
     "start": "2026-12-31T21:30:00-08:00",
     "city": "Seattle",
     "venue": "Hotel Sorrento",
@@ -4448,13 +3664,13 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#the-last-act-of-2026-new-years-eve-at-hotel-sorrento",
+    "url": "https://baselocal.com/wa/seattle/events/#the-last-act-of-2026-new-years-eve",
     "source": "BaseLocal Eastside"
   },
   {
     "major": false,
-    "id": "e693148d5a9db4237c78",
-    "title": "Argosy 21+ New Year's Eve Cruises from Elliot Bay & Lake Union",
+    "id": "ff0677f24130c1d11998",
+    "title": "New Year's Eve Cruises",
     "start": "2026-12-31T21:30:00-08:00",
     "city": "Seattle",
     "venue": "Pier 55",
@@ -4464,7 +3680,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/seattle/events/#argosy-21-new-years-eve-cruises-from-elliot-bay-and-lake-union",
+    "url": "https://baselocal.com/wa/seattle/events/#new-years-eve-cruises",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4501,6 +3717,22 @@
   },
   {
     "major": false,
+    "id": "f49624d45e2e62e0dd54",
+    "title": "Countdown to Midnight NYE Party at Charlotte Restaurant & Lounge",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Lotte Hotel Seattle",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Continue the New Year’s Eve celebration after dinner at Charlotte Restaurant & Lounge, located at Lotte Hotel Seattle. The party welcomes the New Year high above the city.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#countdown-to-midnight-nye-party-at-charlotte-restaurant-and-lounge",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "7339e00d68aa9ef9ad2c",
     "title": "Xtreme Theatresports New Year’s Eve Party",
     "start": "2026-12-31T22:00:00-08:00",
@@ -4533,6 +3765,22 @@
   },
   {
     "major": false,
+    "id": "a1708d5fe70b3c008dde",
+    "title": "The Big Ballard Ball Drop New Year's Eve Comedy Celebration",
+    "start": "2026-12-31T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Old Stove Brewing Co - Gardens",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Mockingbird Comedy is celebrating New Year’s Eve with a comedy party at Old Stove - Gardens in Ballard, sending 2026 off in style.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#the-big-ballard-ball-drop-new-years-eve-comedy-celebration",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "323dab79d53c506cd5de",
     "title": "Keep It Brut (NYE 2027)",
     "start": "2026-12-31T22:00:00-08:00",
@@ -4549,18 +3797,18 @@
   },
   {
     "major": false,
-    "id": "f49624d45e2e62e0dd54",
-    "title": "Countdown to Midnight NYE Party at Charlotte Restaurant & Lounge",
+    "id": "684bd4bd814a9bf3bf4d",
+    "title": "Blue Year's Eve",
     "start": "2026-12-31T22:00:00-08:00",
     "city": "Seattle",
-    "venue": "Lotte Hotel Seattle",
+    "venue": "CSz Seattle - Home of ComedySportz",
     "category": "Festivals & seasonal events",
     "score": 45,
-    "description": "Continue the New Year’s Eve celebration after dinner at Charlotte Restaurant & Lounge, located at Lotte Hotel Seattle. The party welcomes the New Year high above the city.",
+    "description": "Celebrate New Year’s Eve with adults-only outrageous comedy, a champagne toast, food, and dancing. This celebration is for guests 21 and older.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#countdown-to-midnight-nye-party-at-charlotte-restaurant-and-lounge",
+    "url": "https://baselocal.com/wa/seattle/events/#blue-years-eve",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4577,22 +3825,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#new-years-eve-at-cut-club",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "a1708d5fe70b3c008dde",
-    "title": "The Big Ballard Ball Drop New Year's Eve Comedy Celebration",
-    "start": "2026-12-31T22:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Old Stove Brewing Co - Gardens",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Mockingbird Comedy is celebrating New Year’s Eve with a comedy party at Old Stove - Gardens in Ballard, sending 2026 off in style.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#the-big-ballard-ball-drop-new-years-eve-comedy-celebration",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4901,22 +4133,6 @@
   },
   {
     "major": false,
-    "id": "a34fc010e218c7e3198c",
-    "title": "20th Annual Polar Bear Plunge",
-    "start": "2027-01-01T13:00:00-08:00",
-    "city": "Edmonds",
-    "venue": "Daphnes Bar",
-    "category": "Community events",
-    "score": 10,
-    "description": "Members of the Edmonds Uplift Society gather at Daphne’s and walk down Main Street to Brackett’s Landing for the 20th annual plunge into the Sound. Everyone is welcome to take part.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#20th-annual-polar-bear-plunge",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "8c07079de4e19fec27f2",
     "title": "16th Annual Ballard Elks Pledge or Plunge",
     "start": "2027-01-01T13:00:00-08:00",
@@ -4929,6 +4145,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#16th-annual-ballard-elks-pledge-or-plunge",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "a34fc010e218c7e3198c",
+    "title": "20th Annual Polar Bear Plunge",
+    "start": "2027-01-01T13:00:00-08:00",
+    "city": "Edmonds",
+    "venue": "Daphnes Bar",
+    "category": "Community events",
+    "score": 10,
+    "description": "Members of the Edmonds Uplift Society gather at Daphne’s and walk down Main Street to Brackett’s Landing for the 20th annual plunge into the Sound. Everyone is welcome to take part.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#20th-annual-polar-bear-plunge",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5365,6 +4597,54 @@
   },
   {
     "major": false,
+    "id": "efc887441edb27f08e3f",
+    "title": "Cuff Presents: Essex",
+    "start": "2027-01-01T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Cuff Complex",
+    "category": "Community events",
+    "score": 10,
+    "description": "Essex Martin, a Black queer open-format DJ and resident DJ at Queer Bar, brings a genre-spanning selection to The Cuff Complex. His sets move between hip-hop, R&B, reggaeton, pop, disco, house, and Afrobeats, blending familiar favorites with new discoveries. Known for reading the room and choosing…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#cuff-presents-essex",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "7fcd1a07580ac1cf607d",
+    "title": "Resolutions are so 2000s Rave at Ora (Level One 18+)",
+    "start": "2027-01-01T22:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Ora Nightclub",
+    "category": "Community events",
+    "score": 10,
+    "description": "A 2000s throwback night featuring pop hits and sing-alongs, with Y2K-inspired outfits encouraged. This event is for guests 18 and older, and valid ID is required.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#resolutions-are-so-2000s-rave-at-ora-level-one-18",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "943752ffe58bf5b5e7b1",
+    "title": "Fly Friday January 2027 New Years Day Edition",
+    "start": "2027-01-01T22:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Reverie Ballroom",
+    "category": "Community events",
+    "score": 10,
+    "description": "Fly Friday is Seattle’s longest-running Kizomba social, featuring music by DJ Farenji and an evening of dancing and fun vibes. Celebrate Seattle’s premier Kizomba night at Reverie Ballroom, and enjoy an occasion to dress up and dance.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#fly-friday-january-2027-new-years-day-edition",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "1f3f6960bf1af19891c1",
     "title": "COMMIT",
     "start": "2027-01-02T00:00:00-08:00",
@@ -5653,6 +4933,38 @@
   },
   {
     "major": false,
+    "id": "b2e7ab70e006f498a59c",
+    "title": "Sailing Shore School",
+    "start": "2027-01-02T10:00:00-08:00",
+    "city": "Seattle",
+    "venue": "WeWork Space (Lake Union)",
+    "category": "Community events",
+    "score": 10,
+    "description": "Learn the fundamentals of sailing in this interactive course, covering boat terminology, points of sail, and basic sailing theory. The course includes a CWB Sailing Primer and can be taken on its own or as part of the SailNOW! or US Sailing Basic Keelboat Certification courses.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#sailing-shore-school",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f89dbf78ccefbd7feb80",
+    "title": "Tea Bar: The World in White Teas",
+    "start": "2027-01-02T10:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Friday Afternoon",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore white teas at this free educational tea event. Time slots are available to help manage attendance at the small tea house, and attendees receive 20% off during their visit.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#tea-bar-the-world-in-white-teas",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "00e7f966dfbce8fca91d",
     "title": "Inner Wisdom Fairs",
     "start": "2027-01-02T10:00:00-08:00",
@@ -5681,22 +4993,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#stiltskin-yarn-and-fiber-trunk-show",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "f89dbf78ccefbd7feb80",
-    "title": "Tea Bar: The World in White Teas",
-    "start": "2027-01-02T10:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Friday Afternoon",
-    "category": "Community events",
-    "score": 10,
-    "description": "Explore white teas at this free educational tea event. Time slots are available to help manage attendance at the small tea house, and attendees receive 20% off during their visit.",
-    "admission": {
-      "kind": "free"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#tea-bar-the-world-in-white-teas",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5749,6 +5045,22 @@
   },
   {
     "major": false,
+    "id": "e199ecae5cb1a28c8eaf",
+    "title": "Family Storytime",
+    "start": "2027-01-02T11:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Moore Branch, Tacoma",
+    "category": "Community events",
+    "score": 10,
+    "description": "Join us for stories, songs, and other fun learning activities designed to develop language, literacy and social skills in an environment the whole family can enjoy. Storytime is followed by play time and an opportunity for grownups to connect and chat. Want to continue the fun at home? View these fun Storytime song and book recommendations here.\nht",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://tacoma.bibliocommons.com/events/6b347245c3c08a00336fa768",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "30c746f321ac8ae47746",
     "title": "Monarch Diaper Bank at the Children’s Museum of Tacoma",
     "start": "2027-01-02T11:00:00-08:00",
@@ -5762,6 +5074,22 @@
     },
     "url": "https://greentrike.org/event/monarch-diaper-bank-at-the-childrens-museum-of-tacoma/2027-01-02",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "7b0ba8cf089c97d053d4",
+    "title": "The Studio at SAM: Printmaking",
+    "start": "2027-01-02T11:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle Art Museum",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore an open studio on the museum’s fourth floor, where visitors can watch artists at work, ask questions, and make art alongside them in the print shop. The space also offers music, artist talks, family activities, hands-on artmaking, and a lounge. As artists and visitors create throughout the…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#the-studio-at-sam-printmaking",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -5868,7 +5196,7 @@
     "venue": "The Sanctuary of the Silver Ball",
     "category": "Gaming & technology",
     "score": 60,
-    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball machines alongside our members! Go the NWPC website for more info about the Collective and their different events: https://nwpinballcoll",
+    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball […]</p>\\n",
     "admission": {
       "kind": "unknown"
     },
@@ -6327,6 +5655,38 @@
   },
   {
     "major": false,
+    "id": "46be844804a64e6fcb6a",
+    "title": "Step Into History: Guided Tours",
+    "start": "2027-01-03T13:00:00-08:00",
+    "city": "steilacoom",
+    "venue": "Fort Steilacoom Museum, 9601 Steilacoom Blvd SW, Lakewood",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore four historic buildings at Fort Steilacoom Museum and learn about the first U.S. Army post in Puget Sound. Visitors can walk the same floors once used by U.S. Civil War soldiers. Family admission is capped at $10 for up to six people, and active-duty personnel may visit for free through the…\nhttps://baselocal.com/wa/tacoma/events/#step-into",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#step-into-history-guided-tours",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "db36d1f33c8aca576984",
+    "title": "Tour Historic Fort Steilacoom museum",
+    "start": "2027-01-03T13:00:00-08:00",
+    "city": "steilacoom",
+    "venue": "Historic Fort Steilacoom, 9601 Steilacoom Boulevard Southwest, Lakewood, WA 98498, Lakewood",
+    "category": "Community events",
+    "score": 45,
+    "description": "Explore military and civilian life at Historic Fort Steilacoom, where museum interpreters share stories of the soldiers, officers, families, workers, and community members who shaped daily life at the post from 1849 to 1868. The museum recognizes the Coast Salish Peoples, whose traditional lands in…\nhttps://baselocal.com/wa/tacoma/events/#tour-hist",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/tacoma/events/#tour-historic-fort-steilacoom-museum",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "13a45eb935b9720d66fc",
     "title": "Cafe Classics Workshop with Seattle Coffee Gear",
     "start": "2027-01-03T14:00:00-08:00",
@@ -6340,6 +5700,22 @@
     },
     "url": "https://baselocal.com/wa/eastside/events/#cafe-classics-workshop-with-seattle-coffee-gear",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "3416b125e90e048035bd",
+    "title": "Airport Tavern Matchplay Tournament",
+    "start": "2027-01-03T17:30:00-08:00",
+    "city": "Tacoma",
+    "venue": "Airport Tavern",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Airport Tavern Matchplay Tournament: 1st and 3rd Sunday. IFPA. Tavern pays fee. $10. Registration at 5:15. Starts at 6. 5 rounds matchplay qualifying. Single elimination bracket final</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/airport-tavern-matchplay-tournament-2/2027-01-03/",
+    "source": "Skill Shot"
   },
   {
     "major": false,
@@ -6387,6 +5763,22 @@
       "kind": "unknown"
     },
     "url": "https://skill-shot.com/event/acae-sunday-tournament/2027-01-03/",
+    "source": "Skill Shot"
+  },
+  {
+    "major": false,
+    "id": "0274031627a745decaa5",
+    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
+    "start": "2027-01-03T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Shorty&#8217;s",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2027-01-03/",
     "source": "Skill Shot"
   },
   {
@@ -6871,6 +6263,22 @@
   },
   {
     "major": false,
+    "id": "a2246cdf46f7520cc3a4",
+    "title": "Story Time for Toddlers",
+    "start": "2027-01-05T10:15:00-08:00",
+    "city": "gig harbor",
+    "venue": "Gig Harbor, 4424 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Wiggles welcome! Join us for stories, songs and fun designed for toddlers. Get ready to move, wiggle and play! This lively story time features short stories, music and movement activities tailored to the energy and curiosity of toddlers. AGE GROUP: | Toddlers (18 months-2 years) https://calendar.piercecountylibrary.org/events?a=Toddlers+%2818+month",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/17172969",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "3f73533b4bf2fed5c961",
     "title": "Story Time for Babies",
     "start": "2027-01-05T10:30:00-08:00",
@@ -6979,6 +6387,22 @@
       "kind": "unknown"
     },
     "url": "https://piercecounty.libnet.info/event/17929027",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "9c817b8bd2a5ee40caab",
+    "title": "Story Time for Preschoolers",
+    "start": "2027-01-05T11:15:00-08:00",
+    "city": "gig harbor",
+    "venue": "Gig Harbor, 4424 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy stories, songs and activities to spark your preschooler’s love of reading. Enjoy fun and engaging stories, songs and early learning activities that help preschoolers build school readiness skills and a lifelong love of reading. AGE GROUP: | Toddlers (18 months-2 years) https://calendar.piercecountylibrary.org/events?a=Toddlers+%2818+months-2+",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/17172998",
     "source": "South Sound Events public calendar"
   },
   {
@@ -7561,6 +6985,22 @@
   },
   {
     "major": false,
+    "id": "66446799159220e3240a",
+    "title": "Chess Club",
+    "start": "2027-01-07T00:00:00-08:00",
+    "city": "tacoma",
+    "venue": "STAR Ctr, Tacoma",
+    "category": "Community events",
+    "score": 10,
+    "description": "Ages 13 yrs +,. Runs through 2027-04-01. (Age 13+) Chess Club meet on Tuesdays, Thursdays and Fridays! Bring a friend and come over to Eastside on Tuesdays and Fridays to get your chess on. We also meet on Thursdays in the STAR Center Lobby. This is a drop-in program that will be paid upon entry. Ages 12 and under are free to play! All boards and m",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://apm.activecommunities.com/metroparkstacoma/Activity_Search/chess-club/30923?locale=en-US",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "d403f68c4cc56d6d5659",
     "title": "Toddler Treasures Storytime",
     "start": "2027-01-07T09:45:00-08:00",
@@ -7897,6 +7337,22 @@
   },
   {
     "major": false,
+    "id": "46be770d46137bf8d8b1",
+    "title": "January 8th FAMILY BUILD TIME & PIZZA",
+    "start": "2027-01-08T00:00:00-08:00",
+    "city": "federal way",
+    "venue": "Bricks & Minifigs Federal Way, 1414 South 324th Street, Federal Way",
+    "category": "Community events",
+    "score": 10,
+    "description": "FAMILY BUILD TIME. Bring the Family, Bring your friends. Get a 32stud x 32stud baseplate and build for two hours from the bulk tables.\nhttps://www.eventbrite.com/e/january-8th-family-build-time-pizza-tickets-2007700262531",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.eventbrite.com/e/january-8th-family-build-time-pizza-tickets-2007700262531",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "bfccd174c010cccc3eb6",
     "title": "Play to Learn",
     "start": "2027-01-08T10:00:00-08:00",
@@ -7977,38 +7433,6 @@
   },
   {
     "major": false,
-    "id": "16a06903f955bcb0d514",
-    "title": "Baby Storytime",
-    "start": "2027-01-08T10:30:00-08:00",
-    "city": "tacoma",
-    "venue": "Main Branch, Tacoma",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join us in the Children's Area for fun for you and your baby with songs, rhymes, stories and movement. For babies and their caregivers. Recommended for ages birth – 18 months. Want to continue the fun at home? View these fun Storytime song and book recommendations here. Baby Storytime is approximately 20 minutes long, followed by play time and an o",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacoma.bibliocommons.com/events/6ae3e0e5f9d28050ccafcd2d",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
-    "id": "7e7df7524aa731ff68bd",
-    "title": "Family Storytime",
-    "start": "2027-01-08T10:30:00-08:00",
-    "city": "tacoma",
-    "venue": "Kobetich Branch, Tacoma",
-    "category": "Community events",
-    "score": 10,
-    "description": "Join us at Kobetich for stories, songs, and other fun learning activities designed to develop language, literacy and social skills in an environment the whole family can enjoy. Storytime is followed by play time and an opportunity for grownups to connect and chat. Want to continue the fun at home? View these fun Storytime song and book recommendati",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://tacoma.bibliocommons.com/events/6ace9382ebad220045451c5e",
-    "source": "South Sound Events public calendar"
-  },
-  {
-    "major": false,
     "id": "e1e3332349de527f3108",
     "title": "Story Time for Babies",
     "start": "2027-01-08T10:30:00-08:00",
@@ -8037,6 +7461,22 @@
       "kind": "unknown"
     },
     "url": "https://piercecounty.libnet.info/event/17115992",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "7e7df7524aa731ff68bd",
+    "title": "Family Storytime",
+    "start": "2027-01-08T11:00:00-08:00",
+    "city": "tacoma",
+    "venue": "South Tacoma Branch, Tacoma",
+    "category": "Community events",
+    "score": 10,
+    "description": "Join us for stories, songs, and other fun learning activities designed to develop language, literacy and social skills in an environment the whole family can enjoy. Storytime is followed by play time and an opportunity for grownups to connect and chat. Want to continue the fun at home? View these fun Storytime song and book recommendations here.\nht",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://tacoma.bibliocommons.com/events/6ad3fae8035faf0033dd6069",
     "source": "South Sound Events public calendar"
   },
   {
@@ -8073,6 +7513,22 @@
   },
   {
     "major": false,
+    "id": "16a06903f955bcb0d514",
+    "title": "Baby Storytime",
+    "start": "2027-01-08T13:00:00-08:00",
+    "city": "tacoma",
+    "venue": "South Tacoma Branch, Tacoma",
+    "category": "Community events",
+    "score": 10,
+    "description": "Fun for you and your baby with songs, rhymes, stories and movement. For babies and their caregivers. Recommended for ages birth – 18 months. Want to continue the fun at home? View these fun Storytime song and book recommendations here. Baby storytime is approximately 20 minutes long, followed by play time and an opportunity for grownups to connect ",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://tacoma.bibliocommons.com/events/6ad3f9d09d27a0004551aa15",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "95436958cdd36c012a4c",
     "title": "Zine Workshop",
     "start": "2027-01-08T13:00:00-08:00",
@@ -8102,6 +7558,22 @@
     },
     "url": "https://baselocal.com/wa/eastside/events/#monthly-challah-bake",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "93a92bfb672f817baa29",
+    "title": "Everyday Bike Science",
+    "start": "2027-01-08T14:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Fern Hill Branch, Tacoma",
+    "category": "Community events",
+    "score": 10,
+    "description": "Second Cycle proposes a \"Mobile Science Lab\", transforming the bicycle into a tool for transdisciplinary STEM education. Our three modules Gear Up! (Applied Physics), The Circular Economy (Environmental Science), and Diagnostic 101 (The Scientific Method) move beyond simple repair to teach the \"why\" behind the machine. Led by staff with scientific ",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://tacoma.bibliocommons.com/events/6ad935dfe06996003a851796",
+    "source": "South Sound Events public calendar"
   },
   {
     "major": false,
@@ -8365,6 +7837,38 @@
   },
   {
     "major": false,
+    "id": "ecda67558d6199e3a423",
+    "title": "Family Nature Walk: Winter Wonderland at Tacoma Nature Center",
+    "start": "2027-01-09T10:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Tacoma Nature Center, 1919 S Tyler St",
+    "category": "Outdoor activities & hiking",
+    "score": 60,
+    "description": "(Ages 3+) Explore Tacoma Parks during these naturalist-led walks. Discover the amazing plants and animals that live in these parks and how they adapt in the different seasons. Please meet in the Tacoma Nature Center building. Hikes will take place rain or shine and last about an hour, moving at a slow pace over uneven terrain. All children must be ",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.parkstacoma.gov/event/family-nature-walk-1/",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "3907392366af47e0dfe4",
+    "title": "Rhythm & Rhymes Story Hour with the Auburn Symphony",
+    "start": "2027-01-09T10:00:00-08:00",
+    "city": "auburn",
+    "venue": "Postmark Center for the Arts, 20 Auburn Avenue",
+    "category": "Live music",
+    "score": 45,
+    "description": "Join us at the Postmark Center for the Arts from 10am – 11am for Rhythm and Rhymes, a unique collaboration between Auburn Symphony Orchestra and the Auburn Library. Enjoy a fun, interactive musical story time for children with Auburn Symphony musicians and a story read-aloud with an Auburn librarian. This FREE program is best for ages 3-8 but famil",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.auburnwa.gov/cms/one.aspx?portalId=11470638&amp;pageId=19711628&amp;objectId.786619=21437519&amp;contextId.786619=19711630&amp;parentId.786619=19711631&amp;localStartDate=2026-12-12T10:00&amp;localEndDate=2026-12-12T11:00",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "78bb406105bdc7fd7d73",
     "title": "Friends of the Buckley Library Book Sale",
     "start": "2027-01-09T10:30:00-08:00",
@@ -8425,6 +7929,22 @@
       "kind": "unknown"
     },
     "url": "https://southsoundevents.com/studio-and-storytime-with-tacoma-art-museum-30",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "bd6d3bfd43c656e4aa1e",
+    "title": "Second Saturdays – Mobile Building with Teruko Nimura & Exquisite Corpse Drawing",
+    "start": "2027-01-09T12:00:00-08:00",
+    "city": "auburn",
+    "venue": "Postmark Center for the Arts, 20 Auburn Avenue",
+    "category": "Community events",
+    "score": 10,
+    "description": "Visit Postmark Center for the Arts gallery, open to the public each Second Saturday from 12-4PM! Each month features FREE, all ages performances, crafts, and events! 2 – 4PM | Mobile Building with Teruko Nimura Join artist Teruko Nimura to create a paper, fabric, and polymer clay storytelling mobile inspired by Japanese folklore. In this family fri",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.auburnwa.gov/cms/one.aspx?pageid=20072804&amp;portalid=11470638",
     "source": "South Sound Events public calendar"
   },
   {
@@ -8506,6 +8026,22 @@
     },
     "url": "https://piercecounty.libnet.info/event/17494868",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "0d6541da3e8ad4830c25",
+    "title": "Howdy Pardner Co-op Pinball Tournament",
+    "start": "2027-01-09T18:30:00-08:00",
+    "city": "Seattle",
+    "venue": "The Sanctuary of the Silver Ball",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>2nd Saturdays at the Northwest Pinball Collective: Teams of 3 or more are created to balance skill levels for the best competition, and on each machine their scores are added together. If you haven\\'t played this format there\\'s really nothing like it. Meet some new people, hype each other up, and maybe learn something new […]</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/howdy-pardner-co-op-pinball-tournament/2027-01-09/",
+    "source": "Skill Shot"
   },
   {
     "major": false,
@@ -9893,6 +9429,22 @@
   },
   {
     "major": false,
+    "id": "9ea5138cd71d65aa4d8c",
+    "title": "January 22nd FAMILY BUILD TIME & PIZZA",
+    "start": "2027-01-22T00:00:00-08:00",
+    "city": "federal way",
+    "venue": "Bricks & Minifigs Federal Way, 1414 South 324th Street, Federal Way",
+    "category": "Community events",
+    "score": 10,
+    "description": "FAMILY BUILD TIME. Bring the Family, Bring your friends. Get a 32stud x 32stud baseplate and build for two hours from the bulk tables.\nhttps://www.eventbrite.com/e/january-22nd-family-build-time-pizza-tickets-2007700305660",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://www.eventbrite.com/e/january-22nd-family-build-time-pizza-tickets-2007700305660",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
     "id": "1f893e35ebf5ec2b3131",
     "title": "Cousin Collective: Garden Workshop Series",
     "start": "2027-01-22T10:00:00-08:00",
@@ -10402,6 +9954,118 @@
     },
     "url": "https://southsoundblues.org/event/acoustic-open-jam-thursdays-at-north-end-on-pearl-tacoma-5/",
     "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "f06b925c0f6798c7dce2",
+    "title": "Kids Night Out - Cozy Cocoa Campout",
+    "start": "2027-01-29T00:00:00-08:00",
+    "city": "gig harbor",
+    "venue": "Rec Ctr, Gig Harbor",
+    "category": "Outdoor activities & hiking",
+    "score": 45,
+    "description": "Ages Age at least 5 yrs but less than 12y 11m,. Description: Enjoy the night off and leave the kids to us! This program features a new theme each month and is filled with fun activities, dinner, and a movie. Theme: Grab your comfiest flannel and join us for a cozy night of indoor camping fun! Kids will enjoy campfire crafts, games, and a cup of hot",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://apm.activecommunities.com/penmetparks/Activity_Search/kids-night-out---cozy-cocoa-campout/10046?locale=en-US",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "1b6b728ab8a5174e4ed5",
+    "title": "Snapology: Animation Studio Day Camp",
+    "start": "2027-01-29T00:00:00-08:00",
+    "city": "gig harbor",
+    "venue": "5775 Soundview Dr, Suite B101, Gig Harbor",
+    "category": "Community events",
+    "score": 10,
+    "description": "Ages Age at least 5 yrs but less than 12y 11m,. Lights, camera, LEGO®! Kids become movie makers for the day — dreaming up a story, building brick sets and characters, and bringing them to life with stop-motion animation on tablets. Every camper leaves with a short film to share with the family (popcorn not included, but highly recommended).\nhttps:/",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://apm.activecommunities.com/penmetparks/Activity_Search/snapology-animation-studio-day-camp/10324?locale=en-US",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "4535dea99e7a81cbfdfe",
+    "title": "Free Canvas & Community Painting Events",
+    "start": "2027-01-29T15:00:00-08:00",
+    "city": "tacoma",
+    "venue": "Tacoma",
+    "category": "Community events",
+    "score": 45,
+    "description": "Come join us for a free guided painting session! All ages welcome, no materials or experience required.\nfree-canvas-community-painting-events",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundevents.com/free-canvas-community-painting-events",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "dd69efd869f7b9b4c9f2",
+    "title": "Art of Collage Picture Book Party!",
+    "start": "2027-01-29T16:00:00-08:00",
+    "city": "fife",
+    "venue": "Fife, Fife",
+    "category": "Community events",
+    "score": 10,
+    "description": "Ages: Elementary (6-12), Family, Tweens (9-12). Celebrate books with crafts and activities designed for kids and their favorite grown-ups to enjoy together!\nhttps://piercecounty.libnet.info/event/17720624",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://piercecounty.libnet.info/event/17720624",
+    "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "042c0f7f65207ef40153",
+    "title": "Octopus Ballet at Prohibition Cellars (Tacoma)",
+    "start": "2027-01-29T18:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Prohibition Cellars (Tacoma)",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live acoustic by Octopus Ballet at Prohibition Cellars (Tacoma) in Tacoma.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://seattlelivetonight.com/venues/prohibition-cellars-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
+    "id": "f22957ff1f71af11ca34",
+    "title": "Billy Shew at the Buckley Eagles",
+    "start": "2027-01-29T19:00:00-08:00",
+    "city": "Buckley",
+    "venue": "Buckley Eagles",
+    "category": "Live music",
+    "score": 50,
+    "description": "<p>Billy Shew at the Buckley Eagles January 29th, 7pm Billy Shew</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://southsoundblues.org/event/billy-shew-at-the-buckley-eagles-2/",
+    "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "818f806dbc68b8bd88cb",
+    "title": "Sweet Marilyn with Threocracy at Cider & Cedar",
+    "start": "2027-01-29T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Cider & Cedar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Sweet Marilyn with Threocracy at Cider & Cedar in Tacoma.",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://seattlelivetonight.com/venues/cider-and-cedar/",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "major": true,

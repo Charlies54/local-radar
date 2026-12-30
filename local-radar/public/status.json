@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T22:55:58.550428+00:00",
+  "updated_at": "2026-12-30T15:09:27.809450+00:00",
   "source_count": 29,
-  "events_count": 650,
+  "events_count": 629,
   "errors": [
     "City of Bellevue calendar: HTTPSConnectionPool(host='bellevuewa.gov', port=443): Read timed out. (read timeout=15)",
     "The Spar live music: 403 Client Error: Forbidden for url: https://thespartavern.com/live-music",
@@ -36,7 +36,7 @@
     },
     {
       "name": "South Sound Events public calendar",
-      "events": 261,
+      "events": 273,
       "warnings": []
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "name": "BaseLocal Eastside",
-      "events": 570,
+      "events": 518,
       "warnings": []
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "name": "South Sound Blues Association",
-      "events": 104,
+      "events": 100,
       "warnings": [
         "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-11-29/",
         "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-11-30/",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Seattle Live Tonight Tacoma",
-      "events": 22,
+      "events": 23,
       "warnings": []
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "name": "Skill Shot",
-      "events": 46,
+      "events": 68,
       "warnings": []
     },
     {
