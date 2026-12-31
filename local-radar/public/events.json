@@ -865,22 +865,6 @@
   },
   {
     "major": false,
-    "id": "88adcf1560f6b293da1c",
-    "title": "New Year's Eve Celebration",
-    "start": "2026-12-31T17:30:00-08:00",
-    "city": "Seattle",
-    "venue": "Molainín",
-    "category": "Festivals & seasonal events",
-    "score": 45,
-    "description": "Celebrate with a five-course prix fixe dinner paired with wine and cocktails. Guests are invited to dress in their best.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#new-years-eve-celebration",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "4aa4349a255e993c5b2c",
     "title": "Turbo Turkey Improv & Acting for Kids - Ages 7-12",
     "start": "2026-12-31T17:30:00-08:00",
@@ -909,6 +893,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/shoreline/events/#ring-in-the-new-year",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "88adcf1560f6b293da1c",
+    "title": "New Year's Eve Celebration",
+    "start": "2026-12-31T17:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Molainín",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate with a five-course prix fixe dinner paired with wine and cocktails. Guests are invited to dress in their best.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#new-years-eve-celebration",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2069,8 +2069,8 @@
   },
   {
     "major": false,
-    "id": "232a719725a691562749",
-    "title": "CROSSFADER NYE at MONKEY LOFT",
+    "id": "62fbee3615f47137da24",
+    "title": "Crossfader NYE",
     "start": "2026-12-31T21:00:00-08:00",
     "city": "Seattle",
     "venue": "Monkey Loft",
@@ -2080,7 +2080,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#crossfader-nye-at-monkey-loft",
+    "url": "https://baselocal.com/wa/renton/events/#crossfader-nye",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2145,6 +2145,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#nye-2027-at-sarajevo-nightclub-seattle",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5e0a5651ea8f1580b637",
+    "title": "CROSSFADER New Year's Eve 2026",
+    "start": "2026-12-31T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Renton, WA",
+    "category": "Community events",
+    "score": 45,
+    "description": "CROSSFADER Magazine’s end-of-year party brings together contributors, resident DJs, record collectors, and other members of Seattle’s music community for four rooms of music. The evening begins with disco, house, hip-hop, and jungle, with each room shifting at midnight to house, techno, breaks, and…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#crossfader-new-years-eve-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2289,22 +2305,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/renton/events/#new-years-eve-2027",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "5e0a5651ea8f1580b637",
-    "title": "CROSSFADER New Year's Eve 2026",
-    "start": "2026-12-31T21:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Renton, WA",
-    "category": "Community events",
-    "score": 45,
-    "description": "CROSSFADER Magazine’s end-of-year party brings together contributors, resident DJs, record collectors, and other members of Seattle’s music community for four rooms of music. The evening begins with disco, house, hip-hop, and jungle, with each room shifting at midnight to house, techno, breaks, and…",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#crossfader-new-years-eve-2026",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2725,22 +2725,6 @@
   },
   {
     "major": false,
-    "id": "88cadcd64c8c75cecaa1",
-    "title": "First Footering Aboot!",
-    "start": "2027-01-01T00:00:00-08:00",
-    "city": "Seattle",
-    "venue": "The Settle Inn 1733",
-    "category": "Community events",
-    "score": 10,
-    "description": "Adrian will perform Scottish songs at The Settle Inn, offering a musical way to shake off the Hogmanay cobwebs and welcome the new year. The pub is described as having good beer, plenty of gin, and warm hospitality.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/shoreline/events/#first-footering-aboot",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "cd9e769072962ebbc4ab",
     "title": "The Breakfast Club - New Years DAY 2027",
     "start": "2027-01-01T00:00:00-08:00",
@@ -2757,18 +2741,34 @@
   },
   {
     "major": false,
-    "id": "7dfe9c5e163b0b7d8ce4",
-    "title": "The Breakfast Club - New Years DAY",
+    "id": "88cadcd64c8c75cecaa1",
+    "title": "First Footering Aboot!",
+    "start": "2027-01-01T00:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Settle Inn 1733",
+    "category": "Community events",
+    "score": 10,
+    "description": "Adrian will perform Scottish songs at The Settle Inn, offering a musical way to shake off the Hogmanay cobwebs and welcome the new year. The pub is described as having good beer, plenty of gin, and warm hospitality.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#first-footering-aboot",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f3d9c90c64f4c21aa5f8",
+    "title": "The Breakfast Club - New Year's Day",
     "start": "2027-01-01T06:00:00-08:00",
     "city": "Seattle",
-    "venue": "Renton, WA",
+    "venue": "Monkey Loft",
     "category": "Community events",
     "score": 10,
     "description": "A 21+ New Year’s Day party featuring music across multiple stages. The full lineup will be announced. Photography, audio, and video recording may take place at the event.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#the-breakfast-club-new-years-day",
+    "url": "https://baselocal.com/wa/shoreline/events/#the-breakfast-club-new-years-day",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2880,7 +2880,23 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#wwskg-iskf-karate-training",
+    "url": "https://baselocal.com/wa/renton/events/#wwskg-iskf-karate-training",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "993790fdfb8f8451c199",
+    "title": "Hair of the Dog Brunch Bingo",
+    "start": "2027-01-01T10:00:00-08:00",
+    "city": "Bonney Lake",
+    "venue": "Post & Pour",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Enjoy a morning of brunch, bubbly, throwback tunes, and friendly bingo competition. Sunglasses are encouraged for this post-New Year’s celebration at Post & Pour.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#hair-of-the-dog-brunch-bingo",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2933,8 +2949,8 @@
   },
   {
     "major": false,
-    "id": "fbd781a111b8917a5821",
-    "title": "New Years Day Cruise @ Renton Mocha and Motors",
+    "id": "abb73530ee03a825c095",
+    "title": "New Years Day Cruise",
     "start": "2027-01-01T11:00:00-08:00",
     "city": "Renton",
     "venue": "Renton Mocha and Motors",
@@ -2944,7 +2960,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#new-years-day-cruise-renton-mocha-and-motors",
+    "url": "https://baselocal.com/wa/shoreline/events/#new-years-day-cruise",
     "source": "BaseLocal Eastside"
   },
   {
@@ -2960,7 +2976,23 @@
     "admission": {
       "kind": "free"
     },
-    "url": "https://baselocal.com/wa/renton/events/#polar-bear-double-dip-2",
+    "url": "https://baselocal.com/wa/shoreline/events/#polar-bear-double-dip",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "dd49779b88b7119f246f",
+    "title": "New Year's Day Midday Dinner",
+    "start": "2027-01-01T12:00:00-08:00",
+    "city": "Puyallup",
+    "venue": "First Presbyterian Church of Puyallup",
+    "category": "Community events",
+    "score": 10,
+    "description": "Puyallup United Methodist Church will gather in Fellowship Hall to share a free dinner with neighbors who are lonely, unhoused, or hungry, as well as members of both congregations. The meal offers a warm plate and company to anyone who would like them. Sign-up sheets will be available in Fellowship…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#new-years-day-midday-dinner",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3029,8 +3061,8 @@
   },
   {
     "major": false,
-    "id": "f764c6b6da7c56cb0ca3",
-    "title": "Annual New Year's Book Pot Luck and Party",
+    "id": "7445ec3f8c5632f8520a",
+    "title": "Annual New Year's Book Potluck and Party",
     "start": "2027-01-01T14:00:00-08:00",
     "city": "Seattle",
     "venue": "Seattle Metaphysical Library",
@@ -3040,7 +3072,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/shoreline/events/#annual-new-years-book-pot-luck-and-party",
+    "url": "https://baselocal.com/wa/shoreline/events/#annual-new-years-book-potluck-and-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3189,6 +3221,22 @@
   },
   {
     "major": false,
+    "id": "66f07c1a3cbc1029002c",
+    "title": "Old Rainier Brewery Art Walk",
+    "start": "2027-01-01T19:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Old Rainier Brewery",
+    "category": "Live music",
+    "score": 45,
+    "description": "Explore the historic Old Rainier Brewery during an evening featuring art, artists, and studios. Visitors can wander the brewery, view the artwork, and meet the artists. An after-party features live music and beer.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#old-rainier-brewery-art-walk",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "a614645e821b801db65f",
     "title": "Shane Torres",
     "start": "2027-01-01T19:00:00-08:00",
@@ -3221,24 +3269,8 @@
   },
   {
     "major": false,
-    "id": "66f07c1a3cbc1029002c",
-    "title": "Old Rainier Brewery Art Walk",
-    "start": "2027-01-01T19:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Renton, WA",
-    "category": "Live music",
-    "score": 45,
-    "description": "Explore the historic Old Rainier Brewery during an evening featuring art, artists, and studios. Visitors can wander the brewery, view the artwork, and meet the artists. An after-party features live music and beer.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#old-rainier-brewery-art-walk",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "56feb09372f15e78e76e",
-    "title": "First Friday - 30+Years of Culture and Connection",
+    "id": "d220b9ad4151f8cc899c",
+    "title": "First Friday",
     "start": "2027-01-01T19:00:00-08:00",
     "city": "Seattle",
     "venue": "The Royal Esquire Club",
@@ -3248,7 +3280,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#first-friday-30-years-of-culture-and-connection",
+    "url": "https://baselocal.com/wa/shoreline/events/#first-friday",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3345,22 +3377,6 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/seattle/events/#high-on-fire",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
-    "id": "14979344c47073be2a27",
-    "title": "ROYAL ESQUIRE presents FIRST FRIDAY",
-    "start": "2027-01-01T20:00:00-08:00",
-    "city": "Seattle",
-    "venue": "Royal Esquire Club",
-    "category": "Community events",
-    "score": 10,
-    "description": "First Friday welcomes ladies and gentlemen, members and guests, for an evening featuring Mr. Nyice Guy playing a selection of favorites. The event is for guests ages 30 and up, with a classy and chic dress code. A cover charge applies.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/renton/events/#royal-esquire-presents-first-friday",
     "source": "BaseLocal Eastside"
   },
   {
@@ -3653,8 +3669,8 @@
   },
   {
     "major": false,
-    "id": "18cda7f4e6833a2df57b",
-    "title": "First Aid Training ($30) and CPR/AED Training ($30)",
+    "id": "5fdb0c06910e8f411881",
+    "title": "First Aid Training and CPR/AED Training",
     "start": "2027-01-02T09:00:00-08:00",
     "city": "Renton",
     "venue": "Renton Fire Station 13",
@@ -3664,7 +3680,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#first-aid-training-30-and-cpr-aed-training-30",
+    "url": "https://baselocal.com/wa/renton/events/#first-aid-training-and-cpr-aed-training",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4005,6 +4021,22 @@
   },
   {
     "major": false,
+    "id": "1433694f5b3653eb8bb7",
+    "title": "New Year Magic",
+    "start": "2027-01-02T12:00:00-08:00",
+    "city": "Everett",
+    "venue": "VOA Carl Gipson Center",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore a lively marketplace featuring rocks and gems, handcrafted jewelry, soaps, candles, art, homemade goods, apparel, plants, food vendors, and sweet treats. The event also offers healing and spiritual services, including Reiki, energy work, mediumship, aura photography, tarot, astrology, and p…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#new-year-magic",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "300fef626a7dc6250a2d",
     "title": "Community Clothes Sale and Swap",
     "start": "2027-01-02T12:00:00-08:00",
@@ -4028,7 +4060,7 @@
     "venue": "The Sanctuary of the Silver Ball",
     "category": "Gaming & technology",
     "score": 60,
-    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball […]</p>\\n",
+    "description": "<p>Northwest Pinball Collective Open houses are a great opportunity for pinballers (or pinball-interested individuals) who aren\\'t yet NWPC members to come experience the fun and community of 20+ free-play pinball machines alongside our members! Go the NWPC website for more info about the Collective and their different events: https://nwpinballcoll",
     "admission": {
       "kind": "unknown"
     },
@@ -4133,6 +4165,22 @@
   },
   {
     "major": false,
+    "id": "196660c5bec5540d6076",
+    "title": "Washington Women's Basketball vs Wisconsin",
+    "start": "2027-01-02T14:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Renton, WA",
+    "category": "Sports",
+    "score": 45,
+    "description": "Washington women's basketball faces Wisconsin in a basketball matchup.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#washington-womens-basketball-vs-wisconsin",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "680e70edad07232255ca",
     "title": "In with the New: Flowers in Oil",
     "start": "2027-01-02T14:00:00-08:00",
@@ -4181,22 +4229,6 @@
   },
   {
     "major": false,
-    "id": "b181354075a4262e0509",
-    "title": "Weekly Line Dancing Class",
-    "start": "2027-01-02T16:00:00-08:00",
-    "city": "Lynnwood",
-    "venue": "The Hayloft Dance Hall",
-    "category": "Community events",
-    "score": 10,
-    "description": "A weekly class is held at The Hayloft Dance Hall in Lynnwood.",
-    "admission": {
-      "kind": "unknown"
-    },
-    "url": "https://baselocal.com/wa/bothell/events/#weekly-line-dancing-class",
-    "source": "BaseLocal Eastside"
-  },
-  {
-    "major": false,
     "id": "e4d1cc688a57fa961c2a",
     "title": "WildLanterns: Night Owls",
     "start": "2027-01-02T16:00:00-08:00",
@@ -4213,6 +4245,22 @@
   },
   {
     "major": false,
+    "id": "b181354075a4262e0509",
+    "title": "Weekly Line Dancing Class",
+    "start": "2027-01-02T16:00:00-08:00",
+    "city": "Lynnwood",
+    "venue": "The Hayloft Dance Hall",
+    "category": "Community events",
+    "score": 10,
+    "description": "A weekly class is held at The Hayloft Dance Hall in Lynnwood.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#weekly-line-dancing-class",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "382048ea2fee2f927890",
     "title": "First Saturday Free Workshop/Reading/Open Mic",
     "start": "2027-01-02T16:24:00-08:00",
@@ -4225,6 +4273,22 @@
       "kind": "free"
     },
     "url": "https://baselocal.com/wa/bothell/events/#first-saturday-free-workshop-reading-open-mic",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "6d97681d180bb398a52a",
+    "title": "Arizona vs Iowa State Watch Party 🏀",
+    "start": "2027-01-02T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Local Public Eatery",
+    "category": "Community events",
+    "score": 10,
+    "description": "Cheer on the Wildcats at a watch party open to all Wildcat fans, friends, and family. It’s an opportunity to meet other alumni while watching the game.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#arizona-vs-iowa-state-watch-party",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4455,6 +4519,22 @@
   },
   {
     "major": false,
+    "id": "43c980840160ba32db45",
+    "title": "Victims of Love - A Tribute to The Eagles",
+    "start": "2027-01-02T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "The Triple Door - Private Dining Room (Combined Suites)",
+    "category": "Community events",
+    "score": 10,
+    "description": "Victims of Love is a tribute project formed by five Seattle-area music veterans to perform beloved Eagles songs live. The musicians recreate the intricate guitar work of “Hotel California,” including its live arrangement with three guitar players, and perform dozens of other songs from the Eagles’…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#victims-of-love-a-tribute-to-the-eagles",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "2ab7c0f546068b04aa2c",
     "title": "3rd Annual Trio Album Tribute",
     "start": "2027-01-02T19:30:00-08:00",
@@ -4466,7 +4546,39 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#3rd-annual-trio-album-tribute",
+    "url": "https://baselocal.com/wa/shoreline/events/#3rd-annual-trio-album-tribute",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "3d6a9d1118b4ba795250",
+    "title": "Gorilla Theatre: Live Improv Comedy in Seattle",
+    "start": "2027-01-02T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Unexpected Productions",
+    "category": "Comedy",
+    "score": 60,
+    "description": "Experience a live improv comedy competition where performers take turns directing scenes made up on the spot. After each scene, the audience votes by awarding the director a banana or giving them a silly challenge. The director with the most bananas wins.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#gorilla-theatre-live-improv-comedy-in-seattle",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "fa0d90c93bf7ad3031d5",
+    "title": "Goose Vargis",
+    "start": "2027-01-02T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "Hidden Hall",
+    "category": "Community events",
+    "score": 10,
+    "description": "Goose Vargis performs with Pachinko Royale and Grand Arson.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#goose-vargis",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4487,18 +4599,18 @@
   },
   {
     "major": false,
-    "id": "189a0d81b0e8a6c8681a",
-    "title": "The Indicted // GRRRizzly // The Disorderlies // FLEAMALE at Slim's Last Chance",
+    "id": "3b4657103dab4c1fb8bf",
+    "title": "The Indicted and more",
     "start": "2027-01-02T20:00:00-08:00",
     "city": "Seattle",
-    "venue": "Renton, WA",
+    "venue": "Slim's Last Chance",
     "category": "Community events",
     "score": 10,
     "description": "The Indicted, GRRRizzly, The Disorderlies, and FLEAMALE bring a rockin’ good time to Slim’s Last Chance.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/renton/events/#the-indicted-grrrizzly-the-disorderlies-fleamale-at-slims-last-chance",
+    "url": "https://baselocal.com/wa/shoreline/events/#the-indicted-and-more",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4532,6 +4644,22 @@
     },
     "url": "https://southsoundblues.org/event/the-sidemen-at-dawsons-bar-grill-tacoma/",
     "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "af3aa1e30a10dccac37a",
+    "title": "90’s vs. 2000’s Dance Party!",
+    "start": "2027-01-02T21:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Neumos",
+    "category": "Community events",
+    "score": 10,
+    "description": "Neumos presents a dance party featuring music from the ’90s and 2000s, with All4Doras, DJ Dance Dance, and Lo Knows. This event is for guests 21 and over, and valid ID is required.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#90s-vs-2000s-dance-party",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -4663,6 +4791,22 @@
   },
   {
     "major": false,
+    "id": "1a1c1a63ecd817f5b2f4",
+    "title": "Somatic Movement Series + Sound Bath",
+    "start": "2027-01-03T10:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "Tacoma Movement Center",
+    "category": "Community events",
+    "score": 10,
+    "description": "Explore gentle introductions to movement and sound through sessions led by Somatic Pilates educator, GYROTONIC® and GYROKINESIS® Trainer, and Tacoma Movement Center founder Alease Frieson, with sound baths led by Julia Nathe of @bloominglotusnw. Each class includes meditation and an exploration of…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#somatic-movement-series-sound-bath",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "4d7596fe0b9585f08215",
     "title": "New Year North Seattle Beagle Meetup",
     "start": "2027-01-03T10:00:00-08:00",
@@ -4695,8 +4839,8 @@
   },
   {
     "major": false,
-    "id": "c9c32557ead764c31fac",
-    "title": "Eastside Spin Jam Workshop: Three Dimensional Spinning",
+    "id": "443beca2bddce46d2a50",
+    "title": "Three Dimensional Spinning Workshop",
     "start": "2027-01-03T12:00:00-08:00",
     "city": "Bellevue",
     "venue": "Northwest Arts Center",
@@ -4706,7 +4850,71 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#eastside-spin-jam-workshop-three-dimensional-spinning",
+    "url": "https://baselocal.com/wa/eastside/events/#three-dimensional-spinning-workshop",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d0ecb1393993637b0d6f",
+    "title": "New Year's Visioning Session: WHAT ARE YOU CHOOSING?",
+    "start": "2027-01-03T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Made Space",
+    "category": "Community events",
+    "score": 10,
+    "description": "Take a breath before making resolutions and consider the intentional choices you want to make. This session brings together reflections on what calls to you, what nourishes you, and what you have accomplished, using values, purpose, well-being, and joy as a compass. Explore what matters, how you wa…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#new-years-visioning-session-what-are-you-choosing",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "f0be3cf5961f0065d06e",
+    "title": "1st Sunday Zydeco Dance + Drop-In Lesson",
+    "start": "2027-01-03T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Reverie Ballroom & Events",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the lively music and dance traditions of Louisiana and Texas with Sean “Gator Boy” Donovan. The program includes a drop-in Zydeco lesson followed by dancing to a mix of old-school and contemporary Zydeco, soulful waltzes, blues, and Cajun two-step. All ages are welcome.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#1st-sunday-zydeco-dance-drop-in-lesson",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5f6577a026f8ffacb590",
+    "title": "Radical Vegan Fest 2",
+    "start": "2027-01-03T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Punk Rock Flea Market Seattle",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Celebrate veganism in Seattle with a festival featuring food, art, and nonprofit organizations. The event builds on the first festival, which welcomed more than 1,300 attendees, and promises a few surprises. Admission is $1.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#radical-vegan-fest-2",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "9453fc826e2ea855c931",
+    "title": "Zydeco Dance Party Jan.3",
+    "start": "2027-01-03T12:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Reverie Ballroom & Events",
+    "category": "Community events",
+    "score": 10,
+    "description": "Celebrate the lively spirit of Louisiana and Texas music and dance with Sean “Gator Boy” Donovan’s mix of Zydeco, from old-school favorites to contemporary sounds, along with soulful waltzes, blues, and Cajun two-step. The event includes a Zydeco dance lesson followed by dancing. All ages are welco…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/seattle/events/#zydeco-dance-party-jan-3",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4759,6 +4967,54 @@
   },
   {
     "major": false,
+    "id": "6e60791bd35000d21766",
+    "title": "The Blueprint",
+    "start": "2027-01-03T13:00:00-08:00",
+    "city": "Everett",
+    "venue": "Brush & Bloom",
+    "category": "Community events",
+    "score": 10,
+    "description": "Create a vision for your next chapter at a workshop designed for two people to share one ticket. Move with intention, dream bigger, and make a vision uniquely yours while enjoying a fresh start with a friend.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/bothell/events/#the-blueprint",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "cc612ebda980db14010f",
+    "title": "Chess Club for Kids and Teens",
+    "start": "2027-01-03T13:00:00-08:00",
+    "city": "Shoreline",
+    "venue": "Shoreline Library",
+    "category": "Community events",
+    "score": 45,
+    "description": "Children ages 6 and older, tweens, and teens can enjoy playing chess in a welcoming setting. All skill levels are welcome, and materials are provided. Children ages 6 and 7 should attend with an adult. Teen and adult volunteers who know how to play chess are also welcome.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#chess-club-for-kids-and-teens",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "db0c5d5da5f1785f6cab",
+    "title": "Neighborhood Craft & Chat",
+    "start": "2027-01-03T13:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Friday Afternoon",
+    "category": "Community events",
+    "score": 45,
+    "description": "Bring a craft such as crochet, painting, or doodling, and enjoy a conversation as part of a long-running Sunday craft and chat tradition.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#neighborhood-craft-and-chat",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "13a45eb935b9720d66fc",
     "title": "Cafe Classics Workshop with Seattle Coffee Gear",
     "start": "2027-01-03T14:00:00-08:00",
@@ -4770,8 +5026,88 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#cafe-classics-workshop-with-seattle-coffee-gear",
+    "url": "https://baselocal.com/wa/bothell/events/#cafe-classics-workshop-with-seattle-coffee-gear",
     "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "50e5720634b7f924c728",
+    "title": "Build a Wooden Sailboat",
+    "start": "2027-01-03T14:00:00-08:00",
+    "city": "Burien",
+    "venue": "Discover Burien Makerspace",
+    "category": "Community events",
+    "score": 10,
+    "description": "Create a small wooden sailboat with Wendy in the woodshop at The Box. Shape, sand, and assemble your boat, then take home the finished piece to display on a shelf or desk. The two-hour class has four seats available per session. Registration costs $35 for non-members and $30 for members.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#build-a-wooden-sailboat",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "d857d28df153aeddf358",
+    "title": "Intro to Blown Glass Class",
+    "start": "2027-01-03T14:30:00-08:00",
+    "city": "Edmonds",
+    "venue": "Glazed & Amazed",
+    "category": "Community events",
+    "score": 10,
+    "description": "Create two or three glass ornaments in an adult introductory class using prefabricated glass tubes and a torch. Learn how to add color, heat the glass, and shape each ornament by blowing into it. Once the glass has cooled, the stem will be removed and a metal ornament hook added. Supplies and instr…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#intro-to-blown-glass-class",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "01ac1106671fa0bae80e",
+    "title": "The Holiday Send-Off",
+    "start": "2027-01-03T16:00:00-08:00",
+    "city": "Renton",
+    "venue": "Darren's Studio",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "The Polished Society’s holiday gathering features a White Elephant gift exchange, a little sparkle, and plenty of laughs. Entry is free. To participate in the gift exchange, bring a wrapped, unmarked gift with a spending limit of $25. Extra wrapped gifts will be available for anyone who forgets a g…",
+    "admission": {
+      "kind": "free"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#the-holiday-send-off",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e80b6d829a980ab3c192",
+    "title": "Mario Kart N64 Tournament  @ CLOCK-OUT LOUNGE. All Ages",
+    "start": "2027-01-03T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Clock-Out Lounge",
+    "category": "Community events",
+    "score": 10,
+    "description": "Compete in a Mario Kart Nintendo 64 tournament where 32 players race through three rounds of 150cc random tracks on a 175-inch screen. Players earn points based on their placements, with top performers advancing through the bracket until one champion remains. Prizes are planned for the first- and s…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#mario-kart-n64-tournament-clock-out-lounge-all-ages",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "58541840c64e2c5998da",
+    "title": "Still Drunk Sundays Double Header",
+    "start": "2027-01-03T17:00:00-08:00",
+    "city": "Seattle",
+    "venue": "The Kraken Bar &#038; Lounge",
+    "category": "Gaming & technology",
+    "score": 50,
+    "description": "<p>Two pinball tournaments on the same day at the Kraken! The first one begin sign ups at 5 with a 5:30 start time. The second tourney begin sign ups at 8 with a 8:30 start time. -ish! Format depends on the number of players. $5</p>\\n",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://skill-shot.com/event/still-drunk-sundays-double-header/2027-01-03/",
+    "source": "Skill Shot"
   },
   {
     "major": false,
@@ -4818,7 +5154,39 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#2026-holiday-bulk-smash",
+    "url": "https://baselocal.com/wa/renton/events/#2026-holiday-bulk-smash",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "e56b30a0b8b8c63a57aa",
+    "title": "Pasta Making",
+    "start": "2027-01-03T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Great Notion| Georgetown",
+    "category": "Community events",
+    "score": 10,
+    "description": "Learn to make pasta in a hands-on cooking class led by Chef Tissany at a local brewery. The beginner-friendly experience includes ingredients, cooking tools, step-by-step instruction, and a meal prepared by participants, along with a recipe to take home. Beverages are available for purchase on-site…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#pasta-making",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "5f2cec25c58fb45c32f4",
+    "title": "Jacqueline Tabor Quintet",
+    "start": "2027-01-03T18:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Seattle Jazz Vespers",
+    "category": "Festivals & seasonal events",
+    "score": 45,
+    "description": "Vocalist Jacqueline Tabor performs with Osama Afifi on bass, Chris Icasiano on drums, Martin Budde on guitar, and a pianist to be announced. Known for her work in jazz, blues, and swing, Tabor brings a distinctive, soulful style shaped by influences ranging from Billie Holiday, Nina Simone, and Sar…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#jacqueline-tabor-quintet",
     "source": "BaseLocal Eastside"
   },
   {
@@ -4839,19 +5207,19 @@
   },
   {
     "major": false,
-    "id": "0274031627a745decaa5",
-    "title": "Let’s Go To Shorty&#8217;s Pinball Tournament",
-    "start": "2027-01-03T18:00:00-08:00",
+    "id": "4a41a385c3693ab104c4",
+    "title": "I Shall Be Released",
+    "start": "2027-01-03T18:30:00-08:00",
     "city": "Seattle",
-    "venue": "Shorty&#8217;s",
-    "category": "Gaming & technology",
-    "score": 50,
-    "description": "<p>3 Strikes format Sign ups begin at 6:15 Tournament starts at 6:30 $5 Buy-in Hosted by Dwayne</p>\\n",
+    "venue": "The Royal Room",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Wanderers By Trade and The Bridgemen share an evening of music featuring songs by Bob Dylan and The Band, along with a few extras.",
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://skill-shot.com/event/lets-go-to-shortys-pinball-tournament/2027-01-03/",
-    "source": "Skill Shot"
+    "url": "https://baselocal.com/wa/shoreline/events/#i-shall-be-released",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -4916,6 +5284,38 @@
     },
     "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
     "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
+    "id": "bc8e1d1a7b6fb91dbfed",
+    "title": "I Shall Be Released: Wanderers by Trade and The Bridgemen at the Royal Room",
+    "start": "2027-01-03T19:30:00-08:00",
+    "city": "Seattle",
+    "venue": "The Royal Room",
+    "category": "Community events",
+    "score": 10,
+    "description": "The Wanderers By Trade are joined by The Bridgemen for an evening of music by Bob Dylan and The Band, along with a few additional selections.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/renton/events/#i-shall-be-released-wanderers-by-trade-and-the-bridgemen-at-the-royal-room",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "dffc361076a9c3f2fa75",
+    "title": "Riley Downing & Stephanie Anne Johnson",
+    "start": "2027-01-03T20:00:00-08:00",
+    "city": "Seattle",
+    "venue": "Tractor Tavern",
+    "category": "Community events",
+    "score": 10,
+    "description": "Riley Downing is a Missouri-based singer-songwriter known for his work with the Deslondes and the Tumbleweeds. His deep, expressive voice and plainspoken storytelling draw on country, blues, folk, R&B, bluegrass, rock, and soul. His first solo album, Start It Over, features 12 songs about everyday…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/shoreline/events/#riley-downing-and-stephanie-anne-johnson",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -5026,7 +5426,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#scavenger-hunt",
+    "url": "https://baselocal.com/wa/renton/events/#scavenger-hunt",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5090,7 +5490,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#prepare-for-the-us-citizenship-test",
+    "url": "https://baselocal.com/wa/renton/events/#prepare-for-the-us-citizenship-test",
     "source": "BaseLocal Eastside"
   },
   {
@@ -5762,7 +6162,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#eastside-coffee-outside-2",
+    "url": "https://baselocal.com/wa/eastside/events/#eastside-coffee-outside",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6345,8 +6745,8 @@
   },
   {
     "major": false,
-    "id": "f4361c0d7244feabab7b",
-    "title": "Game Night Thursdays at Obelisco Estate Winery!",
+    "id": "af709aebc578172c7aae",
+    "title": "Game Night Thursdays",
     "start": "2027-01-07T16:00:00-08:00",
     "city": "Woodinville",
     "venue": "Obelisco Estate Winery",
@@ -6356,7 +6756,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#game-night-thursdays-at-obelisco-estate-winery",
+    "url": "https://baselocal.com/wa/eastside/events/#game-night-thursdays",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6873,8 +7273,8 @@
   },
   {
     "major": false,
-    "id": "7cf14ebbb97adec69f27",
-    "title": "Westie Eastside on Friday Nights - Erich Kramer",
+    "id": "0ca7d457037355d9b935",
+    "title": "Westie Eastside on Friday Nights",
     "start": "2027-01-08T19:00:00-08:00",
     "city": "Bellevue",
     "venue": "Hope United Methodist Church",
@@ -6884,7 +7284,7 @@
     "admission": {
       "kind": "unknown"
     },
-    "url": "https://baselocal.com/wa/eastside/events/#westie-eastside-on-friday-nights-erich-kramer",
+    "url": "https://baselocal.com/wa/eastside/events/#westie-eastside-on-friday-nights",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6933,6 +7333,22 @@
       "kind": "unknown"
     },
     "url": "https://baselocal.com/wa/eastside/events/#music-bingo-dave-and-busters-bellevue-wa-fri-8p-leaderboardgames",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "acc0e2ff2f62801ebb7e",
+    "title": "Fridays at LaVida: Salsa & Bachata Social + Classes",
+    "start": "2027-01-08T20:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "LaVida Dance Studio",
+    "category": "Community events",
+    "score": 10,
+    "description": "Enjoy Bachata and Salsa classes for absolute beginners, advanced beginners, and intermediate dancers, with multiple levels offered at the same time. No partner is needed, and all levels are welcome. The evening continues with a social party, offering a chance to dance and connect with others. Optio…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#fridays-at-lavida-salsa-and-bachata-social-classes",
     "source": "BaseLocal Eastside"
   },
   {
@@ -6986,6 +7402,22 @@
     },
     "url": "https://seattlelivetonight.com/venues/new-frontier-lounge-tacoma/",
     "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
+    "id": "07f0de99e26532ee77d4",
+    "title": "Candlelight: Tribute to The Beatles",
+    "start": "2027-01-08T20:30:00-08:00",
+    "city": "Woodinville",
+    "venue": "Sparkman Cellars, 14300 Northeast 145th Street #102, Woodinville, 98072, Seattle",
+    "category": "Live music",
+    "score": 45,
+    "description": "Sparkman Cellars is hosting a Candlelight concert featuring the best of The Beatles.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#candlelight-tribute-to-the-beatles",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -7053,6 +7485,22 @@
   },
   {
     "major": false,
+    "id": "cb0b187b3b97271d096c",
+    "title": "Bridle Trails Winter Running Festival",
+    "start": "2027-01-09T08:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Bridal Trails State Park",
+    "category": "Outdoor activities & hiking",
+    "score": 45,
+    "description": "A winter running festival at Bridle Trails State Park offers solo distances from 5 miles to 50k, pairs, and relay teams. Relay teams of 3 to 6 share six laps of a 5.2-mile loop, and pairs consist of two runners. A club base camp will have snacks, warm fire pits, and company. The club is gauging int…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#bridle-trails-winter-running-festival",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "919449597a8a78a5381b",
     "title": "FREE Beginner Birding Walk",
     "start": "2027-01-09T08:30:00-08:00",
@@ -7085,6 +7533,38 @@
   },
   {
     "major": false,
+    "id": "10da87a1ed9064cb91e6",
+    "title": "Parent Support Group",
+    "start": "2027-01-09T09:00:00-08:00",
+    "city": "Sammamish",
+    "venue": "Sammamish",
+    "category": "Community events",
+    "score": 10,
+    "description": "This four-week parent and caregiver support group offers a relaxed, judgment-free space to ask questions and connect with others. Topics include IEPs, school advocacy, behavior at home, positive reinforcement, and practical strategies for families. Participants will also create helpful tools to tak…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#parent-support-group",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
+    "id": "b367d5f0443d78dc847c",
+    "title": "Yoga with Vince",
+    "start": "2027-01-09T09:00:00-08:00",
+    "city": "Bellevue",
+    "venue": "Eastside, WA",
+    "category": "Community events",
+    "score": 10,
+    "description": "Vince Fratello teaches Iyengar-style yoga with an emphasis on precise alignment, key body actions, and step-by-step instruction. Classes are layered to offer guidance suited to each student, from absolute beginners to advanced practitioners, across different body types and physical abilities. A Lev…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#yoga-with-vince-2",
+    "source": "BaseLocal Eastside"
+  },
+  {
+    "major": false,
     "id": "ecda67558d6199e3a423",
     "title": "Family Nature Walk: Winter Wonderland at Tacoma Nature Center",
     "start": "2027-01-09T10:00:00-08:00",
@@ -7114,6 +7594,22 @@
     },
     "url": "https://www.auburnwa.gov/cms/one.aspx?portalId=11470638&amp;pageId=19711628&amp;objectId.786619=21437519&amp;contextId.786619=19711630&amp;parentId.786619=19711631&amp;localStartDate=2026-12-12T10:00&amp;localEndDate=2026-12-12T11:00",
     "source": "South Sound Events public calendar"
+  },
+  {
+    "major": false,
+    "id": "45ecf234c97fdb765f35",
+    "title": "Espresso 201: Latte Art Workshop with Seattle Coffee Gear",
+    "start": "2027-01-09T10:00:00-08:00",
+    "city": "Kirkland",
+    "venue": "Seattle Coffee Gear | Kirkland Urban",
+    "category": "Community events",
+    "score": 10,
+    "description": "Designed for home baristas who can already pull espresso shots and steam milk, this hands-on workshop focuses on refining milk-pouring technique and building the control needed for classic free-pour designs, including the monk’s head, heart, tulip, and rosetta. Learn how a great espresso shot, well…",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://baselocal.com/wa/eastside/events/#espresso-201-latte-art-workshop-with-seattle-coffee-gear",
+    "source": "BaseLocal Eastside"
   },
   {
     "major": false,
@@ -8933,6 +9429,22 @@
   },
   {
     "major": false,
+    "id": "2462616948eab4d3078e",
+    "title": "Powder Monkey at The Spar",
+    "start": "2027-01-23T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Powder Monkey at The Spar in Tacoma.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
     "id": "86750d5d7a9a3d6e8a08",
     "title": "Billy Shew at the South Tacoma Eagles",
     "start": "2027-01-23T19:30:00-08:00",
@@ -8994,6 +9506,22 @@
     },
     "url": "https://southsoundblues.org/event/sunday-blues-at-the-spar-tacoma-17/",
     "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "ebb214c0a362fa73644f",
+    "title": "Linda Myers Band at The Spar",
+    "start": "2027-01-24T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Linda Myers Band at The Spar in Tacoma.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "major": false,
@@ -9186,6 +9714,22 @@
     },
     "url": "https://southsoundblues.org/event/funky-jazz-at-the-spar-tacoma-16/",
     "source": "South Sound Blues Association"
+  },
+  {
+    "major": false,
+    "id": "b53e6788765efec3edea",
+    "title": "Tanya Hodel & Grit City Groove at The Spar",
+    "start": "2027-01-27T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Tanya Hodel & Grit City Groove at The Spar in Tacoma.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
   },
   {
     "major": false,
@@ -9489,6 +10033,22 @@
       "kind": "unknown"
     },
     "url": "https://seattlelivetonight.com/venues/the-valley-tacoma/",
+    "source": "Seattle Live Tonight Tacoma"
+  },
+  {
+    "major": false,
+    "id": "b507a1adca66b5a74df8",
+    "title": "Free Mechanics at The Spar",
+    "start": "2027-01-30T19:00:00-08:00",
+    "city": "Tacoma",
+    "venue": "The Spar",
+    "category": "Live music",
+    "score": 50,
+    "description": "Live music by Free Mechanics at The Spar in Tacoma.",
+    "admission": {
+      "kind": "unknown"
+    },
+    "url": "https://seattlelivetonight.com/venues/the-spar-tacoma/",
     "source": "Seattle Live Tonight Tacoma"
   },
   {
