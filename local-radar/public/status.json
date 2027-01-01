@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-31T22:56:10.710439+00:00",
+  "updated_at": "2027-01-01T21:25:21.944682+00:00",
   "source_count": 29,
-  "events_count": 629,
+  "events_count": 509,
   "errors": [
+    "City of Bellevue calendar: HTTPSConnectionPool(host='bellevuewa.gov', port=443): Read timed out. (read timeout=15)",
     "The Spar live music: 403 Client Error: Forbidden for url: https://thespartavern.com/live-music",
     "Dawson's music schedule: Automated access unavailable or disallowed",
     "LTD Presents partner calendars: Automated access unavailable or disallowed"
@@ -15,7 +16,7 @@
     },
     {
       "name": "Western Washington Firebirds",
-      "events": 3,
+      "events": 4,
       "warnings": []
     },
     {
@@ -35,7 +36,7 @@
     },
     {
       "name": "South Sound Events public calendar",
-      "events": 270,
+      "events": 258,
       "warnings": []
     },
     {
@@ -59,13 +60,8 @@
       "warnings": []
     },
     {
-      "name": "City of Bellevue calendar",
-      "events": 0,
-      "warnings": []
-    },
-    {
       "name": "BaseLocal Eastside",
-      "events": 556,
+      "events": 339,
       "warnings": []
     },
     {
@@ -75,16 +71,17 @@
     },
     {
       "name": "South Sound Blues Association",
-      "events": 88,
+      "events": 219,
       "warnings": [
-        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-11-29/",
-        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-11-30/",
-        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-12-01/"
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-12-27/",
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-12-28/",
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-12-29/",
+        "404 Client Error: Not Found for url: https://southsoundblues.org/events/2026-12-30/"
       ]
     },
     {
       "name": "Seattle Live Tonight Tacoma",
-      "events": 28,
+      "events": 25,
       "warnings": []
     },
     {
@@ -129,7 +126,7 @@
     },
     {
       "name": "Skill Shot",
-      "events": 22,
+      "events": 21,
       "warnings": []
     },
     {
